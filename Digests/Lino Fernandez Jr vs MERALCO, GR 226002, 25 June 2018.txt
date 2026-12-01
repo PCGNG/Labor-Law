@@ -1,22 +1,91 @@
-Lino A. Fernandez, Jr. v. Manila Electric Company (MERALCO)
+# Fernandez, Jr. v. Manila Electric Company (MERALCO) (G.R. No. 226002, 25 June 2018)
 
-G.R. No. 226002, June 25, 2018
+*Scope note: this case matches your requirement, nature of proceedings before labor tribunals. It decides which remedy is proper against a Labor Arbiter's order issued during execution proceedings, and it holds that the NLRC Rules must be applied liberally, so the NLRC should have treated an appeal as the proper verified petition. The decision does not discuss venue. I included the Court's "guidance" on reinstatement and strained relations only in brief, because it does not concern jurisdiction.*
 
-First Division, Del Castillo, J.
-Facts	Lino A. Fernandez, Jr. was employed as a Lead Specialist by MERALCO. In 2009, MERALCO terminated his services for gross neglect of duty after discovering that he approved irregular service applications. Fernandez filed a complaint for illegal dismissal. The Labor Arbiter dismissed the complaint, finding valid dismissal. Fernandez appealed to the NLRC, but his counsel failed to verify the Memorandum of Appeal and failed to attach a Certificate of Non-Forum Shopping as required by the NLRC Rules of Procedure. MERALCO moved to dismiss the appeal, arguing that failure to verify and submit a certification of non-forum shopping was fatal and rendered the Labor Arbiter's decision final. Fernandez’s counsel subsequently submitted a verified correction curing the formal defect. The NLRC dismissed the appeal on procedural technicalities, and the Court of Appeals affirmed the dismissal, refusing to relax the verification rules.
-Issue	Whether the procedural defects of a lack of verification and certificate of non-forum shopping in an appeal before the NLRC justify the dismissal of an employee's appeal on the merits.
-Held	The dismissal on procedural technicalities was IMPROPER; verification and certification of non-forum shopping are formal, non-jurisdictional requirements that may be relaxed in labor cases to protect workers' substantive rights.
+## Facts
+Fernandez worked for MERALCO for about 22 years until MERALCO dismissed him for allegedly participating in an illegal strike. The Labor Arbiter and the NLRC upheld the dismissal, but the CA reversed. The CA declared him illegally dismissed and ordered MERALCO to reinstate him with full backwages, or pay separation pay if reinstatement was no longer feasible. That ruling became final.
 
+During execution, the parties filed several motions on the inclusions to and computation of the monetary awards. MERALCO filed a motion to declare full satisfaction of the award. It said it was exercising its option to pay separation pay, because the long litigation had severed the employment relationship. Fernandez had repeatedly said he wanted reinstatement.
 
-Verbatim Legal Basis:
+The Labor Arbiter denied MERALCO's motion, declared Fernandez legally separated from employment effective January 31, 2009, awarded additional backwages of about P1.95 million, and denied his claims for retirement benefits, 14th and 15th month pay, other CBA benefits, and attorney's fees.
 
-Article 227 [formerly Article 221], Labor Code of the Philippines:
+Within the 10-day period, Fernandez filed a Notice of Appeal and Memorandum on Appeal with the NLRC. The Labor Arbiter merely noted them without action as prohibited pleadings. Fernandez then moved to treat the filing as a verified petition and also filed a Verified Petition under the NLRC Rules. The NLRC denied it, and the CA affirmed. Fernandez elevated the case to the SC.
 
-"Art. 227. Technical rules not binding and prior resort to amicable settlement. — In any proceeding before the Commission or any of the Labor Arbiters, the rules of evidence prevailing in courts of law or equity shall not be controlling and it is the spirit and intention of this Code that the Commission and its members and the Labor Arbiters shall use every and all reasonable means to ascertain the facts in each case speedily and objectively and without regard to technicalities of law or procedure, all in the interest of due process."
-Ratio Decidendi	1. Non-Jurisdictional Nature of Verification: Verification is a formal requirement intended to ensure good faith and truthfulness in allegations, and is not a jurisdictional condition precedent. A defective verification or absence of a certificate of non-forum shopping may be excused when the party subsequently rectifies the omission in good faith.
+## Issue
+Should the NLRC have treated Fernandez's appeal from the Labor Arbiter's execution-stage order as a verified petition under the NLRC Rules, given that proceedings before the labor tribunals are not governed by strict rules of procedure?
 
-2. Substantive Review of Labor Appeals: In labor proceedings, technical rules of pleading are not applied rigidly to defeat an adjudication of an employee’s security of tenure on the merits. When an employee substantially complies by submitting a verified document, the NLRC and Court of Appeals must resolve the termination dispute on its substantive legal merits.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is GRANTED. The Decision dated November 19, 2015 and Resolution dated July 13, 2016 of the Court of Appeals in CA-G.R. SP No. 138128 are REVERSED and SET ASIDE. The case is REMANDED to the National Labor Relations Commission for resolution of petitioner’s appeal on the merits.
+## Ruling
+Yes. The NLRC Rules should have been applied liberally to prevent injustice to an illegally dismissed employee. The SC treated the appeal as a verified petition against the Labor Arbiter's June 27, 2014 order and remanded it to the NLRC for resolution.
 
+**Legal basis (verbatim):**
 
-SO ORDERED.
+*On the rule against appeals in execution proceedings (Velasco v. Matsushita, quoted by the Court):*
+
+> "Rule 5, Section 5 of the 2011 Rules of Procedure of the National Labor Relations Commission explicitly provides that an appeal from an order issued by a Labor Arbiter in the course of execution proceedings is a prohibited pleading.
+>
+> SECTION 5. PROHIBITED PLEADINGS AND MOTIONS. - The following pleadings and motions shall not be allowed and acted upon nor elevated to the Commission:
+>
+> xxx xxx xxx
+>
+> i) Appeal from orders issued by the Labor Arbiter in the course of execution proceedings."
+
+> "This is affirmed by Rule XII, Section 15 of the same Rules:
+>
+> SECTION 15. NO APPEAL FROM THE ORDER OR RESOLUTION OF THE LABOR ARBITER ARISING FROM EXECUTION PROCEEDINGS OR OTHER INCIDENTS. - Except by way of a petition filed in accordance with this Rule, no appeal from the order or resolution issued by the Labor Arbiter during the execution proceedings or in relation to incidents other than a decision or disposition of the case on the merits, shall be allowed or acted upon by the Commission."
+
+*On the proper remedy (Rule XII, Sec. 1, as amended by En Banc Resolution No. 07-14, Series of 2014):*
+
+> "Rule 12, Section 1 provides that, instead of an appeal, the proper remedy is a verified petition to annul or modify the assailed order or resolution:
+>
+> SECTION 1. VERIFIED PETITION. - A party aggrieved by any order or resolution of the Labor Arbiter including those issued during execution proceedings may file a verified petition to annul or modify such order or resolution. The petition may be accompanied by an application for the issuance of a temporary restraining order and/or writ of preliminary or permanent injunction to enjoin the Labor Arbiter, or any person acting under his/her authority, to desist from enforcing said resolution or order."
+
+*On liberal application (Velasco):*
+
+> "Nevertheless, while it was an error for petitioner to seek relief from the National Labor Relations Commission through an appeal, it is in the better interest of justice that petitioner be afforded the opportunity to avail herself of the reliefs that this Court itself, in its November 23, 2009 ruling, found to be due to her.
+>
+> It is a basic principle that the National Labor Relations Commission is "not bound by strict rules of evidence and of procedure." Between two modes of action - first, one that entails a liberal application of rules but affords full relief to an illegally dismissed employee; and second, one that entails the strict application of procedural rules but the possible loss of reliefs properly due to an illegally dismissed employee - the second must be preferred. Thus, it is more appropriate for the National Labor Relations Commission to have instead considered the appeal filed before it as a petition to modify or annul."
+
+*Application:*
+
+> "Similarly, in the present case, the NLRC Rules of Procedure must be liberally applied so as to prevent injustice and grave or irreparable damage or injury to an illegally dismissed employee. The matter should be remanded to the NLRC for determination of the inclusions to, and the computation of, the monetary awards due to Fernandez."
+
+*On strained relations (the Court's guidance):*
+
+> "Under the law and prevailing jurisprudence, an illegally dismissed employee is entitled to reinstatement as a matter of right. The award of separation pay is a mere exception to the rule."
+
+> "Nonetheless, the doctrine of strained relations should not be used recklessly or applied loosely nor be based on impression alone. It cannot be applied indiscriminately since every labor dispute almost invariably results in "strained relations;" otherwise, reinstatement can never be possible simply because some hostility is engendered between the parties as a result of their disagreement. Strained relations must be demonstrated as a fact. It must be adequately supported by substantial evidence showing that the relationship between the employer and the employee is indeed strained as a necessary consequence of the judicial controversy."
+
+**Law and doctrines relied upon:**
+- **Rule 5, Sec. 5(i), 2011 NLRC Rules of Procedure** (appeal from orders of the Labor Arbiter during execution is a prohibited pleading).
+- **Rule XII (Extraordinary Remedies), Secs. 1 and 15, 2011 NLRC Rules, as amended by En Banc Resolution No. 07-14, Series of 2014** (verified petition to annul or modify; no appeal from execution orders).
+- **Art. 279 [now Art. 294], Labor Code** (reinstatement and full backwages), as applied.
+- **Arts. 283 and 284 [now Arts. 298 and 299], Labor Code** (separation pay), cited in the retirement-benefits discussion.
+- ***Velasco v. Matsushita Electric Philippines Corp.*, G.R. No. 220701 (6 June 2016)**.
+- ***Holcim Philippines, Inc. v. Obra*, 792 Phil. 595 (2016)**; ***Advan Motor, Inc. v. Veneracion*, G.R. No. 190944 (2017)**; ***Radar Security & Watchman Agency, Inc. v. Castro*, 774 Phil. 185 (2015)** (strained relations).
+- ***Ocean East Agency Corp. v. Lopez*, 771 Phil. 179 (2015)**; ***Laya, Jr. v. CA*, G.R. No. 205813 (2018)**; ***Nacar v. Gallery Frames*, 716 Phil. 267 (2013)** (backwages and interest).
+- ***Silliman University v. Fontelo-Paalan*, 552 Phil. 808 (2007)** and ***Gagui v. Dejero*, 720 Phil. 475 (2013)** (the dispositive portion controls execution; finality of judgment).
+
+## Ratio Decidendi
+The NLRC Rules say that a Labor Arbiter's order during execution is not appealable, so Fernandez's notice of appeal was the wrong remedy. The proper remedy is a verified petition under Rule XII to annul or modify the order. But the NLRC is not bound by strict rules of procedure, and between a liberal application that affords full relief to an illegally dismissed employee and a strict application that may cost him reliefs he is due, the former must be preferred. Fernandez's filing was timely, was verified, and carried a certification against forum shopping. Its only defect was its title. The NLRC should have treated it as a verified petition, and the SC remanded the case to the NLRC to resolve it.
+
+The Court also gave guidance for the NLRC's resolution. An illegally dismissed employee is entitled to reinstatement as a matter of right, and separation pay is an exception. Strained relations must be proven as a fact and cannot be presumed from the dispute. Backwages include the full salary, benefits, bonuses, and general increases, and may run from dismissal until retirement. Retirement benefits are not mutually exclusive with separation pay. On attorney's fees, however, the CA's final decision did not award them, so Fernandez could not claim them at the execution stage.
+
+## Nature of Proceedings Before Labor Tribunals: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Not bound by strict rules.** The NLRC is not bound by strict rules of evidence and procedure.
+2. **Liberal application.** The NLRC Rules must be liberally applied to prevent injustice and grave or irreparable damage to an illegally dismissed employee.
+3. **Preference.** Between a liberal application that affords full relief and a strict application that risks losing reliefs due to the employee, the former must be preferred.
+4. **No appeal from execution-stage orders.** An appeal from a Labor Arbiter's order issued during execution is a prohibited pleading. The proper remedy is a verified petition to annul or modify the order under Rule XII, Sec. 1. Such a petition may be accompanied by an application for a TRO or injunction.
+5. **Mislabelled pleadings.** The NLRC may treat a mislabelled filing as the proper remedy where it was timely and otherwise complied with the requirements, as here.
+6. **Limits.** Liberality does not unsettle final judgments. The dispositive portion controls execution, and a party who did not appeal cannot later enlarge the award, as with attorney's fees here.
+7. **Reinstatement.** Reinstatement is the rule and separation pay an exception. Strained relations must be proven by substantial evidence and cannot be presumed from the litigation.
+8. **Related rulings.** See *De Roca v. Dabuyan* (earlier brief) on the non-litigious nature of labor proceedings.
+9. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the petition is GRANTED. The December 11, 2015 Decision and July 25, 2016 Resolution of the Court of Appeals in CA-G.R. SP No. 138212, which affirmed the Resolutions dated August 29, 2014 and October 20, 2014 of the National Labor Relations Commission, are REVERSED AND SET ASIDE. The appeal filed by petitioner Lino A. Fernandez, Jr. before the NLRC is considered as a Verified Petition assailing the June 27, 2014 Order of Labor Arbiter Marie Josephine C. Suarez. The case is REMANDED to the NLRC for it to resolve the petition with reasonable dispatch.
+>
+> SO ORDERED."
+
+*Notes: the NLRC Rules cited are the 2011 NLRC Rules of Procedure, as amended, and they have since been further amended, so check the current rules on remedies against execution-stage orders before citing. Arts. 283, 284, and 279 are now Arts. 298, 299, and 294. The quotations are from the SC E-Library text (834 Phil. 137; 868 SCRA 156), with footnote markers removed. Please verify them against the official reporter before citing.*
