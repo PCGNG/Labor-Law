@@ -1,27 +1,67 @@
-Wilfredo P. Asayas (erroneously titled Visayas in syllabus) v. Sea Power Shipping Enterprises, Inc., Avin International S.A., and Antoniette Guerrero
+# Asayas v. Sea Power Shipping Enterprises, Inc. (G.R. No. 201792, 24 January 2018)
 
-G.R. No. 201792, January 24, 2018
+*Note on the title: the case is titled **Asayas**, not "Visayas," as you indicated.*
 
-Third Division, Bersamin, J.
-Facts	Wilfredo P. Asayas was employed as Third Officer on board the vessel M/T Samaria by Sea Power Shipping Enterprises, Inc. (Sea Power) on an approved POEA standard employment contract. Before the contract expired, the shipowner sold the vessel, resulting in Asayas's premature repatriation with an unfulfilled promise of re-engagement to another vessel. Asayas filed an illegal dismissal complaint before the Labor Arbiter. On October 29, 2010, the Labor Arbiter rendered a decision declaring Asayas illegally dismissed and ordering Sea Power to pay US$22,300.00 representing salaries for the unexpired portion of his contract. The Labor Arbiter's copy of the decision was served on respondents' counsel of record via registered mail at his address of record. The postal envelope was returned to the NLRC unclaimed with the postal carrier's notation: "Moved Out." Months later, the Labor Arbiter issued a writ of execution. Respondents moved to quash the writ, claiming they were never served a copy of the decision and that service was incomplete. The Labor Arbiter and NLRC denied the motion to quash, holding that service by registered mail was complete upon return of the unclaimed notice after the party moved without notifying the tribunal. The CA reversed, ruling that respondents were denied procedural due process.
-Issue	Is service by registered mail deemed complete when the mail matter addressed to counsel of record is returned unclaimed with the notation "Moved Out," where counsel failed to formally notify the labor tribunal of a change of address?
-Held	Service by registered mail is DEEMED COMPLETE; when counsel moves from his address of record without notifying the labor tribunal, service is deemed effected upon the return of the unclaimed registered mail.
+**This case does not decide any issue on compulsory arbitration, and it does not rule on jurisdiction or venue as such.** I read the full decision (824 Phil. 399). The SC resolved whether the Labor Arbiter's decision had become final because the employer failed to appeal on time after service by registered mail. It did not discuss compulsory arbitration, the SOLE's assumption of jurisdiction, or venue. Your "requirement" line is the same one as in the previous brief, so you may have pasted it by mistake.
 
+The closest connection to your topic is the labor tribunals' appellate procedure: the 10-day period to appeal from the Labor Arbiter to the NLRC, and the limits of the CA's Rule 65 review. I briefed the case on its actual issues and flagged that connection. If you meant a different case, send it and I'll prepare that instead.
 
-Verbatim Legal Basis:
+## Facts
+Sea Power employed Asayas as Third Officer on the vessel M/T Samaria, owned by Avin. Before his contract expired, the vessel was sold. Asayas was repatriated on the promise that he would be transferred to another vessel, but he was not deployed. He was then engaged as Second Mate on another vessel, which was also sold before deployment. He was never deployed to complete his contract.
 
-Section 6, Rule III, 2011 NLRC Rules of Procedure, as amended:
+Asayas filed a complaint with the POEA, which was settled by a compromise agreement with quitclaim under which he received separation pay. He then filed a complaint against Sea Power, Avin, and Guerrero before the Labor Arbiter for illegal dismissal and the unexpired portion of his contract. The Labor Arbiter ruled that he was illegally dismissed. The Labor Arbiter found the quitclaim covered only the recruitment violation and disciplinary action, not termination disputes and money claims.
 
-"Sec. 6. Service of Notices, Resolutions, Orders and Decisions. — Notices and copies of orders and decisions shall be served personally upon the parties by the registered mail or by accredited private courier... In case of change of address, the counsel or party shall file a notice of change of address within five (5) days from such change."
+The Labor Arbiter's decision was sent to Sea Power and Avin by registered mail and was returned with the notation "Moved Out." The Labor Arbiter issued a writ of execution. Sea Power and Avin learned of the decision only upon receipt of the writ. They then appealed to the NLRC, which dismissed the appeal as filed late. It presumed regular service and found no evidence that they had not moved out. The CA granted Sea Power's certiorari petition, annulled the decision, and dismissed Asayas' complaint. It held that the POEA-approved contract allowed termination on sale of the vessel and that the quitclaim was valid. Asayas elevated the case to the SC.
 
+## Issue
+Did the CA err in granting certiorari and annulling the Labor Arbiter's decision, where the NLRC dismissed the employers' appeal for being filed beyond the 10-day appeal period after service of the Labor Arbiter's decision by registered mail was complete?
 
-Section 8, Rule 13, Rules of Court (Substituted Service / Completeness of Service):
+## Ruling
+Yes. The CA erred. Service of the Labor Arbiter's decision by registered mail was complete even though the mail was returned "Moved Out." The 10-day period to appeal lapsed, so the Labor Arbiter's decision became final and executory and could no longer be modified. The NLRC did not commit grave abuse of discretion in dismissing the appeal.
 
-"Sec. 8. Completeness of service. — ... Service by registered mail is complete upon actual receipt by the addressee, or after five (5) calendar days from the date he or she received the first notice of the postmaster, whichever date is earlier."
-Ratio Decidendi	1. Presumption of Regularity of Registered Mail: Service by registered mail enjoys the presumption that it was delivered in the regular course of post. The burden falls on the addressee to disprove regular delivery by clear evidence.
+**Legal basis (verbatim):**
 
-2. Duty of Counsel to Inform Tribunal of Address Change: Parties and their counsel of record are obligated to notify the Labor Arbiter and NLRC of any change of address. If counsel relocates without filing a formal notice of change of address, service sent to the address of record that is returned with the notation "Moved Out" or "Unclaimed" is deemed complete and effective after the lapse of the statutory period. A party cannot benefit from its own neglect or use a change of office to stall finality and defeat the execution of a final labor judgment.
-Fallo	WHEREFORE, the Court GRANTS the petition for review on certiorari; REVERSES and SET ASIDE the decision promulgated on November 28, 2011 by the Court of Appeals in CA-G.R. SP No. 120175; and REINSTATES the Decision of the National Labor Relations Commission dated May 9, 2011 in NLRC LAC No. (M) 02-000102-11 affirming the execution of the Labor Arbiter's decision.
+*On the CA's error and the service of the decision:*
 
+> "It was entirely unwarranted on the part of the CA to have granted the respondents' petition for certiorari despite the absence of the showing by them that the NLRC had gravely abused its discretion amounting to lack or excess of jurisdiction."
 
-SO ORDERED.
+> "The service of the LA's decision by registered mail was deemed complete five days after the copy of decision sent to the respondents was returned to the NLRC as the sender. Such consequence was unavoidable even if the addressees did not actually receive the copy of the decision."
+
+*On the rule on service by registered mail (quoting PAL v. Heirs of Zamora):*
+
+> "The rule on service by registered mail contemplates two situations: (1) actual service, the completeness of which is determined upon receipt by the addressee of the registered mail; and (2) constructive service, the completeness of which is determined upon expiration of five days from the date the addressee received the first notice of the postmaster. A party who relies on constructive service or who contends that his adversary has received a copy of a final order or judgment upon the expiration of five days from the date the addressee received the first notice sent by the postmaster must prove that the first notice was actually received by the addressee. Such proof requires a certified or sworn copy of the notice given by the postmaster to the addressee.
+>
+> In the instant case, there is no postmaster's certification to the effect that the registered mail containing the NLRC decision was unclaimed by the addressee and thus returned to sender, after first notice was sent to and received by the addressee on a specified date. All that appears from the records are the envelopes containing the NLRC decision with the stamped markings and notation on the face and dorsal sides thereof showing "RTS" (meaning, "Return To Sender") and "MOVED." Still, we must rule that service upon PAL and the other petitioners was complete."
+
+*On the effect of finality:*
+
+> "With the service by registered mail being complete, the respondents only had 10 calendar days from the return of the mail within which to appeal in accordance with the Labor Code. When they did not so appeal, the LA's decision became final and executory. With the LA's decision attaining finality, it was no longer legally feasible or permissible to modify the ruling through the expediency of a petition claiming that the termination of the petitioner's employment had been legal. Verily, the decision could no longer be reviewed, or in any way modified directly or indirectly by a higher court, not even by the Supreme Court. The underlying reason for the rule is two-fold: (1) to avoid delay in the administration of justice and thus make orderly the discharge of judicial business; and (2) to put judicial controversies to an end, at the risk of occasional errors, inasmuch as controversies cannot be allowed to drag on indefinitely and the rights and obligations of every litigant must not hang in suspense for an indefinite period of time. The courts must guard against any scheme calculated to bring about that result, and must frown upon any attempt to prolong controversies."
+
+*On grave abuse of discretion:*
+
+> "Grave abuse of discretion, as held in De los Santos v. Metropolitan Bank and Trust Company, "must be grave, which means either that the judicial or quasi-judicial power was exercised in an arbitrary or despotic manner by reason of passion or personal hostility, or that the respondent judge, tribunal or board evaded a positive duty, or virtually refused to perform the duty enjoined or to act in contemplation of law, such as when such judge, tribunal or board exercising judicial or quasi-judicial powers acted in a capricious or whimsical manner as to be equivalent to lack of jurisdiction." Accordingly, the dismissal of the respondents' appeal, being fully warranted and in accord with jurisprudence, did not constitute grave abuse of discretion simply because the NLRC did not thereby act whimsically, or capriciously, or arbitrarily."
+
+**Law and doctrines relied upon:**
+- **Art. 229 (223), Labor Code** (10 calendar days to appeal the Labor Arbiter's decision to the NLRC). The decision cites it in a footnote without quoting its text.
+- ***PAL v. Heirs of Zamora*, G.R. Nos. 164267 and 166996 (31 March 2009)** (service by registered mail and the effect of a change of address without notice).
+- ***De los Santos v. Metropolitan Bank and Trust Co.*, G.R. No. 153852 (24 October 2012)** (meaning of grave abuse of discretion).
+- **Doctrine of finality and immutability of judgments:** *C-E Construction Corp. v. NLRC*, *Navarro v. Metropolitan Bank & Trust Co.*, and *Johnson & Johnson (Phils.), Inc. v. CA*.
+- **Presumption of regularity of service**, applied by the NLRC.
+
+## Ratio Decidendi
+The employers moved out of their address of record without notifying the NLRC. The registered mail containing the Labor Arbiter's decision was returned with the notation "Moved Out," and service was deemed complete five days after the return of the mail, whether or not the employers actually received it. The 10-day appeal period then ran, and they did not appeal in time. The Labor Arbiter's decision therefore became final and immutable. It could not be modified, even to correct supposed errors on the legality of the termination.
+
+The CA granted certiorari based on the merits, namely the POEA contract provisions on vessel sale and the quitclaim. But certiorari lies only for grave abuse of discretion, and the NLRC's dismissal of a late appeal was fully warranted. It was neither whimsical nor capricious.
+
+## Relation to Your Topic (Jurisdiction, Venue, and Compulsory Arbitration)
+- **Compulsory arbitration:** not involved.
+- **Jurisdiction:** the Labor Arbiter's original jurisdiction over the seafarer's illegal dismissal and money claims was not contested. The Court noted that the Labor Arbiter's ruling relied on R.A. 8042 (Migrant Workers Act), but that point was not analyzed. The only jurisdictional point is the "lack or excess of jurisdiction" language in the grave abuse of discretion standard.
+- **Appellate procedure:** the case is an example of the appellate route from the Labor Arbiter to the NLRC, then to the CA by Rule 65 certiorari, and to the SC by Rule 45 petition. It illustrates that the NLRC's appeal period is mandatory and that the CA cannot revisit the merits of a final Labor Arbiter judgment.
+- **Venue:** not discussed.
+
+## Fallo
+> "WHEREFORE, the Court GRANTS the petition for review on certiorari; REVERSES and SETS ASIDE the decision promulgated on November 28, 2011 in CA-G.R. SP No. 120175; REINSTATES the decision issued on May 9, 2011 in NLRC LAC No. (M) 02-000102-11; and ORDERS the respondents to pay the costs of suit.
+>
+> SO ORDERED."
+
+*Notes: the decision cites the Labor Code appeal-period provision as "Article 229 (223)," reflecting the old and renumbered article numbers. Check the current numbering before citing. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter before citing.*
