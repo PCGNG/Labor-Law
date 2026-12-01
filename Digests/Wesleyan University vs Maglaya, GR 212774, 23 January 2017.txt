@@ -1,27 +1,97 @@
-Wesleyan University-Philippines v. Guillermo T. Maglaya, Sr.
+# Wesleyan University-Philippines v. Maglaya, Sr. (G.R. No. 212774, 23 January 2017)
 
-G.R. No. 212774, January 23, 2017
+*Note: this case matches your topic. It decides whether the Labor Arbiter and NLRC or the RTC has jurisdiction over a university president's illegal dismissal complaint. Your requirement line, "Labor Dispute," is addressed in the principles section, which sets out when a dismissal is a labor dispute and when it is an intra-corporate controversy. The Court did not discuss venue.*
 
-First Division, Caguioa, J.
-Facts	Guillermo T. Maglaya, Sr. was elected by the Board of Trustees of Wesleyan University-Philippines as University President for a five-year term (2009–2014). Following internal administrative disputes within the United Methodist Church and the university's governing body, the Board of Trustees adopted resolutions declaring the office of the President vacant and appointing an Officer-in-Charge. Maglaya was barred from entering the university premises and performing his presidential functions. Maglaya filed a complaint for illegal dismissal and monetary benefits before the Labor Arbiter. The university filed a motion to dismiss for lack of jurisdiction, arguing that Maglaya was a corporate officer under the university by-laws and that his removal constituted an intra-corporate dispute. The Labor Arbiter and NLRC dismissed the complaint for lack of jurisdiction. However, the Court of Appeals reversed, holding that the Labor Arbiter had jurisdiction because Maglaya claimed standard labor benefits and damages.
-Issue	Whether the termination of a University President elected by the Board of Trustees is an intra-corporate dispute falling within the exclusive jurisdiction of the RTC Special Commercial Court, or an ordinary illegal dismissal case cognizable by the Labor Arbiter.
-Held	The case is an INTRA-CORPORATE CONTROVERSY; the University President is a corporate officer, and the legality of his ouster falls within the exclusive jurisdiction of the Regional Trial Court.
+## Fact
+WUP is a non-stock, non-profit, non-sectarian educational corporation. Maglaya was appointed a corporate member and elected a trustee for a five-year term, then elected University President for a five-year term. Under WUP's by-laws, the University President is one of its officers and an honorary member of the Board. He is in charge of the University's administration and makes reports and recommendations to the Board.
 
+The Bishops of the United Methodist Church, who appoint WUP's corporate members, informed the members that their terms were expiring and then appointed new corporate members and trustees instead of renewing Maglaya's. The new Board elected new officers, and the new Chairman informed Maglaya that his services and authority as President were terminated.
 
-Verbatim Legal Basis:
+Maglaya and other former trustees sued in the RTC for injunction and damages. The RTC dismissed it as a nuisance or harassment suit, and the CA and the SC upheld that ruling.
 
-Section 25, Corporation Code of the Philippines (B.P. Blg. 68) [now Section 24, Revised Corporation Code]:
+Maglaya then filed an illegal dismissal complaint with the Labor Arbiter against WUP and others. He presented his appointment as President, his ID, the WUP personnel manual on the president's retirement, and a check disbursement as proof that he was a mere employee. WUP argued that Maglaya was a corporate officer, so his removal was an intra-corporate controversy within the RTC's jurisdiction.
 
-"Sec. 25. Corporate officers, quorum. — Immediately after their election, the directors of a corporation must formally organize by the election of a president, who shall be a director, a treasurer who may or may not be a director, a secretary who shall be a citizen and resident of the Philippines, and such other officers as may be provided for in the by-laws."
+The Labor Arbiter dismissed the complaint for lack of jurisdiction. The NLRC reversed. It held that although the University President is a corporate office, the manner of Maglaya's appointment, his duties, and his salary and allowances showed that he was an employee under the control test. It declared him illegally dismissed and awarded P2,505,208.75. The NLRC decision became final under the 10-day period, but WUP filed a Rule 65 petition with the CA within 60 days from receipt of the denial of its motion for reconsideration. The CA dismissed it because the NLRC decision had become final and immutable. WUP elevated the case to the SC.
 
+## Issue
+1. Did the CA err in dismissing WUP's certiorari petition on the ground that the NLRC decision had become final and executory?
+2. Does jurisdiction over the illegal dismissal complaint of WUP's University President belong to the labor tribunals or to the RTC?
 
-Section 5.2, Republic Act No. 8799 (The Securities Regulation Code):
+## Ruling
+1. **Yes, the CA erred.** The NLRC decision is final after the 10-day period under the Labor Code, but the aggrieved party may still file a Rule 65 petition with the CA within 60 days, particularly on jurisdictional grounds.
+2. **The RTC has jurisdiction.** The University President is a corporate officer under WUP's by-laws, so his dismissal is an intra-corporate controversy. The NLRC had no jurisdiction.
 
-"The Commission's jurisdiction over all cases enumerated under Section 5 of Presidential Decree No. 902-A is hereby transferred to the Courts of general jurisdiction or the appropriate Regional Trial Court..."
-Ratio Decidendi	1. Corporate Officers Created by Law and By-Laws: A corporate officer is one who is created by the Corporation Code or specified in the corporation's by-laws. The office of the President is an express statutory corporate office required under Section 25 of the Corporation Code. Maglaya was elected by the Board of Trustees to occupy that corporate office.
+**Legal basis (verbatim):**
 
-2. Intra-Corporate Nature of the Dispute: The removal of a corporate officer by the Board of Trustees involves corporate governance, election/appointment mechanics, and board oversight. An intra-corporate controversy does not transform into a labor dispute merely because the dismissed corporate officer asserts prayers for back salaries, unpaid compensation, or damages. The jurisdiction lies with the RTC acting as a Special Commercial Court.
-Fallo	WHEREFORE, premises considered, the petition is GRANTED. The Decision dated June 20, 2013 and Resolution dated May 21, 2014 of the Court of Appeals in CA-G.R. SP No. 124895 are REVERSED and SET ASIDE. The Decision of the National Labor Relations Commission dated March 23, 2012 dismissing the complaint for lack of jurisdiction is REINSTATED.
+*On finality of an NLRC decision and the remedy of certiorari:*
 
+> "Settled is the rule that while the decision of the NLRC becomes final and executory after the lapse of ten calendar days from receipt thereof by the parties under Article 223 (now Article 229) of the Labor Code, the adverse party is not precluded from assailing it via Petition for Certiorari under Rule 65 before the CA and then to this Court via a Petition for Review under Rule 45."
 
-SO ORDERED.
+> "Consequently, the remedy of the aggrieved party is to timely file a motion for reconsideration as a precondition for any further or subsequent remedy, and then seasonably avail of the special civil action of certiorari under Rule 65, for a period of sixty (60) days from notice of the decision."
+
+> "We find that the application of the doctrine of immutability of judgment in the case at bar is misplaced. To reiterate, although the 10-day period for finality of the decision of the NLRC may already have lapsed as contemplated in the Labor Code, this Court may still take cognizance of the petition for certiorari on jurisdictional and due process considerations if filed within the reglementary period under Rule 65."
+
+> "There is an underlying power of the courts to scrutinize the acts of such agencies on questions of law and jurisdiction even though no right of review is given by statute. Furthermore, the purpose of judicial review is to keep the administrative agency within its jurisdiction and protect the substantial rights of the parties."
+
+*On who is a corporate officer:*
+
+> ""Corporate officers" in the context of Presidential Decree No. 902-A are those officers of the corporation who are given that character by the Corporation Code or by the corporation's by-laws. There are three specific officers whom a corporation must have under Section 25 of the Corporation Code. These are the president, secretary and the treasurer. The number of officers is not limited to these three. A corporation may have such other officers as may be provided for by its by-laws like, but not limited to, the vice-president, cashier, auditor or general manager. The number of corporate officers is thus limited by law and by the corporation's by-laws."
+
+> "From the foregoing, that the creation of the position is under the corporation's charter or by-laws, and that the election of the officer is by the directors or stockholders must concur in order for an individual to be considered a corporate officer, as against an ordinary employee or officer. It is only when the officer claiming to have been illegally dismissed is classified as such corporate officer that the issue is deemed an intra-corporate dispute which falls within the jurisdiction of the trial courts."
+
+*Application to the University President:*
+
+> "It is apparent from the By-laws of WUP that the president was one of the officers of the corporation, and was an honorary member of the Board. He was appointed by the Board and not by a managing officer of the corporation. We held that one who is included in the by-laws of a corporation in its roster of corporate officers is an officer of said corporation and not a mere employee."
+
+> "The alleged "appointment" of Maglaya instead of "election" as provided by the by-laws neither convert the president of university as a mere employee, nor amend its nature as a corporate officer. With the office specifically mentioned in the by-laws, the NLRC erred in taking cognizance of the case, and in concluding that Maglaya was a mere employee and subordinate official because of the manner of his appointment, his duties and responsibilities, salaries and allowances, and considering the Identification Card, the Administration and Personnel Policy Manual which specified the retirement of the university president, and the check disbursement as pieces of evidence supporting such finding."
+
+*On the nature of a corporate officer's dismissal:*
+
+> "A corporate officer's dismissal is always a corporate act, or an intra-corporate controversy which arises between a stockholder and a corporation, and the nature is not altered by the reason or wisdom with which the Board of Directors may have in taking such action. The issue of the alleged termination involving a corporate officer, not a mere employee, is not a simple labor problem but a matter that comes within the area of corporate affairs and management and is a corporate controversy in contemplation of the Corporation Code."
+
+*On jurisdiction conferred by law:*
+
+> "The long-established rule is that the jurisdiction over a subject matter is conferred by law. Perforce, Section 5 (c) of PD 902-A, as amended by Subsection 5.2, Section 5 of Republic Act No. 8799, which provides that the regional trial courts exercise exclusive jurisdiction over all controversies in the election or appointment of directors, trustees, officers or managers of corporations, partnerships or associations, applies in the case at bar."
+
+> "To emphasize, the determination of the rights of a corporate officer dismissed from his employment, as well as the corresponding liability of a corporation, if any, is an intra-corporate dispute subject to the jurisdiction of the regular courts."
+
+*On the effect of lack of jurisdiction:*
+
+> "As held in Leonor v. Court of Appeals, a void judgment for want of jurisdiction is no judgment at all. It cannot be the source of any right nor the creator of any obligation. All acts performed pursuant to it and all claims emanating from it have no legal effect. Hence, it can never become final and any writ of execution based on it is void."
+
+**Law and doctrines relied upon:**
+- **Art. 223 [now Art. 229], Labor Code** (10-day period; finality of NLRC decisions).
+- **Sec. 5(c), P.D. 902-A, as amended by Sec. 5.2, R.A. 8799** (RTC's exclusive jurisdiction over controversies in the election or appointment of directors, trustees, officers, or managers of corporations).
+- **Sec. 25, Corporation Code** (corporate officers).
+- **Sec. 9, B.P. Blg. 129, as amended by R.A. 7902** (CA's power to resolve factual issues in certiorari).
+- **WUP By-laws, Art. VI, Sec. 2 and Art. VIII, Secs. 1 and 6** (the University President as an officer and honorary Board member).
+- ***St. Martin Funeral Home v. NLRC*, 356 Phil. 811 (1998)**; ***Panuncillo v. CAP Philippines, Inc.*, 544 Phil. 256 (2007)**; ***PICOP Resources, Inc. v. Tañeca*, G.R. No. 160828 (2010)**.
+- ***Tabang v. NLRC*, 334 Phil. 424 (1997)**; ***Garcia v. Eastern Telecommunications Phils., Inc.*, 603 Phil. 438 (2009)**; ***Cosare v. Broadcom Asia, Inc.*, 726 Phil. 316 (2014)**; ***Okol v. Slimmers World International*, 623 Phil. 13 (2009)**.
+- ***Union Motors Corp. v. NLRC*, 373 Phil. 310 (1999)**; ***Leonor v. CA*, 326 Phil. 74 (1996)**.
+
+## Ratio Decidendi
+**On the remedy.** The 10-day finality period in Art. 223 does not bar a timely Rule 65 petition. The CA has an underlying power to scrutinize the acts of administrative agencies on questions of law and jurisdiction. WUP filed its petition 14 days after receiving the denial of its motion for reconsideration, which was within the 60-day period, so the CA should not have dismissed it on the basis of immutability.
+
+**On jurisdiction.** A person is a corporate officer when the position is created by the charter or by-laws and the officer is elected or appointed by the directors or stockholders. WUP's by-laws list the University President among its officers, and the Board, not a managing officer, installed Maglaya. The Board's use of the word "appointment" instead of "election" did not change that. The NLRC therefore erred when it gave weight to the manner of his appointment, his duties, salary, ID card, the personnel manual, and the check disbursement.
+
+A corporate officer's dismissal is always a corporate act. Under Sec. 5(c) of P.D. 902-A, as amended by R.A. 8799, the RTC has exclusive jurisdiction over such controversies. The NLRC's decision was thus void, and it never became final. Maglaya was ordered to reimburse the amount he had collected under the NLRC award.
+
+## Labor Dispute: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Not every dismissal is a labor dispute.** A termination dispute is a labor dispute within the Labor Arbiter's jurisdiction when the complainant is an ordinary employee. It is an intra-corporate controversy for the RTC when the complainant is a corporate officer.
+2. **Two-part test for corporate officers.** The position is created by the charter or by-laws, and the officer is elected (or appointed) by the directors or stockholders. A person listed in the by-laws is an officer, not a mere employee.
+3. **Manner of appointment is not controlling.** Appointment instead of election does not turn an officer into an employee. The NLRC also erred in relying on the control test, salary, benefits, and company documents to find an employment relationship.
+4. **Nature of a corporate officer's removal.** It is always a corporate act, regardless of the Board's reasons. It is a corporate controversy and not a simple labor problem.
+5. **Jurisdiction is conferred by law.** Under Sec. 5(c), P.D. 902-A, as amended by R.A. 8799, the RTC has exclusive jurisdiction over controversies in the election or appointment of officers.
+6. **Finality and certiorari.** An NLRC decision becomes final after 10 days under Art. 223, but a Rule 65 petition filed with the CA within 60 days from notice of the denial of the motion for reconsideration remains available, particularly on jurisdictional grounds. Courts have an underlying power to scrutinize agency acts on questions of law and jurisdiction.
+7. **Void judgments.** A decision of a tribunal without jurisdiction is void, never becomes final, and cannot support execution. Amounts collected under it must be reimbursed.
+8. **Related rulings.** *Cacho v. Balagtas* (two-tier test) and *Ellao v. BATELEC I* apply the same officer-versus-employee distinction.
+9. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the petition for review on certiorari filed by petitioner Wesleyan University-Philippines is hereby GRANTED. The assailed Resolution dated January 20, 2014 of the Court of Appeals in CA-G.R. SP No. 129196 is hereby REVERSED and SET ASIDE. Respondent Atty. Guillermo T. Maglaya, Sr. is hereby ORDERED to REIMBURSE the petitioner the amount of P2,505,208.75 awarded by the National Labor Relations Commission.
+>
+> SO ORDERED."
+
+*Notes: the decision itself cites "Article 223 (now Article 229)" for the 10-day appeal period. Sec. 25 of the Corporation Code has since been replaced by Sec. 24 of the Revised Corporation Code (R.A. 11232). Check current numbering before citing. The quotations are from the SC E-Library text (803 Phil. 722), with footnote markers removed. Please verify them against the official reporter before citing.*
