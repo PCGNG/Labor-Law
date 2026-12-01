@@ -1,1 +1,114 @@
+# 7K Corporation v. Albarico (G.R. No. 182295, 26 June 2013)
 
+*Note: the decision was promulgated on **26 June 2013**, not 2015 (712 Phil. 372, First Division, penned by Chief Justice Sereno). The case squarely fits your topic: it decides whether a Labor Arbiter or a voluntary arbitrator has jurisdiction over a termination dispute.*
+
+## Facts
+Albarico was a regular employee of 7K, a company selling water purifiers. He was promoted several times and received the President's Trophy for top distributor. 7K's chief operating officer terminated him, allegedly for poor sales performance. Albarico stopped reporting for work and submitted his money claims for arbitration before the NCMB. Under the parties' Submission Agreement, the issue was whether he was entitled to separation pay and the sales commission reserved for him.
+
+While the NCMB case was pending, Albarico also filed a complaint for illegal dismissal with money claims with the NLRC. The Labor Arbiter ruled for him. On 7K's appeal, the NLRC vacated that decision for forum shopping because the NCMB case was still pending, and this became final.
+
+In the NCMB case, 7K's position paper denied that Albarico was dismissed and claimed he abandoned his job. Albarico adopted the position paper he had filed with the Labor Arbiter, which claimed illegal dismissal. The Voluntary Arbitrator found that the dismissal was illegal and without due process, and awarded separation pay in lieu of reinstatement, backwages, and attorney's fees. The CA affirmed but deleted the attorney's fees. 7K elevated the case to the SC. It argued that:
+- under Art. 217 of the Labor Code, termination disputes belong exclusively to the Labor Arbiter, and
+- even if the Voluntary Arbitrator had jurisdiction, he exceeded it by deciding the legality of the dismissal and backwages, which the Submission Agreement did not mention.
+
+## Issues
+1. Can a voluntary arbitrator assume jurisdiction over a termination dispute, which the Labor Code generally places within the Labor Arbiter's original and exclusive jurisdiction?
+2. Did the voluntary arbitrator exceed his jurisdiction by deciding the legality of the dismissal and entitlement to backwages when the Submission Agreement mentioned only separation pay and sales commission?
+
+## Ruling
+1. **Yes.** By agreement of the parties, voluntary arbitrators may assume jurisdiction over a termination dispute.
+2. **No.** The issue of the legality of the dismissal was necessarily included in the Submission Agreement, and the voluntary arbitrator could award backwages on a finding of illegal dismissal.
+
+**Legal basis (verbatim):**
+
+*On the Labor Arbiter's jurisdiction and its exceptions:*
+
+> "Art. 217. Jurisdiction of the Labor Arbiters and the Commission.
+>
+> a. Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide, within thirty (30) calendar days after the submission of the case by the parties for decision without extension, even in the absence of stenographic notes, the following cases involving all workers, whether agricultural or non-agricultural:
+>
+> x x x x
+>
+> 2. Termination disputes;
+>
+> x x x x
+>
+> 6. Except claims for Employees Compensation, Social Security, Medicare and maternity benefits, all other claims arising from employer-employee relations, including those of persons in domestic or household service, involving an amount exceeding five thousand pesos (P5,000.00) regardless of whether accompanied with a claim for reinstatement."
+
+> "Thus, although the general rule under the Labor Code gives the labor arbiter exclusive and original jurisdiction over termination disputes, it also recognizes exceptions. One of the exceptions is provided in Article 262 of the Labor Code."
+
+> "The phrase "Except as otherwise provided under this Code" refers to the following exceptions:
+>
+> A. Art. 217. Jurisdiction of Labor Arbiters . . .
+>
+> x x x x
+>
+> (c) Cases arising from the interpretation or implementation of collective bargaining agreement and those arising from the interpretation or enforcement of company procedure/policies shall be disposed of by the Labor Arbiter by referring the same to the grievance machinery and voluntary arbitrator as may be provided in said agreement.
+>
+> B. Art. 262. Jurisdiction over other labor disputes. The Voluntary Arbitrator or panel of Voluntary Arbitrators, upon agreement of the parties, shall also hear and decide all other labor disputes including unfair labor practices and bargaining deadlocks."
+
+> "From the above discussion, it is clear that voluntary arbitrators may, by agreement of the parties, assume jurisdiction over a termination dispute such as the present case, contrary to the assertion of petitioner that they may not."
+
+*On San Jose v. NLRC:*
+
+> "We also said in the same case that "[t]he labor disputes referred to in the same Article 262 [of the Labor Code] can include all those disputes mentioned in Article 217 over which the Labor Arbiter has original and exclusive jurisdiction.""
+
+*On the claim for separation pay being premised on illegal dismissal:*
+
+> "We rule that although petitioner correctly contends that separation pay may in fact be awarded for reasons other than illegal dismissal, the circumstances of the instant case lead to no other conclusion than that the claim of respondent Albarico for separation pay was premised on his allegation of illegal dismissal. Thus, the voluntary arbitrator properly assumed jurisdiction over the issue of the legality of his dismissal."
+
+> "The foregoing findings indisputably prove that the issue of separation pay emanates solely from respondent's allegation of illegal dismissal. In fact, petitioner itself acknowledged the issue of illegal dismissal in its position paper submitted to the NCMB."
+
+*On estoppel and the absurdity of deciding separation pay in a vacuum:*
+
+> "Thus, it is now estopped from claiming that the issue before the NCMB does not include the issue of the legality of the dismissal of respondent. Besides, there has to be a reason for deciding the issue of respondent's entitlement to separation pay. To think otherwise would lead to absurdity, because the voluntary arbitrator would then be deciding that issue in a vacuum. The arbitrator would have no basis whatsoever for saying that Albarico was entitled to separation pay or not if the issue of the legality of respondent's dismissal was not resolve first."
+
+*On the voluntary arbitrator's authority to determine the scope of the submission (Sime Darby):*
+
+> "Moreover, we have ruled in Sime Darby Pilipinas, Inc. v. Deputy Administrator Magsalin that a voluntary arbitrator has plenary jurisdiction and authority to interpret an agreement to arbitrate and to determine the scope of his own authority when the said agreement is vague — subject only, in a proper case, to the certiorari jurisdiction of this Court."
+
+*On backwages:*
+
+> "Consequently, we also rule that the voluntary arbitrator may award backwages upon a finding of illegal dismissal, even though the issue of entitlement thereto is not explicitly claimed in the Submission Agreement. Backwages, in general, are awarded on the ground of equity as a form of relief that restores the income lost by the terminated employee by reason of his illegal dismissal."
+
+> "Besides, "since arbitration is a final resort for the adjudication of disputes," the voluntary arbitrator in the present case can assume that he has the necessary power to make a final settlement. Thus, we rule that the voluntary arbitrator correctly assumed jurisdiction over the issue of entitlement of respondent Albarico to backwages on the basis of the former's finding of illegal dismissal."
+
+**Law and doctrines relied upon:**
+- **Art. 217(a)(2) and (6), Labor Code** (the Labor Arbiter's original and exclusive jurisdiction over termination disputes), now renumbered Art. 224.
+- **Art. 217(c), Labor Code** (referral of CBA and company policy cases to the grievance machinery and voluntary arbitrator).
+- **Art. 262, Labor Code** (jurisdiction of voluntary arbitrators over other labor disputes upon agreement of the parties), now renumbered Art. 275.
+- **Art. 283, Labor Code** (authorized causes; separation pay), cited by the Court as an example where separation pay is awarded without illegal dismissal.
+- ***San Jose v. NLRC*, 355 Phil. 759 (1998)** (the labor disputes in Art. 262 can include all disputes in Art. 217).
+- ***Sime Darby Pilipinas, Inc. v. Magsalin*, 259 Phil. 658 (1989)** (the voluntary arbitrator may interpret the submission agreement and determine the scope of his authority).
+- ***Torillo v. Leogardo*, 274 Phil. 758 (1991)** (backwages are awarded in equity).
+- ***Ludo v. Saornido*, 443 Phil. 554 (2003)** (arbitration is a final resort).
+- ***Eastern Paper Mills v. NLRC*, 252 Phil. 618 (1989)**; ***Hinatuan Mining Corp. v. NLRC*, 335 Phil. 1090 (1997)**; ***US Lines v. Acting Minister of Labor*, 202 Phil. 729 (1982)** (instances of separation pay apart from illegal dismissal).
+
+## Ratio Decidendi
+Art. 217 vests the Labor Arbiter with original and exclusive jurisdiction over termination disputes, but it begins with the clause "Except as otherwise provided under this Code." Art. 262 is one such exception. It allows voluntary arbitrators, upon the parties' agreement, to hear and decide all other labor disputes. These can include disputes that Art. 217 places under the Labor Arbiter. A termination dispute may thus be taken to a voluntary arbitrator by agreement.
+
+Albarico's claim for separation pay was premised entirely on his allegation of illegal dismissal. 7K itself acknowledged the issue of illegal dismissal in its NCMB position paper, and the NLRC had dismissed the labor case for forum shopping because both forums involved that same issue. 7K was estopped from claiming that illegal dismissal was not before the arbitrator. It would be absurd for the arbitrator to decide on separation pay without first resolving whether the dismissal was legal.
+
+Where a submission agreement is vague, the voluntary arbitrator has plenary authority to interpret it and determine his own jurisdiction, subject to certiorari. Illegal dismissal is not a two-tiered issue. Backwages follow from a finding of illegal dismissal as equitable relief, and arbitration is a final resort for adjudicating disputes.
+
+## Termination Dispute: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **General rule.** Termination disputes are within the original and exclusive jurisdiction of the Labor Arbiter (Art. 217(a)(2)).
+2. **Exception.** Under Art. 262, voluntary arbitrators may, by agreement of the parties, hear and decide all other labor disputes, including termination disputes.
+3. **Agreement required.** The voluntary arbitrator's jurisdiction depends on the parties' agreement to submit the dispute. Voluntary arbitrators do not have it by default.
+4. **Scope of the submission.** The voluntary arbitrator has plenary authority to interpret a vague agreement to arbitrate and determine the scope of his authority. Related issues necessarily included in the submission may be decided.
+5. **Separation pay is not always tied to illegal dismissal.** It may be awarded for authorized causes (Art. 283), for social justice considerations after a valid dismissal for just cause, or for established company practice. When the claim for separation pay is premised on illegal dismissal, the legality of the dismissal is the core issue.
+6. **Social justice separation pay.** Even then, the validity of the dismissal must be resolved first.
+7. **Backwages.** The voluntary arbitrator may award backwages on a finding of illegal dismissal, even if not mentioned in the submission agreement.
+8. **Estoppel.** A party that acknowledged the issue of illegal dismissal in its pleadings cannot later argue it was not submitted.
+9. **Forum shopping.** Filing a termination complaint with the NLRC while a voluntary arbitration over the same dispute is pending constitutes forum shopping, which was the basis for the NLRC's dismissal here.
+10. **Judicial review.** The voluntary arbitrator's determination of his own jurisdiction is subject to the SC's certiorari jurisdiction.
+11. **Venue.** The decision does not discuss territorial venue.
+
+## Fallo
+> "WHEREFORE, premises considered, the instant Petition is DENIED. The 18 September 2007 Decision and 17 March 2008 Resolution of the Court of Appeals in CA-G.R. SP No. 92526, are hereby AFFIRMED.
+>
+> SO ORDERED."
+
+*Notes: the article numbers cited in the decision have since been renumbered (Art. 217 is now Art. 224, Art. 262 is now Art. 275, and Art. 283 is now Art. 298). Check current numbering before citing. The Art. 217 text in the E-Library page is jumbled, so I quoted the passages in the order that preserves the Court's meaning. Please verify the quotations against the official reporter (712 Phil. 372) before citing.*
