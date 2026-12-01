@@ -1,31 +1,95 @@
 Norma Cacho and North Star International Travel, Inc. v. Virginia D. Balagtas
-
 G.R. No. 202974, February 07, 2018
 
-Second Division, Peralta, J.
-Facts	Virginia D. Balagtas was an incorporator, stockholder, and the Executive Vice President (EVP) of North Star International Travel, Inc. Under the by-laws of North Star, the officers of the corporation included the President, Vice President, Secretary, and Treasurer, alongside such other officers as the Board may create. Balagtas had served continuously as EVP since the corporation's inception. In March 2004, the Board passed a resolution abolishing the position of EVP and terminating Balagtas's services. Balagtas filed a complaint for illegal dismissal with prayer for reinstatement and backwages before the Labor Arbiter. Petitioners filed a Motion to Dismiss on the ground of lack of jurisdiction, arguing that Balagtas was a corporate officer and that her separation was an intra-corporate controversy falling within the exclusive jurisdiction of the Regional Trial Court (RTC) designated as a Special Commercial Court. The Labor Arbiter, NLRC, and Court of Appeals ruled that the Labor Arbiter had jurisdiction because the position of "Executive Vice President" was not explicitly designated in the by-laws as a named corporate office.
-Issue	Whether the termination of petitioner Balagtas as Executive Vice President is a labor dispute falling within the jurisdiction of the Labor Arbiter or an intra-corporate controversy triable exclusively by the Regional Trial Court acting as a Special Commercial Court.
-Held	The case involves an INTRA-CORPORATE CONTROVERSY falling within the exclusive jurisdiction of the Regional Trial Court; the Labor Arbiter and NLRC have NO JURISDICTION.
+*Note: the "questions/requirement" field in your request was blank. Since the topic is jurisdiction and venue of labor disputes, the digest below covers who has jurisdiction (the Labor Arbiter or the regular courts) and the related rules on raising lack of jurisdiction. The Court did not rule on venue in this case.*
 
+## Facts
+Balagtas was an original incorporator and director of North Star, a travel agency. She served as its General Manager and later as Executive Vice President and Chief Executive Officer. North Star's by-laws provide that the Board of Directors shall elect "one or more Vice-President," and that vice presidents' duties may be assigned by the Board or the President. A Secretary's Certificate showed that the Board elected Balagtas as Executive Vice President.
 
-Verbatim Legal Basis:
+The Board suspended Balagtas for 30 days over questionable transactions and documents she allegedly entered into without authority. While suspended, she tried to resume her position as Executive Vice President and was prevented from doing so. She filed a complaint for constructive dismissal against North Star and its President, Cacho, before the Labor Arbiter. She sought separation pay in lieu of reinstatement, backwages, commissions, and damages.
 
-Section 5(c), Presidential Decree No. 902-A (as transferred by Section 5.2 of R.A. No. 8799 to the RTC):
+North Star and Cacho participated in the proceedings before the Labor Arbiter, who ruled for Balagtas. On appeal to the NLRC, North Star and Cacho argued for the first time that Balagtas was a corporate officer, so her dismissal was an intra-corporate controversy outside the Labor Arbiter's jurisdiction. The NLRC dismissed the complaint for lack of jurisdiction. The CA reversed and reinstated the Labor Arbiter's decision. North Star and Cacho elevated the case to the SC.
 
-"Sec. 5. In addition to the regulatory and adjudicative functions of the Securities and Exchange Commission over organizations, businesses, and other operations of the corporation, it shall have original and exclusive jurisdiction to hear and decide cases involving:
+## Issues
+1. Is the dismissal of Balagtas, North Star's Executive Vice President, an intra-corporate controversy within the jurisdiction of the regular courts, or an ordinary labor dispute within the jurisdiction of the Labor Arbiter?
+2. Are North Star and Cacho estopped from questioning the Labor Arbiter's jurisdiction after actively participating in the proceedings and obtaining an unfavorable judgment?
 
-(c) Controversies in the election or appointments of directors, trustees, officers or managers of such corporations, partnerships or associations."
+## Ruling
+1. **It is an intra-corporate controversy.** Balagtas was a corporate officer, and her dismissal was intimately linked to her corporate office. The Labor Arbiter had no jurisdiction.
+2. **No, they are not estopped.** Jurisdiction may be raised at any stage, even on appeal.
 
+**Legal basis (verbatim):**
 
-Article 224 [formerly Article 217], Labor Code of the Philippines:
+*On the two-tier test:*
 
-"Art. 224. Jurisdiction of the Labor Arbiters and the Commission. — (a) Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide... the following cases involving all workers:
+> "At the onset, We agree with the appellate court's ruling that a two-tier test must be employed to determine whether an intra-corporate controversy exists in the present case, viz.: (a) the relationship test, and (b) the nature of the controversy test. This is consistent with the Court's rulings in Reyes v. Regional Trial Court of Makati, Branch 142, Speed Distributing Corporation v. Court of Appeals, and Real v. Sangu Philippines, Inc."
 
-(2) Cases involving termination disputes..."
-Ratio Decidendi	1. Tests for Intra-Corporate Controversy: To determine whether a dispute involves an intra-corporate controversy, courts apply the two-tier test: (a) the relationship test; and (b) the nature of the controversy test.
+*On the relationship test:*
 
-2. Application of the Tests: Under the relationship test, Balagtas was an incorporator, significant stockholder, director, and officer of North Star. Under the nature of the controversy test, the dispute pertained directly to the board's exercise of corporate prerogative to abolish the executive vice presidential position and remove a high corporate officer pursuant to internal corporate governance. Because the corporate by-laws authorized the board to establish other offices, and the position was held by a founding corporate stakeholder whose removal stemmed directly from board resolutions, the matter is an intra-corporate dispute cognizable exclusively by the RTC sitting as a Special Commercial Court.
-Fallo	WHEREFORE, premises considered, the petition is GRANTED. The Decision dated November 25, 2011 and the Resolution dated July 10, 2012 of the Court of Appeals in CA-G.R. SP No. 104768 are REVERSED and SET ASIDE. The complaint for illegal dismissal filed by respondent Virginia D. Balagtas before the Labor Arbiter is DISMISSED for lack of jurisdiction, without prejudice to her filing an appropriate action before the proper Regional Trial Court.
+> "A dispute is considered an intra-corporate controversy under the relationship test when the relationship between or among the disagreeing parties is any one of the following: (a) between the corporation, partnership, or association and the public; (b) between the corporation, partnership, or association and its stockholders, partners, members, or officers; (c) between the corporation, partnership, or association and the State as far as its franchise, permit or license to operate is concerned; and (d) among the stockholders, partners, or associates themselves."
 
+*On who is a corporate officer:*
 
-SO ORDERED.
+> "In Easy call Communications Phils., Inc. v. King, the Court ruled that a corporate office is created by the charter of the corporation and the officer is elected thereto by the directors or stockholders. In other words, one shall be considered a corporate officer only if two conditions are met, viz.: (1) the position occupied was created by charter/by-laws, and (2) the officer was elected (or appointed) by the corporation's board of directors to occupy said position."
+
+> "Section 25 of the Corporation Code explicitly provides for the election of the corporation's president, treasurer, secretary, and such other officers as may be provided for in the by-laws. In interpreting this provision, the Court has ruled that if the position is other than the corporate president, treasurer, or secretary, it must be expressly mentioned in the bylaws in order to be considered as a corporate office."
+
+> "At this point, it is best to emphasize that the manner of creation (i.e., under the express provisions of the Corporation Code or by-laws) and the manner by which it is filled (i.e., by election or appointment of the board of directors) are sufficient in vesting a position the character of a corporate office."
+
+> "Based on the above discussion, as Executive Vice President, respondent Balagtas was one of petitioner North Star's corporate officers. Thus, there is an intra-corporate relationship existing between the parties."
+
+*On the nature of the controversy test:*
+
+> "The existence of an intra-corporate controversy does not wholly rely on the relationship of the parties. The incidents of their relationship must also be considered. Thus, under the nature of the controversy test, the disagreement must not only be rooted in the existence of an intra-corporate relationship, but must as well pertain to the enforcement of the parties' correlative rights and obligations under the Corporation Code and the internal and intra-corporate regulatory rules of the corporation. If the relationship and its incidents are merely incidental to the controversy or if there will still be conflict even if the relationship does not exist, then no intra-corporate controversy exists."
+
+> "In other words, the dismissal must relate to any of the circumstances and incidents surrounding the parties' intra-corporate relationship. To be considered an intra-corporate controversy, the dismissal of a corporate officer must have something to do with the duties and responsibilities attached to his/her corporate office or performed in his/her official capacity."
+
+*Application:*
+
+> "From these, it is clear that the termination complained of is intimately and inevitably linked to respondent Balagtas's role as petitioner North Star's Executive Vice President: first, the alleged misappropriations were committed by respondent Balagtas in her capacity as vice president, one of the officers responsible for approving the disbursements and signing the checks. And, second, these alleged misappropriations breached petitioners Cacho's and North Star's trust and confidence specifically reposed in respondent Balagtas as vice president.
+>
+> That all these incidents are adjuncts of her corporate office lead the Court to conclude that respondent Balagtas's dismissal is an intra-corporate controversy, not a mere labor dispute."
+
+*On estoppel and jurisdiction:*
+
+> "The Court has already held that the ruling in Tijam v. Sibonghanoy remains only as an exception to the general rule. Estoppel by laches will only bar a litigant from raising the issue of lack of jurisdiction in exceptional cases similar to the factual milieu of Tijam v. Sibonghanoy. To recall, the Court in Tijam v. Sibonghanoy ruled that the plea of lack of jurisdiction may no longer be raised for being barred by laches because it was raised for the first time in a motion to dismiss filed almost 15 years after the questioned ruling had been rendered.
+>
+> These exceptional circumstances are not present in this case. Thus, the general rule must apply: that the issue of jurisdiction may be raised at any stage of the proceedings, even on appeal, and is not lost by waiver or by estoppel."
+
+> "The principle of estoppel cannot be invoked to prevent this Court from taking up the question, which has been apparent on the face of the pleadings since the start of the litigation before the Labor Arbiter. In the case of Dy v. NLRC, supra, the Court, citing the case of Calimlim v. Ramirez, reiterated that the decision of a tribunal not vested with appropriate jurisdiction is null and void. Again, the Court in Southeast Asian Fisheries Development Center-Aquaculture Department v. NLRC restated the rule that the invocation of estoppel with respect to the issue of jurisdiction is unavailing because estoppel does not apply to confer jurisdiction upon a tribunal that has none over the cause of action. The instant case does not provide an exception to the said rule."
+
+**Law and doctrines relied upon:**
+- **Sec. 25, Corporation Code** (corporate officers).
+- **Sec. 36(5), Corporation Code** (power to adopt by-laws).
+- **North Star's By-laws, Art. IV, Secs. 1 and 4.**
+- **Two-tier test** (relationship test and nature of the controversy test): *Reyes v. RTC of Makati, Branch 142*; *Speed Distributing Corp. v. CA*; *Real v. Sangu Philippines, Inc.*
+- ***Easycall Communications Phils., Inc. v. King*.**
+- ***Matling Industrial and Commercial Corp. v. Coros*.**
+- ***Philippine School of Business Administration v. Leano*** (the relationship of a person to a corporation is determined by the incidents of the relationship as they actually exist).
+- ***Cosare v. Broadcom Asia, Inc.*** (the GIS does not determine whether an office is corporate).
+- **Estoppel on jurisdiction:** ***Tijam v. Sibonghanoy*** (exception only), ***Espino v. NLRC***, ***Dy v. NLRC***, ***Calimlim v. Ramirez***, and ***SEAFDEC-AQD v. NLRC***.
+
+## Ratio Decidendi
+A dispute is intra-corporate only if both tests are met. Under the relationship test, Balagtas was a corporate officer. The position of Executive Vice President is covered by the by-laws' phrase "one or more Vice-President," and the Board elected her to it, so she was an officer, not a mere employee. The GIS entry and the fact that the President assigned her duties were irrelevant.
+
+Under the nature of the controversy test, her dismissal was linked to her corporate office. She claimed she was removed without Board authorization and sought reinstatement as Executive Vice President. North Star's grounds were misappropriation and loss of the Board's trust in her as vice president. A corporate officer's dismissal is not automatically intra-corporate. It is so only where it relates to the duties and incidents of the corporate office.
+
+Because the case was an intra-corporate controversy, the Labor Arbiter had no jurisdiction. Estoppel by laches did not apply because *Tijam v. Sibonghanoy* is an exception, and estoppel cannot confer jurisdiction on a tribunal that has none.
+
+## Jurisdiction in Labor Disputes: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Not every dispute involving a worker is a labor dispute.** If the controversy is intra-corporate, the Labor Arbiter and NLRC have no jurisdiction. Intra-corporate controversies belong to the regular courts, per the NLRC's citation of R.A. 8799 in this case.
+2. **Two-tier test.** Both tests must be satisfied: the relationship test and the nature of the controversy test.
+3. **Who is a corporate officer.** The position must be created by the Corporation Code or by-laws, and the Board must have elected or appointed the person to it.
+4. **Positions beyond president, treasurer, and secretary** must be expressly mentioned in the by-laws. A by-law phrase such as "one or more Vice-President" can cover variants such as Executive Vice President.
+5. **Not conclusive.** The GIS listing, the job title, and who determines duties do not decide whether an office is corporate.
+6. **Nature of the dismissal.** A corporate officer's dismissal is intra-corporate only if it relates to the duties and incidents of the corporate office.
+7. **Estoppel and jurisdiction.** Jurisdiction over the subject matter can be raised at any stage, even on appeal. It is not lost by waiver or estoppel. Estoppel by laches under *Tijam v. Sibonghanoy* applies only in exceptional, similar circumstances. A decision of a tribunal without jurisdiction is null and void.
+
+## Fallo
+> "WHEREFORE, the petition is hereby GRANTED. The Decision dated November 9, 2011 and Resolution dated August 6, 2012 of the Court of Appeals in CA-G.R. SP No. 111637 are SET ASIDE. NLRC-NCR Case No. 04-04736-04 is dismissed for lack of jurisdiction, without prejudice to the filing of an appropriate case before the proper tribunal.
+>
+> SO ORDERED."
+
+*Notes: the quotations are from the SC E-Library text (825 Phil. 597), with footnote markers removed. Please verify them against the official reporter (825 SCRA 597) before citing. The Court did not tackle venue, such as the territorial venue rules under the NLRC Rules of Procedure. Sec. 25 of the Corporation Code has since been replaced by Sec. 24 of the Revised Corporation Code (R.A. 11232), so check the current provision if you need it for review.*
