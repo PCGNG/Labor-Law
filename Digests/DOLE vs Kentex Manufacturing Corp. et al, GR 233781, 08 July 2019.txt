@@ -1,0 +1,83 @@
+# DOLE v. Kentex Manufacturing Corp. (G.R. No. 233781, 8 July 2019)
+
+**This case does not discuss compulsory arbitration, and it does not rule on jurisdiction or venue as such.** I read the full decision (856 Phil. 137, First Division, penned by Justice Del Castillo). The SC resolved only whether the CA could modify a DOLE Regional Director's compliance order that had become final because the respondents failed to appeal it to the DOLE Secretary on time. The decision does not discuss the DOLE's visitorial and enforcement power under Art. 128, compulsory arbitration, the SOLE's assumption of jurisdiction under Art. 278(g), or venue.
+
+Compulsory arbitration, in the labor law sense, means the SOLE's assumption of jurisdiction over a dispute in an industry indispensable to the national interest, or its certification to the NLRC (see the earlier *MKP v. PLDT* brief). The DOLE's labor standards enforcement in this case is a different kind of proceeding. The closest link to your topic is the DOLE's own appellate procedure for compliance orders. I briefed the case on that basis. If you meant a different case on compulsory arbitration, send it and I'll prepare that instead.
+
+## Facts
+A fire at Kentex's factory killed 72 workers and injured others. DOLE personnel inspected the premises and found that Kentex had contracted with CJC Manpower Services to deploy workers. DOLE Regional Office No. III found CJC to be an unregistered private recruitment and placement agency that violated occupational health and safety and labor standards, and it declared CJC a labor-only contractor of Kentex.
+
+DOLE-NCR held a mandatory conference. Kentex, its Chairman Ang, and its Chief Finance Officer Ong were made parties. CJC's representatives admitted that there was no service contract with Kentex or employment contract with the workers. Kentex remitted P230 a day per worker, of which each worker received only P202.50 after CJC's deductions. Kentex and its officers participated and filed a position paper, but their records had been destroyed in the fire.
+
+DOLE-NCR rejected their defenses and ordered Kentex and/or Ang and/or Ong to pay 57 workers P1,440,641.39 in underpaid wages and benefits within 10 days. Only Ong moved for reconsideration. DOLE-NCR informed him that a motion for reconsideration was the wrong remedy, and that the proper remedy was an appeal to the DOLE Secretary within 10 days under Department Order No. 131-13. He never appealed.
+
+Kentex and Ong filed a Rule 43 petition with the CA. The CA noted that Rule 43 was the wrong remedy and that the order was already final and executory for lack of appeal. It nonetheless ruled on the merits, affirmed the order, and absolved Ong from monetary liability because there was no showing of bad faith or wrongdoing on his part. DOLE elevated the case to the SC.
+
+## Issue
+Could the CA modify a DOLE Regional Director's compliance order, discharging a corporate officer from liability, after the order had become final and executory because he failed to appeal it to the DOLE Secretary within the 10-day period provided by DOLE's rules?
+
+## Ruling
+No. The order became final when the 10-day period to appeal to the DOLE Secretary lapsed. A motion for reconsideration did not stop the period. A final order is immutable, so the CA could not modify it. The SC reversed the CA and reinstated the DOLE-NCR order holding Ong solidarily liable.
+
+**Legal basis (verbatim):**
+
+*On the appeal period and the ineffectiveness of the motion for reconsideration:*
+
+> "Both the DOLE-NCR and the CA correctly ruled that the June 26, 2015 Order had already become final and executory in view of the failure of respondents Kentex and Ong to appeal therefrom to the Secretary of Labor. Notice ought to be taken of the fact that, at the time the DOLE-NCR rendered its ruling, Department Order No. 131-13 Series of 2013 was the applicable rule of procedure. The pertinent provision states:
+>
+> Rule 11, Section 1. Appeal. – The Compliance Order may be appealed to the Office of the Secretary of Labor and Employment by filing a Memorandum of Appeal, furnishing the other party with a copy of the same, within ten (10) days from receipt thereof. No further motion for extension of time shall be entertained.
+>
+> A mere notice of appeal shall not stop the running of the period within which to file an appeal."
+
+> "Here, instead of filing an appeal with the DOLE Secretary, Ong moved for a reconsideration of the subject Order; needless to say, this did not halt or stop the running of the period to elevate the matter to the DOLE Secretary. Indeed, the DOLE-NCR took no action at all on Ong's motion for reconsideration; in fact, it categorically informed Ong that his resort to the filing of a motion for reconsideration was procedurally infirm. The June 26, 2015 Order having become final, it could no longer be altered or modified by discharging or releasing Ong from his accountability."
+
+*On the claim of futility of appeal (quoting the CA):*
+
+> "[Kentex and Ong King Guan's] contention that the Secretary has already prejudged their liability in her pronouncements before the media, such that an appeal to her would be an exercise in futility, is untenable. We have the rules. And, as heretofore stated, failure to conform to the rules regarding appeal will render the judgment final and executory. True, litigation is not a game of technicalities. It is equally true, however, that every case must be presented in accordance with the prescribed procedure to ensure an orderly and speedy administration of justice. The failure, therefore, of petitioners to comply with the settled procedural rules justifies the dismissal of the present petition."
+
+*On due process:*
+
+> "Neither was there merit in respondents' claim that they had been denied or deprived of due process. The facts clearly disclose that they had substantially participated in the proceedings before the DOLE-NCR from the mandatory conference up to the filing of a position paper where their side was sufficiently heard. It is axiomatic that "[t]he observance of fairness in the conduct of any investigation is at the very heart of procedural due process. The essence of due process is to be heard, and, as applied to administrative proceedings, this means a fair and reasonable opportunity to explain one's side, or an opportunity to seek a reconsideration of the action or ruling complained of.""
+
+*On immutability of final judgments (quoting Mocorro, Jr. v. Ramirez):*
+
+> "A decision that has acquired finality becomes immutable and unalterable. This quality of immutability precludes the modification of a final judgment, even if the modification is meant to correct erroneous conclusions of fact and law. And this postulate holds true whether the modification is made by the court that rendered it or by the highest court in the land. The orderly administration of justice requires that, at the risk of occasional errors, the judgments/resolutions of a court must reach a point of finality set by the law. The noble purpose is to write finis to dispute once and for all. This is a fundamental principle in our justice system, without which there would be no end to litigations. Utmost respect and adherence to this principle must always be maintained by those who exercise the power of adjudication. Any act, which violates such principle, must immediately be struck down. Indeed, the principle of conclusiveness of prior adjudications is not confined in its operation to the judgments of what are ordinarily known as courts, but extends to all bodies upon which judicial powers had been conferred."
+
+> "The only exceptions to the rule on the immutability of final judgments are (1) the correction of clerical errors, (2) the so-called nunc pro tunc entries which cause no prejudice to any party, and (3) void judgments."
+
+*Application:*
+
+> "Thus, it is self-evident that the CA committed serious error when it ordered the discharge or release of Ong from the obligations of Kentex. The reason is elemental in its simplicity: contrary to settled, unrelenting jurisprudence, it unconsciously and egregiously sought to alter and modify, as indeed it altered and modified, an already final and executory verdict."
+
+> "In the absence of any showing that the CA's modification or alteration of the subject Order falls within the exceptions to the rule on the immutability of final judgments, the DOLE-NCR's June 26, 2015 Order must be upheld and respected."
+
+**Law and doctrines relied upon:**
+- **Rule 11, Sec. 1, D.O. No. 131-13, Series of 2013 (Rules on Labor Laws Compliance System)** (10-day appeal of a compliance order to the DOLE Secretary). The CA cited Rule XV, Sec. 1, D.O. 131-B, Series of 2016, which echoes it.
+- **Sec. 14, D.O. No. 18-A, Series of 2011** (mandatory registration of contractors; failure to register raises a presumption of labor-only contracting), cited in the DOLE findings.
+- **R.A. 8188** (double indemnity for violation of prescribed wage rates), cited in the DOLE-NCR order.
+- **Sec. 31, Corporation Code** (liability of directors, trustees, or officers), cited by the CA. The SC did not rule on this.
+- **Doctrine of immutability of final judgments** and its three exceptions (*Mocorro, Jr. v. Ramirez*, 582 Phil. 357 (2008)).
+- **Procedural due process in administrative proceedings** (*Vivo v. Philippine Amusement and Gaming Corp.*, 721 Phil. 34 (2013)).
+
+## Ratio Decidendi
+The DOLE-NCR order was a compliance order under the DOLE's labor laws compliance system, and under D.O. 131-13 it could be appealed to the DOLE Secretary only by a memorandum of appeal within 10 days. Ong's motion for reconsideration was not the proper remedy and did not stop the period, and the DOLE-NCR rejected it as procedurally infirm. The order thus became final.
+
+Kentex and Ong could not avoid finality by arguing that appeal to the DOLE Secretary would be futile because she had prejudged the case in media statements. The rules on appeal apply, and failure to conform makes the judgment final. They also could not claim denial of due process, since they participated from the mandatory conference through the position paper.
+
+A final judgment is immutable even if erroneous. The three exceptions (clerical errors, *nunc pro tunc* entries, void judgments) did not apply. The CA therefore erred when it discharged Ong from liability, and the DOLE-NCR order was reinstated. The SC did not rule on whether Ong should be liable as a corporate officer, since the finality of the order disposed of the issue.
+
+## Relation to Your Topic (Compulsory Arbitration, Jurisdiction, and Venue)
+These points are drawn from the facts and the quoted passages above.
+- **Compulsory arbitration.** Not involved. The DOLE-NCR was enforcing labor standards through its compliance system.
+- **Forum and remedy.** The decision shows the DOLE's internal appeal path: from the Regional Director's compliance order to the DOLE Secretary by memorandum of appeal within 10 days. The CA noted that judicial review of the DOLE Secretary's decision is by Rule 65 certiorari, not Rule 43, although the SC did not decide that point.
+- **Jurisdiction.** The DOLE Regional Director's authority to issue the compliance order was not contested. Kentex and Ong did not challenge it before the SC.
+- **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the Petition is hereby GRANTED. The Court of Appeals' Decision dated March 27, 2017 insofar as it holds respondent Ong King Guan not liable for the monetary awards specified in the June 26, 2015 Order is hereby REVERSED and SET ASIDE. The June 26, 2015 Order of the Department of Labor and Employment, National Capital Region, finding respondent Ong King Guan solidarily liable to pay the employees named in the Order the amount of Php1,440,641.39 is hereby REINSTATED.
+>
+> Costs against respondents.
+>
+> SO ORDERED."
+
+*Notes: D.O. 131-13 has since been superseded by D.O. 131-B, Series of 2016, and later issuances, so check the current DOLE rules on the appeal of compliance orders before citing. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (856 Phil. 137) before citing.*
