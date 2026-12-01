@@ -2,7 +2,7 @@
 
 *Note: the petitioner's name is **Baronda**, not "Boronda" (771 Phil. 56, First Division, penned by Justice Bersamin). Your topic is jurisdiction and venue of labor disputes, so the brief highlights the CA's appellate jurisdiction over voluntary arbitrators' orders and the nature of the reinstatement order the Court analyzed. The Court did not discuss venue.*
 
-## Facts
+## Fact
 Baronda was a mud press truck driver at HIDECO. He hit HIDECO's transmission lines while driving a dump truck and caused a total factory blackout. After an investigation, HIDECO dismissed him for negligence. Baronda and another dismissed employee filed an illegal dismissal complaint with the Voluntary Arbitrator at the NCMB.
 
 The Voluntary Arbitrator found the dismissal illegal and ordered Baronda reinstated. He treated Baronda's separation period as suspension without pay and ordered him to pay HIDECO P26,484.41 in damages in installments. HIDECO's motion for reconsideration was denied, and HIDECO reinstated Baronda only on September 29, 2000.
@@ -11,7 +11,7 @@ Baronda then moved for a writ of execution for his reinstatement wages, 13th mon
 
 HIDECO filed a Rule 65 petition for certiorari with the CA 56 days after receiving the order, claiming grave abuse of discretion. The CA treated the petition as a Rule 43 petition for review and annulled the order. The CA reasoned that the award contained no backwages and that Art. 223 applies only to Labor Arbiter decisions, not to Voluntary Arbitrators. Baronda elevated the case to the SC.
 
-## Issues
+## Issue
 1. Did the CA err in granting HIDECO's petition for certiorari against the Voluntary Arbitrator's order, where the proper remedy was an appeal by petition for review under Rule 43?
 2. Is the reinstatement aspect of a Voluntary Arbitrator's decision immediately executory pending appeal, like a Labor Arbiter's reinstatement order under Art. 223?
 
