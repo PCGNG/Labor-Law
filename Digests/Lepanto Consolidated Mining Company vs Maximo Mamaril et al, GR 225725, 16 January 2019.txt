@@ -1,1 +1,76 @@
+# Lepanto Consolidated Mining Co. v. Mamaril (G.R. No. 225725, 16 January 2019)
 
+**Important: this case does not decide any issue on jurisdiction, venue, or compulsory arbitration.** I read the full SC decision (845 Phil. 818). The Court ruled only on (1) whether a security guard was dismissed for just cause (loss of trust and confidence) and (2) the overtime, holiday, and rest day pay claims. Neither the parties nor the Court raised the jurisdiction of the Labor Arbiter or NLRC, venue, or arbitration. The strike mentioned in the facts is only background to the overtime claims. In the Philippine labor setting, "compulsory arbitration" usually refers to the SOLE's assumption or certification of a dispute under Art. 278(g), which the SC discussed in *MKP v. PLDT* (the previous brief).
+
+I did not invent a jurisdiction issue. Below is the brief on what the case actually holds, with a note at the end on how it relates to your topic. If you have a different case in mind, send it and I'll brief that.
+
+## Facts
+Lepanto hired Mamaril as a security guard and assigned him to its Security Reaction Force (SRF), a group of guards on duty and on call around the clock for special assignments. SRF members received free rice and housing, an additional P20 daily rate, and overtime pay equivalent to one hour per day. Mamaril was later reassigned from the SRF to regular surface guard duty at the Tubo Collar gate.
+
+One night, two Lepanto intelligence guards watching from about 40 meters away reported seeing Mamaril open the man door of the gate, after which something was loaded into a tricycle. The tricycle's passenger, an employee named Sumibang, was apprehended with skinned copper wires. Mamaril denied involvement. He said he was on roving patrol and admitted only that he failed to padlock the man door. Lepanto found him guilty of qualified theft through conspiracy and dismissed him for dishonesty and breach of trust.
+
+Mamaril filed an illegal dismissal complaint with the NLRC Regional Arbitration Branch. Other SRF guards filed separate complaints for overtime pay, rest day pay, and night shift differentials, claiming they were required to be on duty around the clock, including holidays and rest days, during a union strike. The cases were consolidated.
+
+Lepanto submitted daily time sheets showing uniform eight-hour days and argued that the guards had not proven overtime work. It presented no payroll or payslips. Lepanto's own managers' affidavits indicated that the guards worked beyond eight hours during the strike. The Labor Arbiter dismissed all complaints. The NLRC partly reversed, finding illegal dismissal and awarding overtime, holiday, and rest day pay. The CA affirmed, and Lepanto elevated the case to the SC.
+
+## Issues
+The Court's issue, in two parts:
+1. Was Mamaril dismissed by Lepanto without a just and valid cause, so that he is entitled to separation pay and full backwages?
+2. Are Mamaril and the other guards entitled to overtime, holiday, and rest day pay, and on whom lies the burden of proving payment?
+
+## Ruling
+1. **Yes.** The dismissal was without just cause.
+2. **Yes.** The guards are entitled to the money claims for the period specified, and Lepanto failed to discharge its burden of proving payment.
+
+**Legal basis (verbatim):**
+
+*On the burden of proof in dismissal cases and loss of trust and confidence:*
+
+> "In dismissal cases, the burden of proof is on the employer to show that the employee was dismissed for a valid and just cause. Here, Lepanto dismissed Mamaril based on loss of trust and confidence. To be a valid ground for dismissal, the loss of trust and confidence must be based on a willful breach and founded on clearly established facts. A breach is willful if it is done intentionally, knowingly and purposely, without justifiable excuse, as distinguished from an act done carelessly, thoughtlessly, heedlessly or inadvertently. Loss of trust and confidence must rest on substantial grounds and not on the employer's arbitrariness, whims, caprices or suspicion; otherwise, the employee would eternally remain at the mercy of the employer. The employer, thus, carries the burden of clearly and convincingly establishing the facts upon which loss of confidence in the employee may be made to rest."
+
+*On the evidence of breach:*
+
+> "Clearly, conspiracy cannot be readily presumed. It must be based on sufficient evidence to stand."
+
+> "Thus, based on the findings of the NLRC and the CA, we find that Mamaril was dismissed without a just and valid cause and is thus entitled to be paid separation pay and full backwages, inclusive of allowances and other benefits."
+
+*On employer admissions and resolving doubts:*
+
+> "In Damasco v. NLRC, we held that an employer's formal admission that an employee worked beyond eight hours should entitle the employee to overtime compensation."
+
+> "This Court has repeatedly ruled that any doubt arising from the evaluation of evidence as between the employer and the employee must be resolved in favor of the latter."
+
+*On the burden of proving payment:*
+
+> "As an employer, it is incumbent upon Lepanto to prove payment. In G & M (Phils.), Inc. v. Cruz, we held that the burden of proving payment of monetary claims rests on the employer since the pertinent personnel files, payrolls, records, remittances and other similar documents — which will show that overtime, differentials, service incentive leave, and other claims of workers have been paid — are not in the possession of the worker but in the custody and absolute control of the employer. Thus, the burden of showing with legal certainty that the obligation has been discharged with payment falls on the debtor, in accordance with the rule that one who pleads payment has the burden of proving it."
+
+*On the evidence presented (quoting the CA):*
+
+> "Petitioner nonetheless insists that it paid private respondents' overtime pay and holiday pay. Hence, petitioner should have at least presented copies of its payroll or copies of the pay slips of respondents to show payment of these benefits. However, it failed to do so. Due to such failure of the petitioner, there arises a presumption that such evidence, if presented, would be prejudicial to it. Likewise, petitioner could be deemed to have waived its defense and admitted the allegations of the private respondents."
+
+**Law and doctrines relied upon:** The decision cites no statutory provision. It relies on these doctrines and rulings:
+- ***Surigao del Norte Electric Cooperative v. NLRC*, 368 Phil. 537 (1999)**, and ***Pilipinas Bank v. NLRC*, 290 Phil. 244 (1992)** (willful breach and clearly established facts).
+- ***Lopez v. Alturas Group of Companies*, 663 Phil. 121 (2011)** (substantial evidence).
+- ***Damasco v. NLRC*, 400 Phil. 568 (2000)** (employer's admission of overtime work).
+- ***Marival Trading, Inc. v. NLRC*, 552 Phil. 762 (2007)** (doubts resolved in favor of labor).
+- ***G & M (Phils.), Inc. v. Cruz*, 496 Phil. 119 (2005)** (burden of proving payment rests on the employer).
+
+## Ratio Decidendi
+For loss of trust and confidence to justify dismissal, the employer must prove a willful breach founded on clearly established facts. The claim that two guards recognized Mamaril at night from about 40 meters away was found improbable. Conspiracy was merely presumed from the fact that he was on duty, and his failure to padlock the door was at most negligence, not willful breach. The dismissal was therefore illegal.
+
+On the money claims, the guards' evidence and Lepanto's own managers' affidavits showed that they rendered overtime, holiday, and rest day work during the strike. Lepanto's time sheets were uniform, incomplete, and written in the same hand, and it presented no payroll or payslips. Because the employer controls these records, it bears the burden of proving payment, and its failure to do so raises an adverse presumption.
+
+## Relation to Your Topic (Jurisdiction, Venue, and Compulsory Arbitration)
+The only points that touch your topic are these procedural facts, none of which the SC analyzed:
+- The employees filed their complaints with the NLRC Regional Arbitration Branch, and the Labor Arbiter heard the consolidated cases.
+- The case then went to the NLRC on appeal, to the CA by Rule 65 certiorari, and to the SC by Rule 45 petition.
+- The case involved a "strike" only as a factual backdrop for overtime, so no compulsory arbitration or SOLE assumption of jurisdiction was involved.
+
+So the case cannot support any statement about the rules on jurisdiction, venue, or compulsory arbitration.
+
+## Fallo
+> "WHEREFORE, we DENY the petition. We AFFIRM the Decision dated 21 October 2015 and the Resolution dated 28 June 2016 of the Court of Appeals in CA-G.R. SP No. 116677.
+>
+> SO ORDERED."
+
+*Notes: the quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter before citing. If you want a case that actually addresses compulsory arbitration under Art. 278(g) or Labor Arbiter jurisdiction, tell me and I'll prepare that brief. If an assigned reading list pairs this case with that topic, the pairing may be a mistake worth checking.*
