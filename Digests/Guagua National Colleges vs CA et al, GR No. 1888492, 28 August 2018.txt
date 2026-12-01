@@ -1,0 +1,100 @@
+# Guagua National Colleges v. Court of Appeals 
+(G.R. No. 188492, 28 August 2018, En Banc)
+
+## Facts
+Under Sec. 5(2) of R.A. 6728, 70% of any tuition fee increase of a private school must go to the salaries, wages, allowances, and other benefits of teaching and non-teaching personnel. GNC imposed a 7% tuition increase. Its Board then approved funding GNC's depleting Retirement Plan out of the 70% share. The GNC Faculty and Labor Union and the GNC Non-Teaching Maintenance Labor Union objected that this violated Sec. 5(2). The parties failed to settle and referred the matter to voluntary arbitration.
+
+The Voluntary Arbitrator ruled for GNC, holding that retirement benefits are "other benefits" chargeable against the 70%. The unions received the decision on June 16, 2008. They filed an urgent motion with the CA for a 15-day extension of their period to file a petition for review under Rule 43, which the CA granted. They filed the petition on July 16, 2008.
+
+GNC moved to dismiss. It argued that, under Art. 276 of the Labor Code and *Coca-Cola Bottlers Phils. v. Coca-Cola Bottlers Phils. Sales Force Union*, the Voluntary Arbitrator's decision became final and executory after 10 days from receipt. The CA denied the motion, citing *Manila Midtown Hotel v. Borromeo* and *Leyte IV Electric Cooperative v. LEYECO IV Employees Union-ALU*, which applied a 15-day period, and the liberal construction of labor laws. GNC filed a petition for certiorari with the SC.
+
+## Issue
+Is the period to appeal a Voluntary Arbitrator's decision or award to the CA 10 days under Art. 276 of the Labor Code or 15 days under Sec. 4, Rule 43 of the Rules of Court, and did the CA gravely abuse its discretion in denying GNC's motion to dismiss on the ground that the decision had already become final?
+
+## Ruling
+The SC dismissed the petition. The 10-day period in Art. 276 is the period to file a motion for reconsideration with the Voluntary Arbitrator. Only after that motion is resolved may the aggrieved party file a petition for review with the CA under Rule 43 within 15 days from notice. The CA did not gravely abuse its discretion, and certiorari does not lie to assail the denial of a motion to dismiss absent grave abuse.
+
+**Legal basis (verbatim):**
+
+*On Art. 276 of the Labor Code:*
+
+> "Article 276. Procedures. – The Voluntary Arbitrator or panel of Voluntary Arbitrators shall have the power to hold hearings, receive evidences and take whatever action is necessary to resolve the issue or issues subject of the dispute, including efforts to effect a voluntary settlement between parties.
+>
+> All parties to the dispute shall be entitled to attend the arbitration proceedings. The attendance of any third party or the exclusion of any witness from the proceedings shall be determined by the Voluntary Arbitrator or panel of Voluntary Arbitrators. Hearings may be adjourned for cause or upon agreement by the parties.
+>
+> Unless the parties agree otherwise, it shall be mandatory for the Voluntary Arbitrator or panel of Voluntary Arbitrators to render an award or decision within twenty (20) calendar days from the date of submission of the dispute to voluntary arbitration.
+>
+> The award or decision of the Voluntary Arbitrator or panel of Voluntary Arbitrators shall contain the facts and the law on which it is based. It shall be final and executory after ten (10) calendar days from receipt of the copy of the award or decision by the parties.
+>
+> Upon motion of any interested party, the Voluntary Arbitrator or panel of Voluntary Arbitrators or the Labor Arbiter in the region where the movant resides, in case of the absence or incapacity of the Voluntary Arbitrator or panel of Voluntary Arbitrators, for any reason, may issue a writ of execution requiring either the sheriff of the Commission or regular courts or any public official whom the parties may designate in the submission agreement to execute the final decision, order or award."
+
+*On the nature of voluntary arbitrators and the appealability of their awards (Luzon Development Bank):*
+
+> "Accordingly, the decisions and awards of Voluntary Arbitrators, albeit immediately final and executory, remained subject to judicial review in appropriate cases through petitions for certiorari."
+
+> "A fortiori, the decision or award of the voluntary arbitrator or panel of arbitrators should likewise be appealable to the Court of Appeals, in line with the procedure outlined in Revised Administrative Circular No. 1-95, just like those of the quasi-judicial agencies, boards and commissions enumerated therein."
+
+> "In other words, the remedy of appeal by petition for review under Rule 43 of the Rules of Court became available to the parties aggrieved by the decisions or awards of the Voluntary Arbitrators or Panels of Arbitrators."
+
+*On the clarification in Teng v. Pagahac:*
+
+> "By allowing a 10-day period, the obvious intent of Congress in amending Article 263 to Article 262-A is to provide an opportunity for the party adversely affected by the VA's decision to seek recourse via a motion for reconsideration or a petition for review under Rule 43 of the Rules of Court filed with the CA. Indeed, a motion for reconsideration is the more appropriate remedy in line with the doctrine of exhaustion of administrative remedies. For this reason, an appeal from administrative agencies to the CA via Rule 43 of the Rules of Court requires exhaustion of available remedies as a condition precedent to a petition under that Rule."
+
+*The controlling rule:*
+
+> "Hence, the 10-day period stated in Article 276 should be understood as the period within which the party adversely affected by the ruling of the Voluntary Arbitrators or Panel of Arbitrators may file a motion for reconsideration. Only after the resolution of the motion for reconsideration may the aggrieved party appeal to the CA by filing the petition for review under Rule 43 of the Rules of Court within 15 days from notice pursuant to Section 4 of Rule 43."
+
+*On the DOLE and NCMB procedural guidelines:*
+
+> "The Court notes that despite the clarification made in Teng v. Pagahac, the Department of Labor and Employment (DOLE) and the National Conciliation and Mediation Board (NCMB) have not revised or amended the Revised Procedural Guidelines in the Conduct of Voluntary Arbitration Proceedings insofar as its Section 7 of Rule VII is concerned. This inaction has obviously sown confusion, particularly in regard to the filing of the motion for reconsideration as a condition precedent to the filing of the petition for review in the CA. Consequently, we need to direct the DOLE and the NCMB to cause the revision or amendment of Section 7 of Rule VII of the Revised Procedural Guidelines in the Conduct of Voluntary Arbitration Proceedings in order to allow the filing of motions for reconsideration in line with Article 276 of the Labor Code."
+
+*On certiorari against the denial of a motion to dismiss:*
+
+> "The denial of a motion to dismiss generally cannot be questioned in a special civil action for certiorari, as this remedy is designed to correct only errors of jurisdiction and not errors of judgment. Neither can a denial of a motion to dismiss be the subject of an appeal which is available only after a judgment or order on the merits has been rendered. Only when the denial of the motion to dismiss is tainted with grave abuse of discretion can the grant of the extraordinary remedy of certiorari be justified."
+
+> "Here, the CA did not act arbitrarily in denying the petitioner's Motion to Dismiss. It correctly noted that Coca-Cola Bottlers Philippines, Inc. Sales Force Union-PTGWO-Balais v. Coca-Cola Bottlers Philippines, Inc. did not make a definitive ruling on the correct reglementary period for the filing of the petition for review. Given the varying applications of the periods defined in Article 276 and Section 4 of Rule 43, the CA could not be objectively held to be guilty of grave abuse of discretion in applying the equitable rule on construction in favor of labor. To be underscored is that the underlying aim for the requirement of strict adherence to procedural rules, particularly on appeals, should always be the prevention of needless delays that could enable the unscrupulous employers to wear out the efforts and meager resources of their workers to the point that the latter would be constrained to settle for less than what were due to them."
+
+**Law and doctrines relied upon:**
+- **Art. 276 [formerly Art. 262-A], Labor Code** (powers, procedures, and finality of voluntary arbitrators' decisions), as amended by R.A. 6715.
+- **Sec. 4, Rule 43, Rules of Court** (15 days from notice to file a petition for review).
+- **Sec. 9, B.P. Blg. 129, as amended by R.A. 7902** (CA's exclusive appellate jurisdiction over quasi-judicial agencies and instrumentalities).
+- **Revised Administrative Circular No. 1-95.**
+- **Sec. 7, Rule VII, Revised Procedural Guidelines in the Conduct of Voluntary Arbitration Proceedings**, which disallowed motions for reconsideration. The Court directed DOLE and NCMB to revise it.
+- **Sec. 5(2), R.A. 6728**, the subject of the arbitration, which the Court did not decide.
+- **Art. 4, Labor Code** (doubts resolved in favor of labor).
+- **Doctrine of exhaustion of administrative remedies.**
+- ***Luzon Development Bank v. Association of Luzon Development Bank Employees*, G.R. No. 120319 (1995)**; ***Oceanic Bic Division (FFW) v. Romero*, 130 SCRA 392 (1984)**; ***Volkschel Labor Union v. NLRC***; ***Teng v. Pagahac*, 635 SCRA 173 (2010)**.
+- The conflicting line of cases: ***Coca-Cola Bottlers Phils. Sales Force Union-PTGWO-Balais v. Coca-Cola Bottlers Phils.*, 464 SCRA 507 (2005)** and ***PHILEC v. CA*, 744 SCRA 361 (2014)** (10 days), versus ***Manila Midtown Hotel v. Borromeo*, 438 SCRA 653 (2004)** and ***Leyte IV Electric Cooperative v. LEYECO IV Employees Union-ALU*, 537 SCRA 154 (2007)** (15 days).
+- ***Biñan Rural Bank v. Carlos*, 757 SCRA 459 (2015)** (certiorari against denial of a motion to dismiss).
+
+## Ratio Decidendi
+Voluntary arbitrators exercise quasi-judicial functions as a state-delegated function. Under *Luzon Development Bank*, they are quasi-judicial instrumentalities whose decisions are appealable to the CA under Rule 43. R.A. 6715 made voluntary arbitration awards final and executory after 10 calendar days, but the SC had applied that 10-day period in some cases and the 15-day Rule 43 period in others.
+
+To settle the conflict, the SC adopted the *Teng v. Pagahac* reading. The 10-day period is the time to file a motion for reconsideration with the Voluntary Arbitrator, which fits the exhaustion doctrine. After that motion is resolved, the aggrieved party has 15 days from notice to file a petition for review with the CA under Rule 43, Sec. 4.
+
+GNC relied on cases that applied the 10-day period to the appeal itself, so the CA could not be said to have acted with grave abuse of discretion in refusing to dismiss the petition. The CA's liberal approach also served the policy against technicalities that let employers wear down workers. Because denial of a motion to dismiss is generally not reviewable by certiorari, GNC's petition failed.
+
+## Voluntary Arbitration: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Powers of the Voluntary Arbitrator** (Art. 276): hold hearings, receive evidence, take whatever action is necessary to resolve the dispute, and attempt a voluntary settlement. Parties may attend the proceedings, and the arbitrator decides on attendance of third parties and exclusion of witnesses.
+2. **Time to decide.** The award must be rendered within 20 calendar days from submission, unless the parties agree otherwise. It must contain the facts and the law on which it is based.
+3. **Finality.** It is final and executory after 10 calendar days from receipt, unless a motion for reconsideration is timely filed.
+4. **Status.** Voluntary arbitrators are quasi-judicial instrumentalities, independent of the NLRC. Their decisions are not appealable to the NLRC.
+5. **Remedy.** Appeal by petition for review under Rule 43 to the CA.
+6. **Motion for reconsideration.** The 10-day period is for filing a motion for reconsideration with the Voluntary Arbitrator. It is the precondition to appealing to the CA, based on exhaustion of administrative remedies.
+7. **Appeal period.** After the motion for reconsideration is resolved, the party has 15 days from notice to file the petition for review under Rule 43, Sec. 4.
+8. **Execution.** A writ of execution may be issued on motion by the Voluntary Arbitrator, or by the Labor Arbiter where the arbitrator is absent or incapacitated.
+9. **Directive to DOLE and NCMB.** Section 7, Rule VII of the Revised Procedural Guidelines, which disallowed motions for reconsideration of voluntary arbitration decisions, must be revised to conform to Art. 276.
+10. **Policy.** R.A. 6715 promotes the preferential use of voluntary modes of settling labor disputes.
+11. **Grievance machinery.** Not discussed in this decision.
+12. **Venue.** Not discussed.
+
+## Fallo
+> "ACCORDINGLY, the Court DISMISSES the unmeritorious petition for certiorari; AFFIRMS the decision promulgated on December 15, 2008 by the Court of Appeals; and DIRECTS the Department of Labor and Employment and the National Conciliation and Mediation Board to revise or amend the Revised Procedural Guidelines in the Conduct of Voluntary Arbitration Proceedings to reflect the foregoing ruling herein.
+>
+> No pronouncement on costs of suit.
+>
+> SO ORDERED."
+
+*Notes: the decision cites the article number as "Article 276 (formerly Article 262-A)" after DOLE Department Advisory No. 01, Series of 2015. Check current numbering before citing. The Court did not decide the merits of whether retirement benefits are "other benefits" under R.A. 6728. The quotations are from the SC E-Library text (839 Phil. 309), with footnote markers removed. Please verify them against the official reporter (878 SCRA 369) before citing.*
