@@ -1,33 +1,104 @@
-Philippine Airlines, Inc. v. Airline Pilots Association of the Philippines (ALPAP), et al.
+# PAL v. ALPAP (G.R. No. 200088, 26 February 2018)
+## Facts
+ALPAP, the exclusive bargaining agent of PAL's pilots, filed a notice of strike against PAL for unfair labor practice. The Secretary of Labor and Employment (SOLE) assumed jurisdiction over the dispute and prohibited any strike. ALPAP struck anyway and defied the SOLE's return-to-work order. On the second day of the strike, the striking pilots abandoned three PAL aircraft at foreign airports, stranding passengers.
 
-G.R. No. 200088, February 26, 2018
+The SOLE declared the strike illegal and ruled that the officers who participated had lost their employment status. The CA affirmed, and the SC's ruling in G.R. No. 152306 dismissing ALPAP's petition became final. PAL had never asserted a claim for damages during the SOLE proceedings.
 
-First Division, Del Castillo, J.
-Facts	In June 1998, the Airline Pilots Association of the Philippines (ALPAP) staged a strike against Philippine Airlines, Inc. (PAL). The Secretary of Labor immediately assumed jurisdiction over the labor dispute pursuant to Article 263(g) [now Art. 278(g)] of the Labor Code and issued a Return-to-Work Order. Striking pilots defied the order, leading the Secretary to declare the strike illegal and order the termination of striking pilots who defied the directive. That ruling was affirmed by the Supreme Court with finality in G.R. No. 152306. Ten years later, PAL filed a separate complaint for damages against ALPAP and its individual officers before the regular Regional Trial Court (RTC), seeking hundreds of millions in actual, moral, and exemplary damages for financial losses incurred by PAL due to cancelled flights during the illegal strike. ALPAP moved to dismiss, arguing that the RTC lacked jurisdiction because claims for damages arising from a labor strike fall within the exclusive jurisdiction of the labor tribunals (Labor Arbiter / DOLE Secretary). The RTC and CA dismissed PAL's complaint for lack of jurisdiction.
-Issues	1. Which tribunal has original and exclusive jurisdiction over claims for damages arising out of, or connected with, an illegal labor strike: the regular civil courts or the labor tribunals?
+After the finality of that ruling, PAL filed a complaint for damages with the Labor Arbiter against ALPAP and its officers and members. It sought actual damages of about P731 million for the abandoned flights and the crippling of its operations, plus exemplary damages and attorney's fees.
 
-2. Can an employer maintain an independent complaint for damages arising from an illegal strike after the main labor dispute has been assumed and resolved with finality by the Secretary of Labor?
-Held	1. Labor tribunals (the Labor Arbiter or the Secretary of Labor assuming jurisdiction) have EXCLUSIVE JURISDICTION over claims for damages arising from or connected with an illegal strike; the regular civil courts have NO JURISDICTION.
+The Labor Arbiter dismissed the complaint for lack of jurisdiction, and the NLRC affirmed. The CA held that the claim belonged to the regular courts because it was a civil claim based on the pilots' willful act of abandoning their aircraft. PAL elevated the case to the SC.
 
-2. PAL’s separate claim for damages is BARRED by the doctrine of immutability of final judgment; damages resulting from the strike should have been submitted and resolved in the main labor dispute assumed by the DOLE Secretary.
+## Issue
+Do the Labor Arbiter and the NLRC, or the regular courts, have jurisdiction over PAL's claim for damages arising from the pilots' acts during an illegal strike, where the SOLE earlier assumed jurisdiction over the underlying labor dispute?
 
+## Ruling
+Neither the regular courts nor, at that point, the Labor Arbiter had jurisdiction. The claim for damages arose from the labor dispute, so the regular courts had no jurisdiction. But because the SOLE had assumed jurisdiction over the dispute, the claim for damages was deemed included in it. The Labor Arbiter was already divested of jurisdiction, and PAL's failure to raise the claim before the SOLE was a waiver. The SC reinstated the Labor Arbiter's dismissal for lack of jurisdiction.
 
-Verbatim Legal Basis:
+**Legal basis (verbatim):**
 
-Article 224 [formerly Article 217] (a) (4), Labor Code of the Philippines:
+*Provision applied (Art. 217, now Art. 224, Labor Code, as amended by Sec. 9, R.A. 6715):*
 
-"Art. 224. Jurisdiction of the Labor Arbiters and the Commission. — (a) Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide... the following cases involving all workers:
+> "ART. 217. Jurisdiction of Labor Arbiters and the Commission-- (a) Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide, within thirty (30) calendar days after the submission of the case by the parties for decision without extension, even in the absence of stenographic notes, the following cases involving all workers, whether agricultural or nonagricultural:
+>
+> - Unfair labor practice cases;
+> - Termination disputes;
+> - If accompanied with a claim for reinstatement, those cases that workers may file involving wages, rates of pay, hours of work and other terms and conditions of employment
+> - Claims for actual, moral, exemplary and other forms of damages arising from employer-employee relations;
+> - Cases arising from any violation of Article 264 of this Code including questions involving the legality of strikes and lockouts; and
+> - Except claims for Employees Compensation, Social Security, Medicare and maternity benefits, all other claims, arising from employer-employee relations, including those of persons in domestic or household service, involving an amount exceeding five thousand pesos (P5,000.00) regardless of whether accompanied with a claim for reinstatement."
 
-(4) Claims for actual, moral, exemplary and other forms of damages arising from the employer-employee relations..."
+*On the reasonable connection rule:*
 
+> "It is settled, however, that not every controversy or money claim by an employee against the employer or vice-versa falls within the jurisdiction of the labor arbiter. Intrinsically, civil disputes, although involving the claim of an employer against its employees, are cognizable by regular courts."
 
-Article 278 [formerly Article 263] (g), Labor Code of the Philippines:
+> "To determine whether a claim for damages under paragraph 4 of Article 217 is properly cognizable by the labor arbiter, jurisprudence has evolved the "reasonable connection rule" which essentially states that the claim for damages must have reasonable causal connection with any of the claims provided for in that article. A money claim by a worker against the employer or vice-versa is within the exclusive jurisdiction of the labor arbiter only if there is a "reasonable causal connection" between the claim asserted and employee-employer relations. Only if there is such a connection with the other claims can the claim for damages be considered as arising from employer-employee relations. Absent such a link, the complaint will be cognizable by the regular courts."
 
-"Art. 278. Strikes, picketing and lockouts. — ... (g) When, in his opinion, there exists a labor dispute causing or likely to cause a strike or lockout in an industry indispensable to the national interest, the Secretary of Labor and Employment may assume jurisdiction over the dispute and decide the same or certify the same to the Commission for compulsory arbitration..."
-Ratio Decidendi	1. Exclusive Labor Jurisdiction Over Strike Damages: When damages claimed by an employer arise directly from, or are intertwined with, an illegal strike or picketing, the claim is deeply rooted in the labor dispute. Regular civil courts cannot split jurisdiction or adjudicate strike damages under civil law torts. The Labor Arbiter, or the Secretary of Labor under plenary assumption powers, possesses original and exclusive jurisdiction to award or deny damages arising from strike operations.
+*Application to PAL's claim:*
 
-2. Bar by Prior Final Judgment: When the Secretary of Labor assumed jurisdiction under Article 263(g), the authority extended to all incidental and collateral issues, including damages arising from the work stoppage. PAL had the obligation to plead and prove its claim for strike damages before the Secretary of Labor during the assumption proceedings. Having failed to do so before that case was resolved with finality, PAL cannot initiate an independent suit for damages; splitting causes of action and relitigating claims violates the doctrine of immutability of judgment.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is DENIED. The August 31, 2011 Decision and January 11, 2012 Resolution of the Court of Appeals in CA-G.R. SP No. 116817 are AFFIRMED.
+> "The Court agrees with PAL that its claim for damages has reasonable connection with its employer-employee relationship with the respondents. Contrary to the pronouncements made by the appellate court, PAL's cause of action is not grounded on mere acts of quasi-delict. The claimed damages arose from the illegal strike and acts committed during the same which were in turn closely related and intertwined with the respondents' allegations of unfair labor practices against PAL."
 
+> "Since the loss and injury from which PAL seeks compensation have reasonable causal connection with the alleged acts of unfair labor practice, a claim provided for in Article 217 of the Labor Code, the question of damages becomes a labor controversy and is therefore an employment relationship dispute."
 
-SO ORDERED.
+*On damages arising from a strike and the rule against split jurisdiction:*
+
+> "Jurisprudence dictates that where the plaintiffs cause of action for damages arose out of or was necessarily intertwined with an alleged unfair labor practice, the jurisdiction is exclusively with the labor tribunal. Likewise, where the damages separately claimed by the employer were allegedly incurred as a consequence of strike or picketing of the union, such complaint for damages is deeply rooted in the labor dispute between the parties and within the exclusive jurisdiction of the labor arbiter. Consequently, the same should be dismissed by ordinary courts for lack of jurisdiction."
+
+> "From the foregoing, it is clear that the regular courts do not have jurisdiction over PAL's claim of damages, the same being intertwined with its labor dispute with the respondents over which the SOLE had assumed jurisdiction. It is erroneous, therefore, for the CA to even suggest that PAL's complaint should have been ventilated before the trial court."
+
+*On the SOLE's assumption of jurisdiction:*
+
+> "It must be recalled that the SOLE assumed jurisdiction over the labor dispute between PAL and the respondents on 23 December 1997. In this regard, it is settled that the authority of the SOLE to assume jurisdiction over a labor dispute causing or likely to cause a strike or lockout in an industry indispensable to national interest includes and extends to all questions and controversies arising therefrom. It has also been opined that when the very reason for the SOLE's assumption of jurisdiction is the declaration of strike, any issue regarding the strike is not merely incidental to but is essentially involved in the labor dispute itself."
+
+> "It bears emphasis, even at the risk of being repetitious, that it is beyond question that the issue on damages is a controversy which arose from the labor dispute between the parties herein. Consequently, when the SOLE assumed jurisdiction over the labor dispute, the claim for damages was deemed included therein. Thus, the issue on damages was also deemed resolved when the SOLE decided the main controversy in its 1 June 1999 resolution declaring the illegality of the strike and the loss of employment status of the striking officers of ALPAP, as well as when the case was finally settled by this Court in its 10 April 2002 Resolution in G.R. No. 152306. This is true even if the respective resolutions of the SOLE, CA, and this Court were silent with respect to the damages."
+
+> "To insist that PAL may recover the alleged damages through its complaint before the LA would be to sanction a relitigation of the issue of damages separately from the main issue of the legality of the strike from which it is intertwined. This runs counter to the proscription against split jurisdiction – the very principle invoked by PAL."
+
+*On immutability of final judgments:*
+
+> "Likewise, PAL's claim for damages is barred under the doctrine of immutability of final judgment. Under the said doctrine, a decision that has acquired finality becomes immutable and unalterable, and may no longer be modified in any respect, even if the modification is meant to correct erroneous conclusions of fact and law, and whether it is made by the court that rendered it or by the Highest Court of the land. Any act which violates this principle must immediately be struck down."
+
+*On PAL's proper recourse:*
+
+> "The proper recourse for PAL should have been to assert its claim for damages before the SOLE and, as aptly stated by the LA, to elevate the case to the CA when the SOLE failed to rule on the matter of damages."
+
+*Conclusion (from the Court):*
+
+> "In sum, the Court finds meritorious PAL's claim that the CA erred in its decision. Indeed, the CA erred when it ruled that regular courts have jurisdiction to entertain claims for damages arising from strike as the same violates the proscription against splitting of jurisdiction. The Court, however, also finds that the LA was already divested of its jurisdiction to entertain PAL's claim for damages as such issue was deemed included in the issue of legality of strike of which the SOLE had assumed jurisdiction, pursuant to the rule against splitting of jurisdiction. Unfortunately, for PAL's failure to raise the claim during the pendency of the illegal strike case before the SOLE, the same is deemed waived."
+
+**Law and doctrines relied upon:**
+- **Art. 217 [now Art. 224], Labor Code, as amended by Sec. 9, R.A. 6715**, particularly paragraphs on damages arising from employer-employee relations and the legality of strikes.
+- **Art. 263(g) [now Art. 278(g)], Labor Code** (the SOLE's assumption of jurisdiction), cited in the LA's quoted ruling.
+- **Art. 264, Labor Code** (prohibited activities in strikes).
+- **Reasonable causal connection rule** (*Dai-chi Electronics Manufacturing Corp. v. Villarama*, 308 Phil. 287 [1994]; *Halagueña v. PAL*, 617 Phil. 502 [2009]).
+- **Rule against split jurisdiction**: *Goodrich Employees Association v. Flores*, *Holganza v. Apostol*, *PLDT v. Free Telephone Workers Union*, *Antipolo Highway Lines Employees Union v. Aquino*, *Bañez v. Valdevilla*, and *National Federation of Labor v. Eisma*.
+- **SOLE's authority extends to all questions and controversies arising from the dispute**: *PHILTRANCO Service Enterprise, Inc. v. PHILTRANCO Workers Union-AGLO* and *LMG Chemicals Corp. v. SOLE*.
+- ***PHILCOM Employees Union v. Philippine Global Communications*.**
+- **Doctrine of immutability of final judgment**: *Gadrinab v. Salamanca*, and *Leoquinco v. Canada Dry Bottling Co.*
+- **Art. 291 [now Art. 306], Labor Code** (prescription), which the SC did not need to decide.
+
+## Ratio Decidendi
+The reasonable connection rule determines whether a damages claim is within the Labor Arbiter's jurisdiction under Art. 217. PAL's claim arose from the illegal strike and the acts committed during it, which were intertwined with ALPAP's unfair labor practice allegations. So it was a labor controversy, not a mere civil claim, and the regular courts had no jurisdiction. The CA erred in sending it there, because that would split jurisdiction.
+
+Labor Arbiter jurisdiction did not save PAL's claim either. The SOLE assumed jurisdiction over the dispute because of the strike, and that assumption extends to all questions and controversies arising from it. When the SOLE decided the legality of the strike, the damages issue was deemed included and resolved, even though the decisions were silent on it. Allowing PAL to sue separately would relitigate the issue, violate the rule against split jurisdiction, and modify a final judgment.
+
+PAL should have asserted its damages claim before the SOLE, since the damages were incurred almost a year before the SOLE's resolution. Its failure to do so waived the claim.
+
+## Jurisdiction and Venue of Labor Disputes: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Labor Arbiter's original and exclusive jurisdiction** covers, among others, unfair labor practice cases, termination disputes, claims for damages arising from employer-employee relations, and cases involving the legality of strikes and lockouts (Art. 217).
+2. **Reasonable causal connection test.** A damages claim falls within the Labor Arbiter's jurisdiction only if it has a reasonable causal connection with employer-employee relations. Otherwise, it belongs to the regular courts.
+3. **Damages arising from a strike or picketing, or intertwined with unfair labor practice,** are within the exclusive jurisdiction of labor tribunals. The rule applies even if the strike is illegal, and a regular court must dismiss such a complaint for lack of jurisdiction.
+4. **Split jurisdiction is abhorred.** Related claims arising from the same labor dispute should not be divided between labor tribunals and regular courts.
+5. **Effect of the SOLE's assumption of jurisdiction** over a labor dispute in an industry indispensable to national interest. It extends to all questions and controversies arising from the dispute, including damages arising from the strike. These are deemed included even if not expressly ruled upon.
+6. **Claim must be raised in the same proceeding.** A party must assert its claim for damages before the SOLE. If the SOLE fails to rule on it, the remedy is to elevate the matter to the CA. A claim not raised there is deemed waived.
+7. **Immutability of final judgment.** A later damages claim that would require relitigating the legality of the strike would modify a final judgment, which is not allowed.
+8. **Prescription.** The SC did not rule on the CA's finding that PAL's claim had not prescribed. The LA had reckoned prescription from the start of the strike.
+9. **Venue.** The decision does not discuss territorial venue.
+
+## Fallo
+> "WHEREFORE, the 26 August 2011 Decision and 5 January 2012 Resolution of the Court of Appeals (CA) in CA-G.R. SP No. 113985 are SET ASIDE. The 22 April 2008 Decision of the Labor Arbiter is REINSTATED insofar as it dismissed the 22 April 2003 Complaint filed by Philippine Airlines, Inc. in NLRC NCR No. 04-04906-03 for lack of jurisdiction.
+>
+> SO ORDERED."
+
+*Notes: the Labor Code article numbers cited in the decision (Arts. 217, 263, 264, 291) have since been renumbered (Arts. 224, 278, 279, 306). Check current numbering before citing. The quotations are from the SC E-Library text (826 Phil. 599), with footnote markers removed. Please verify them against the official reporter before citing.*
