@@ -1,1 +1,88 @@
+# MKP v. PLDT (G.R. Nos. 190389-90, 19 April 2017)
+*Note: this brief focuses on the return-to-work (RTW) order issue. The decision's main holdings on redundancy and separation pay are omitted except where they affect the fallo. Your "requirement" line asks about parties in labor relations and labor dispute, so those are covered in the principles section.*
 
+## Facts
+MKP was the union representing PLDT's rank-and-file employees. It filed a notice of strike charging PLDT with unfair labor practice, including the abolition of one division, the closure and restructuring of operator services, and hiring of contractual workers for regular jobs. PLDT declared 323 employees redundant after redeploying 180 of the 503 affected employees. MKP went on strike.
+
+The Secretary of Labor and Employment (SOLE) assumed jurisdiction and certified the labor dispute to the NLRC for compulsory arbitration. The SOLE enjoined the strike and ordered all striking workers to return to work "except those who were terminated due to redundancy." The SC later struck down that exclusion in a separate case, ruling that the RTW order should have included all striking workers.
+
+While the case was pending, the NLRC upheld the validity of PLDT's redundancy program and dismissed the unfair labor practice charges. MKP then moved for execution of the SC ruling, and the SOLE dismissed the motion as moot. MKP argued that the redundant workers were entitled to reinstatement and backwages from the date of the SOLE's order until the NLRC ruling became final, citing *Garcia v. PAL*, where a Labor Arbiter's reinstatement order was reversed on appeal.
+
+## Issues
+1. Is a return-to-work order issued by the SOLE when assuming jurisdiction over a labor dispute the same as a Labor Arbiter's order of reinstatement, such that workers terminated for redundancy are entitled to reinstatement and backwages while the dispute is pending?
+2. Was the SOLE's return-to-work order rendered moot when the NLRC upheld the validity of the redundancy program?
+
+## Ruling
+1. **No.** A return-to-work order is different from an order of reinstatement. It is issued under Art. 278(g) to preserve the status quo, while reinstatement is a judgment on the merits by the Labor Arbiter under Art. 224(a). *Garcia v. PAL* does not apply, and there is no basis to reinstate employees terminated for redundancy.
+2. **Yes.** The NLRC resolution superseded the RTW order, so the SOLE did not err in dismissing the motion for execution as moot.
+
+**Legal basis (verbatim):**
+
+*Provision on the SOLE's assumption of jurisdiction (Art. 278(g), Labor Code):*
+
+> "(g) When, in his opinion, there exists a labor dispute causing or likely to cause a strike or lockout in an industry indispensable to the national interest, the Secretary of Labor and Employment may assume jurisdiction over the dispute and decide it or certify the same to the Commission for compulsory arbitration. Such assumption or certification shall have the effect of automatically enjoining the intended or impending strike or lockout as specified in the assumption or certification order. If one has already taken place at the time of assumption or certification, all striking or locked out employees shall immediately return to work and the employer shall immediately resume operations and readmit all workers under the same terms and conditions prevailing before the strike or lockout. The Secretary of Labor and Employment or the Commission may seek the assistance of law enforcement agencies to ensure compliance with this provision as well as with such orders as he may issue to enforce the same."
+
+*On the purpose of the RTW order:*
+
+> "Department of Labor and Employment Secretary Patricia A. Sto. Tomas (Secretary Sto. Tomas) assumed jurisdiction over the labor dispute between Manggagawa ng Komunikasyon sa Pilipinas and Philippine Long Distance Telephone Company pursuant to Article. 278(g) of the Labor Code. She certified the case to the National Labor Relations Commission for compulsory arbitration. This return-to-work order from the Secretary of Labor and Employment aims to preserve the status quo ante while the validity of the redundancy program is being threshed out in the proper forum."
+
+*On mootness:*
+
+> "When petitioner filed its Motion for Execution on January 17, 2006 pursuant to this Court's ruling in Philippine Long Distance Telephone Co. Inc., there was no longer any existing basis for the return-to-work order. This was because the Secretary of Labor and Employment's return-to-work order had been superseded by the National Labor Relations Commission's Resolution. Hence, the Secretary of Labor and Employment did not err in dismissing the motion for execution on the ground of mootness."
+
+*On Garcia v. PAL and the difference between the two orders:*
+
+> "Garcia upholds the prevailing doctrine that even if a Labor Arbiter's order of reinstatement is reversed on appeal, the employer is obligated "to reinstate and pay the wages of the dismissed employee during the period of appeal until reversal by the higher court."
+>
+> There is no order of reinstatement from a Labor Arbiter in the case at bar, instead, what is at issue is the return-to-work order from the Secretary of Labor and Employment. An order of reinstatement is different from a return-to-work order."
+
+*Reinstatement under Art. 294:*
+
+> "The award of reinstatement, including backwages, is awarded by a Labor Arbiter to an illegally dismissed employee pursuant to Article 294 of the Labor Code:
+>
+> Article 294. Security of Tenure. - In cases of regular employment, the employer shall not terminate the services of an employee except for a just cause or when authorized by this Title. An employee who is unjustly dismissed from work shall be entitled to reinstatement without loss of seniority rights and other privileges and to his full backwages, inclusive of allowances, and to his other benefits or their monetary equivalent computedfrom the time his compensation was withheld from him up to the time of his actual reinstatement."
+
+*On the nature of the RTW order:*
+
+> "On the other hand, a return-to-work order is issued by the Secretary of Labor and Employment when he or she assumes jurisdiction over a labor dispute in an industry that is considered indispensable to the national interest. Article 278(g) of the Labor Code provides that the assumption and certification of the Secretary of Labor and Employment shall automatically enjoin the intended or impending strike. When a strike has already taken place at the time the Secretary of Labor and Employment assumes jurisdiction over the labor dispute, all striking employees shall immediately return to work. Moreover, the employer shall immediately resume operations, and readmit all workers under the same terms and conditions prevailing before the strike."
+
+> "Return-to-work and reinstatement orders are both immediately executory; however, a return-to-work order is interlocutory in nature, and is merely meant to maintain status quo while the main issue is being threshed out in the proper forum. In contrast, an order of reinstatement is a judgment on the merits handed down by the Labor Arbiter pursuant to the original and exclusive jurisdiction provided for under Article 224(a) of the Labor Code. Clearly, Garcia is not applicable in the case at bar, and there is no basis to reinstate the employees who were terminated as a result of redundancy."
+
+**Law and doctrines relied upon:**
+- **Art. 278(g) [formerly Art. 263(g)], Labor Code** (assumption of jurisdiction or certification for compulsory arbitration, automatic injunction, and return to work).
+- **Art. 224(a) [formerly Art. 217(a)], Labor Code** (the Labor Arbiter's original and exclusive jurisdiction).
+- **Art. 294 [formerly Art. 279], Labor Code** (security of tenure; reinstatement and backwages).
+- **Art. 298 [formerly Art. 283], Labor Code** (redundancy and separation pay), relevant to the fallo.
+- ***PLDT v. MKP*, 501 Phil. 704 (2005)** (the RTW order must include all striking workers).
+- ***Garcia v. PAL*, 596 Phil. 510 (2009)** (distinguished).
+- ***Telefunken Semiconductors Employees Union-FFW v. Secretary of Labor*, 347 Phil. 447 (1997)** (distinguished).
+- ***YSS Employees Union v. YSS Laboratories, Inc.*, 622 Phil. 201 (2009)** (the RTW order preserves the status quo ante).
+- ***Aquino v. NLRC*, 283 Phil. 1 (1992)**; ***Wiltshire File Co. v. NLRC***; ***Asian Alcohol Corp. v. NLRC***, on redundancy and separation pay.
+
+## Ratio Decidendi
+A return-to-work order under Art. 278(g) is issued by the SOLE when he assumes jurisdiction over a labor dispute in an industry indispensable to the national interest. It automatically enjoins the strike and requires all strikers to return and the employer to readmit them. Its only purpose is to maintain the status quo while the main dispute is resolved by the proper forum, here the NLRC in compulsory arbitration. It is interlocutory.
+
+A reinstatement order is a judgment on the merits by a Labor Arbiter under Art. 224(a) and Art. 294. It follows a finding of illegal dismissal, and it is the source of the *Garcia v. PAL* rule on payroll reinstatement pending appeal.
+
+When the NLRC upheld the validity of the redundancy program and dismissed the unfair labor practice charges, there was no longer any basis for the RTW order. MKP's motion for execution was moot, and the redundant workers had no right to reinstatement or backwages. The SC nonetheless modified the CA decision because PLDT had underpaid separation pay, by treating retirement benefits as part of separation pay.
+
+## Parties in Labor Relations and Labor Dispute: Controlling Principles
+These are drawn from the facts and the quoted passages above.
+
+1. **Parties.** The parties here were the employer, PLDT, and the labor organization MKP, which represented the rank-and-file employees. The striking workers were the union's members. Government agencies that act on the dispute include the SOLE (assumption and certification), the NLRC (compulsory arbitration), and the Labor Arbiter (disputes within his original and exclusive jurisdiction).
+2. **The labor dispute.** The dispute was the union's unfair labor practice charges against PLDT arising from the redundancy and restructuring, which led to the strike.
+3. **Who has jurisdiction over what.** The Labor Arbiter has original and exclusive jurisdiction over unfair labor practice cases, termination disputes, and the other cases enumerated in Art. 224(a). The SOLE may assume jurisdiction over a dispute in an industry indispensable to the national interest under Art. 278(g), or certify it to the NLRC for compulsory arbitration.
+4. **Effect of assumption or certification.** It automatically enjoins an intended or impending strike. If a strike has already occurred, all striking employees must immediately return to work and the employer must readmit them under the same terms and conditions that prevailed before the strike.
+5. **Nature of the RTW order.** It is immediately executory but interlocutory, and it only maintains the status quo while the main issue is resolved.
+6. **RTW order versus reinstatement order.** An RTW order is issued by the SOLE. A reinstatement order is a judgment on the merits by the Labor Arbiter. Backwages and reinstatement pending appeal belong to the latter.
+7. **Supersession.** A later ruling on the merits supersedes the RTW order and makes further execution of it moot.
+8. **Venue.** The decision does not discuss territorial venue.
+
+## Fallo
+> "WHEREFORE, premises considered, the Petition is PARTIALLY GRANTED. The Court of Appeals' August 28, 2008 Decision and November 24, 2009 Resolution in CA-G.R. SP No. 94365 and CA-G.R. SP No. 98975 are AFFIRMED with MODIFICATION. Private respondent Philippine Long Distance Telephone Company, Inc. is DIRECTED to pay the workers affected by its 2002 redundancy program and who had been employed for more than fifteen (15) years prior to their dismissal, the balance of the separation pay due them or a sum equivalent to twenty-five percent (25%) of their basic monthly pay for every year of service with Philippine Long Distance Telephone Company, Inc.
+>
+> A legal interest of 6% per annum shall be imposed on the total judgment award from the finality of this Decision until its full satisfaction.
+>
+> SO ORDERED."
+
+*Notes: the Labor Code article numbers have been renumbered by DOLE Department Advisory No. 1, Series of 2015, and the decision cites the new numbers (Arts. 224, 278, 294, 298). Check current numbering before citing. The quotations are from the SC E-Library text (809 Phil. 106), with footnote markers removed. Please verify them against the official reporter (823 SCRA 598) before citing.*
