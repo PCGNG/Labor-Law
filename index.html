@@ -21,6 +21,7 @@
       --gold-accent: #f59e0b;
       --emerald-accent: #10b981;
       --sky-accent: #38bdf8;
+      --yellow-note: #fef08a;
       
       --info-bg: #eceae3;
       --info-text: #1e293b;
@@ -266,7 +267,7 @@
 
     /* PANE 1: LEFT SYLLABUS TREE */
     .pane-left-tree {
-      width: 420px;
+      width: 430px;
       background: var(--bg-sidebar);
       border-right: 1px solid var(--border-color);
       display: flex;
@@ -360,7 +361,7 @@
       border-left: 3px solid #38bdf8;
     }
 
-    /* Inline Sidebar Action Icons (Star & Transparent-to-Blue Bookmark) */
+    /* Inline Sidebar Action Icons (Star, Pin, & Transparent-to-Blue Bookmark) */
     .sidebar-icon-btn {
       background: transparent;
       border: none;
@@ -386,6 +387,15 @@
       color: #fbbf24;
       text-shadow: 0 0 8px rgba(245, 158, 11, 0.45);
     }
+    .sidebar-icon-btn.pin-active {
+      opacity: 1;
+      color: #fef08a;
+      filter: drop-shadow(0 0 6px rgba(254, 240, 138, 0.7));
+    }
+    .sidebar-icon-btn.pin-active svg {
+      fill: #fef08a;
+      stroke: #eab308;
+    }
     .sidebar-icon-btn.bookmark-active {
       opacity: 1;
       color: #38bdf8;
@@ -401,11 +411,6 @@
       font-weight: 800;
       margin-left: 3px;
       font-size: 0.78rem;
-    }
-
-    .note-pin-indicator {
-      margin-left: 3px;
-      font-size: 0.74rem;
     }
 
     .case-sub-list {
@@ -818,6 +823,7 @@
     let isPostitForceOpen = false;
 
     const bookmarkSvgHtml = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
+    const pinSvgHtml = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="17" x2="12" y2="22"></line><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"></path></svg>`;
 
     let readRecords = {
       overviews: {},
@@ -996,6 +1002,20 @@
       toggleCaseStarById(syllabusData[selectedIndex].id);
     }
 
+    function openCasePostitFromSidebar(index, event) {
+      if (event) event.stopPropagation();
+      selectedIndex = index;
+      isPostitForceOpen = true;
+      if (syllabusData[index]) {
+        topicCollapseState[syllabusData[index].topic] = false;
+      }
+      renderApp();
+      setTimeout(() => {
+        const ta = document.getElementById('postitTextarea');
+        if (ta) ta.focus();
+      }, 150);
+    }
+
     function setOrToggleBookmark(type, key, index, label, event) {
       if (event) event.stopPropagation();
       if (activeBookmark && activeBookmark.type === type && activeBookmark.key === key) {
@@ -1120,11 +1140,15 @@
                       title="${isStarred ? 'Unstar Case' : 'Mark Case Important'}"
                     >${isStarred ? '★' : '☆'}</button>
                     <button 
+                      class="sidebar-icon-btn ${hasNote ? 'pin-active' : ''}" 
+                      onclick="openCasePostitFromSidebar(${e.index}, event)" 
+                      title="${hasNote ? 'Has Sticky Note (Click to View/Edit)' : 'Add Sticky Note'}"
+                    >${pinSvgHtml}</button>
+                    <button 
                       class="sidebar-icon-btn ${isCaseBookmarked ? 'bookmark-active' : ''}" 
                       onclick="setOrToggleBookmark('case', '${e.entry.id}', ${e.index}, decodeURIComponent('${safeCaseTitle}'), event)" 
                       title="${isCaseBookmarked ? 'Remove Case Bookmark' : 'Bookmark Case (Where I Left Off)'}"
                     >${bookmarkSvgHtml}</button>
-                    ${hasNote ? '<span class="note-pin-indicator" title="Has Sticky Note">📌</span>' : ''}
                     ${isCaseRead ? '<span class="read-check-indicator" title="Digest Read">✓</span>' : ''}
                   </span>
                 </div>
@@ -1141,15 +1165,43 @@
       tree.innerHTML = html;
     }
 
+    /* Fetches text file and automatically tries fallback paths if '/' in filename was replaced with blank/space */
     async function fetchTextFile(path) {
       if (!path) return '';
       if (fileCache[path]) return fileCache[path];
-      
-      const res = await fetch(encodeURI(path) + '?t=' + Date.now());
-      if (!res.ok) throw new Error(`Could not load ${path} (Status: ${res.status})`);
-      const text = await res.text();
-      fileCache[path] = text;
-      return text;
+
+      const slashIndex = path.indexOf('/');
+      const candidates = [path];
+
+      if (slashIndex !== -1) {
+        const folder = path.slice(0, slashIndex + 1);
+        const filename = path.slice(slashIndex + 1);
+        if (filename.includes('/')) {
+          const replacedWithSpace = folder + filename.replace(/\//g, ' ');
+          const collapsedSpaces = folder + filename.replace(/\//g, ' ').replace(/\s+/g, ' ');
+          const removedSlash = folder + filename.replace(/\//g, '');
+          if (!candidates.includes(replacedWithSpace)) candidates.push(replacedWithSpace);
+          if (!candidates.includes(collapsedSpaces)) candidates.push(collapsedSpaces);
+          if (!candidates.includes(removedSlash)) candidates.push(removedSlash);
+        }
+      }
+
+      let lastStatus = 404;
+      for (const candidatePath of candidates) {
+        try {
+          const res = await fetch(encodeURI(candidatePath) + '?t=' + Date.now());
+          if (res.ok) {
+            const text = await res.text();
+            fileCache[path] = text;
+            return text;
+          }
+          lastStatus = res.status;
+        } catch (e) {
+          // Try next candidate path
+        }
+      }
+
+      throw new Error(`Could not load ${path} (Status: ${lastStatus})`);
     }
 
     function splitOverviewIntoCards(rawText) {
