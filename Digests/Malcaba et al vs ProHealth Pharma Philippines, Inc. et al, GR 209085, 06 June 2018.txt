@@ -1,27 +1,128 @@
-Adelfa Roberto Malcaba, et al. v. ProHealth Pharma Philippines, Inc., Alberto Carisosa, and Delia Carisosa
+# Malcaba v. ProHealth Pharma Philippines, Inc. (G.R. No. 209085, 6 June 2018)
 
-G.R. No. 209085, June 06, 2018
+*Note on the case title: the parties you listed do not match this docket number. G.R. No. 209085 is **Nicanor F. Malcaba, Christian C. Nepomuceno, and Laura Mae Fatima F. Palit-Ang v. ProHealth Pharma Philippines, Inc., Generoso R. Del Castillo, Jr., and Dante M. Busto** (832 Phil. 460, Third Division, penned by Justice Leonen). The docket number and date are correct. "Adelfa Roberto Malcaba" and "Alberto and Delia Carisosa" do not appear in the decision.*
 
-Third Division, Leonen, J.
-Facts	Adelfa Roberto Malcaba was an incorporator, stockholder, and the corporate President of ProHealth Pharma Philippines, Inc. (ProHealth). Co-petitioners were sales and medical representatives of the company. Following internal management disagreements regarding fiscal spending and business operations, the Board of Directors passed resolutions terminating Malcaba as President and removing the other petitioners from their sales positions. Malcaba and the other employees jointly filed a complaint for illegal dismissal before the Labor Arbiter. ProHealth filed a motion to dismiss as to Malcaba, asserting that his dismissal was an intra-corporate controversy beyond the jurisdiction of labor tribunals. The Labor Arbiter assumed jurisdiction over all claims and declared petitioners illegally dismissed. The NLRC affirmed the ruling, but the Court of Appeals reversed as to Malcaba, holding that the Labor Arbiter had no jurisdiction over the termination of the corporate President.
-Issue	Whether the Labor Arbiter has jurisdiction over the illegal dismissal complaint of a corporate President who is simultaneously an incorporator and stockholder of the respondent corporation.
-Held	The Labor Arbiter has NO JURISDICTION over the termination of the corporate President; the ouster of a corporate officer is an intra-corporate controversy cognizable exclusively by the Regional Trial Court.
+*Scope note: the decision resolves three separate dismissal cases. I briefed only what relates to your topic: the jurisdiction over Malcaba's complaint and, briefly, the appeal bond requirement that perfects the NLRC's appellate jurisdiction. The Nepomuceno and Palit-Ang dismissal issues are omitted. The Court did not discuss venue.*
 
+## Facts
+ProHealth is a corporation that sells pharmaceutical products and health food. Malcaba was one of its incorporators, a member of its Board of Directors, and a holder of 1,000,000 shares. He was its Vice President for Sales and became President. ProHealth's by-laws create the office of the President and provide that the Board of Directors elects the President.
 
-Verbatim Legal Basis:
+Malcaba alleged that the Chairman and CEO, Del Castillo, made his job difficult. He took a leave and, when he tried to return, was told he had already resigned and his things were removed from his office. He was paid a lower salary and his benefits were withheld. He tendered a resignation and filed an illegal dismissal complaint with the Labor Arbiter, which was filed after he resigned.
 
-Section 5(c), Presidential Decree No. 902-A:
+The Labor Arbiter found that Malcaba was constructively dismissed. The NLRC affirmed with modifications, and Malcaba collected about P4.9 million. ProHealth had posted an appeal bond, which turned out to be forged. The NLRC certified that ProHealth paid a security deposit for the bond premium, and the surety company was accredited. Malcaba and the other complainants later garnished the amount from ProHealth's bank deposits. The CA reversed the NLRC. It ruled that Malcaba, as a corporate officer, should have filed his complaint with the RTC because his dismissal was an intra-corporate dispute. Malcaba elevated the case to the SC.
 
-"Controversies in the election or appointments of directors, trustees, officers or managers of such corporations, partnerships or associations."
+## Issues
+1. Did the Labor Arbiter and the NLRC have jurisdiction over the termination complaint of Malcaba, the President of ProHealth, who ProHealth said was a corporate officer?
+2. Did ProHealth validly perfect its appeal to the NLRC, where its appeal bond was later found to be forged but it had paid the bond premium and the complainants had been able to garnish the amount?
 
+## Ruling
+1. **No.** Malcaba, as President elected by the Board under the by-laws, was a corporate officer. His dismissal was an intra-corporate dispute, so the labor tribunals' adjudication of his money claims was void.
+2. **Yes, by substantial compliance.** An appeal bond is mandatory, but substantial compliance may justify liberal application where the purpose of the bond was fulfilled.
 
-Section 25, Corporation Code of the Philippines [now Section 24, Revised Corporation Code]:
+**Legal basis (verbatim):**
 
-"Immediately after their election, the directors of a corporation must formally organize by the election of a president, who shall be a director, a treasurer who may or may not be a director, a secretary who shall be a citizen and resident of the Philippines..."
-Ratio Decidendi	1. Distinction Between Corporate Officers and Regular Employees: Corporate officers are those given that character by the Corporation Code or by the corporation's by-laws. A corporate President is explicitly established as a corporate officer by statute. Malcaba was appointed by the Board of Directors and sat as an incorporator and stockholder. His dismissal by the Board is an intra-corporate matter governed by the Corporation Code and Securities Regulation Code, not the Labor Code.
+*On the Labor Arbiter's and NLRC's jurisdiction:*
 
-2. Jurisdiction Over Companion Non-Officer Co-Complainants: While the Labor Arbiter had no jurisdiction over President Malcaba, the dismissal of regular sales and medical representatives remains within the jurisdiction of the Labor Arbiter under Article 224 [formerly Art. 217] of the Labor Code.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is PARTIALLY GRANTED. The Decision dated January 29, 2013 and Resolution dated September 17, 2013 of the Court of Appeals in CA-G.R. SP No. 119896 are AFFIRMED with MODIFICATION. The complaint for illegal dismissal filed by petitioner Adelfa Roberto Malcaba is DISMISSED for lack of jurisdiction. The awards in favor of the regular employee co-petitioners are sustained and remanded to the Labor Arbiter for proper execution.
+> "Under the Labor Code, the Labor Arbiter exercises original and exclusive jurisdiction over termination disputes between an employer and an employee while the National Labor Relations Commission exercises exclusive appellate jurisdiction over these cases:
+>
+> Article 224. [217] Jurisdiction of the Labor Arbiters and the Commission. — (a) Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide, within thirty (30) calendar days after the submission of the case by the parties for decision without extension, even in the absence of stenographic notes, the following cases involving all workers, whether agricultural or non-agricultural:
+>
+> . . .(2) Termination disputes;
+>
+> . . .(b) The Commission shall have exclusive appellate jurisdiction over all cases decided by Labor Arbiters."
 
+> "The presumption under this provision is that the parties have an employer-employee relationship. Otherwise, the case would be cognizable in different tribunals even if the action involves a termination dispute."
 
-SO ORDERED.
+*On the dismissal of a corporate officer:*
+
+> "Under Section 25 of the Corporation Code, the President of a corporation is considered a corporate officer. The dismissal of a corporate officer is considered an intra-corporate dispute, not a labor dispute. Thus, in Tabang v. National Labor Relations Commission:
+>
+> A corporate officer's dismissal is always a corporate act, or an intra-corporate controversy, and the nature is not altered by the reason or wisdom with which the Board of Directors may have in taking such action. Also, an intra-corporate controversy is one which arises between a stockholder and. the corporation. There is no distinction, qualification, nor any exemption whatsoever. The provision is broad and covers all kinds of controversies between stockholders and corporations."
+
+*On the RTC's jurisdiction (Matling):*
+
+> "Further, in Matling Industrial and Commercial Corporation v. Coros, this Court stated that jurisdiction over intra-corporate disputes involving the illegal dismissal of corporate officers was with the Regional Trial Court, not with the Labor Arbiter . . .
+>
+> Effective on August 8, 2000, upon the passage of Republic Act No. 8799, otherwise known as The Securities Regulation Code, the SEC's jurisdiction over all intra-corporate disputes was transferred to the RTC, pursuant to Section 5.2 of RA No. 8799 . . ."
+
+*On the test of a corporate officer:*
+
+> "The mere designation as a high-ranking employee, however, is not enough to consider one as a corporate officer."
+
+> "The clear weight of jurisprudence clarifies that to be considered a corporate officer, first, the office must be created by the charter of the corporation, and second, the officer must be elected by the board of directors or by the stockholders."
+
+*Application to Malcaba:*
+
+> "Petitioner Malcaba was an incorporator of the corporation and a member of the Board of Directors. Respondent corporation's By-Laws creates the office of the President. That foundational document also states that the President is elected by the Board of Directors:
+>
+> ARTICLE IV
+>
+> OFFICER
+>
+> Section 1. Election/Appointment — Immediately after their election, the Board of Directors shall formally organize by electing the President, the Vice President, the Treasurer, and the Secretary at said meeting."
+
+> "Petitioners cite Prudential Bank and Trust Company v. Reyes as basis that even high-ranking officers may be considered regular employees, not corporate officers. Prudential Bank, however, is not applicable to this case."
+
+> "An "Assistant Vice President" is not among the officers stated in Section 25 of the Corporation Code. A corporation's President, however, is explicitly stated as a corporate officer."
+
+*Conclusion on jurisdiction:*
+
+> "Finding that petitioner Malcaba is the President of respondent corporation and a corporate officer, any issue on his alleged dismissal is beyond the jurisdiction of the Labor Arbiter or the National Labor Relations Commission. Their adjudication on his money claims is void for lack of jurisdiction. As a matter of equity, petitioner Malcaba must, therefore, return all amounts received as judgment award pending final adjudication of his claims. This Court's dismissal of petitioner Malcaba's claims, however, is without prejudice to his filing of the appropriate case in the proper forum."
+
+*On perfection of appeal and the appeal bond:*
+
+> "Appeal is not a matter of right. Courts and tribunals have the discretion whether to give due course to an appeal or to dismiss it outright. The perfection of an appeal is, thus, jurisdictional. Non-compliance with the manner in which to file an appeal renders the judgment final and executory."
+
+> "In labor cases, an appeal by an employer is perfected only by filing a bond equivalent to the monetary award. Thus, Article 229 [223] of the Labor Code provides:
+>
+> Article 229. [223] Appeal.
+>
+> . . .In case of a judgment involving a monetary award, an appeal by the employer may be perfected only upon the posting of a cash or surety bond issued by a reputable bonding company duly accredited by the Commission in the amount equivalent to the monetary award in the judgment appealed from."
+
+> "Thus, while the procedural rules strictly require the employer to submit a genuine bond, an appeal could still be perfected if there was substantial compliance with the requirement."
+
+> "Despite their failure to collect on the appeal bond, petitioners do not deny that they were eventually able to garnish the amount from respondents' bank deposits. This fulfills the purpose of the bond, that is, "to guarantee the payment of valid and legal claims against the employer[.]" Respondents are considered to have substantially complied with the requirements on the posting of an appeal bond."
+
+**Law and doctrines relied upon:**
+- **Art. 224 [217](a)(2) and (b), Labor Code** (Labor Arbiter's original and exclusive jurisdiction over termination disputes; NLRC's exclusive appellate jurisdiction).
+- **Art. 229 [223], Labor Code, as amended by R.A. 6715, Sec. 12** (employer's appeal perfected only on posting of a bond).
+- **Rule 6, Secs. 4 and 6, 2011 NLRC Rules of Procedure** (requisites for perfection of appeal; bond).
+- **Sec. 25, Corporation Code** (corporate officers: president, treasurer, secretary, and others in the by-laws).
+- **Sec. 5, P.D. 902-A; Sec. 5.2, R.A. 8799** (intra-corporate jurisdiction transferred to the RTC).
+- **ProHealth By-laws, Art. IV, Sec. 1.**
+- **Art. 294 [279] and Art. 297 [282], Labor Code**, relevant to the other petitioners.
+- ***Tabang v. NLRC*, 334 Phil. 424 (1997)**; ***Matling Industrial and Commercial Corp. v. Coros*, 647 Phil. 324 (2010)**; ***Locsin v. Nissan Lease Philippines*, 648 Phil. 596 (2010)**; distinguished: ***Prudential Bank and Trust Co. v. Reyes*, 404 Phil. 961 (2001)**.
+- **Appeal bond:** ***Navarro v. NLRC*, 383 Phil. 765 (2000)**; ***Quiambao v. NLRC*, 324 Phil. 455 (1996)**; ***Rosewood Processing v. NLRC*, 352 Phil. 1013 (1998)**; ***Viron Garments Manufacturing v. NLRC*, 207 SCRA 339 (1992)**.
+- **Rule 3, Sec. 6, and Rule 2, Sec. 5, Rules of Court** (joinder of parties and causes of action, applied suppletorily under Rule I, Sec. 3, 2011 NLRC Rules).
+
+## Ratio Decidendi
+**On jurisdiction.** The Labor Arbiter's jurisdiction under Art. 224 presupposes an employer-employee relationship. A corporate officer is not an employee, and his dismissal is always an intra-corporate controversy that belongs to the RTC since R.A. 8799. To be a corporate officer, the office must be created by the charter or by-laws, and the officer must be elected by the Board or the stockholders. Malcaba met both. He was the President, whom the Corporation Code names as an officer, the by-laws created the office, and the Board elected him. High rank alone does not make one an officer, and *Prudential Bank* did not apply because an assistant vice president is not a Section 25 officer and the employer there raised the intra-corporate issue only at the SC.
+
+The Labor Arbiter's and NLRC's adjudication of Malcaba's claims was therefore void. He was ordered to return the P4,937,420.40 he had collected, without prejudice to filing his claims before the proper forum.
+
+**On the appeal bond.** An appeal bond is a jurisdictional requisite to perfect an appeal, but the SC allows substantial compliance. ProHealth paid the premium, the bonding company was accredited, and the complainants were able to garnish the award, which fulfilled the bond's purpose of guaranteeing payment.
+
+## Labor Dispute: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Presumption.** The Labor Arbiter's and NLRC's jurisdiction over termination disputes under Art. 224 presumes an employer-employee relationship.
+2. **Officer versus employee.** A corporate officer holds an office created by the charter or by-laws and is elected by the Board or stockholders. High-ranking designation alone is not enough.
+3. **President.** The President is a corporate officer under Sec. 25 of the Corporation Code. The positions of assistant vice president and similar ranks must be expressly provided in the by-laws.
+4. **Corporate officer's dismissal.** It is always a corporate act and an intra-corporate controversy, and jurisdiction belongs to the RTC.
+5. **Consequence of no jurisdiction.** The labor tribunals' adjudication is void, and amounts received must be returned as a matter of equity. The dismissal is without prejudice to filing in the proper forum.
+6. **Appeal bond.** The NLRC's appellate jurisdiction is invoked by perfecting the appeal, which requires an employer to post a bond equal to the monetary award. Perfection of appeal is jurisdictional.
+7. **Substantial compliance.** The bond rule may be liberally applied when the bond's purpose of guaranteeing payment is met, for example, where the bond premium was paid and the award was later garnished.
+8. **Related rulings.** See *Cacho v. Balagtas*, *Ellao v. BATELEC I*, and *Wesleyan University v. Maglaya* (earlier briefs) on the officer-versus-employee distinction.
+9. **Joinder.** The Court noted that the NLRC should have resolved the three complaints separately, since joinder of parties and causes of action applies suppletorily in appeals.
+10. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the Petition is PARTIALLY GRANTED. Petitioner Christian C. Nepomuceno and petitioner Laura Mae Fatima F. Palit-Ang are DECLARED to have been illegally dismissed. They are, therefore, entitled to reinstatement without loss of seniority rights, or in lieu thereof, separation pay; and the payment of backwages from the filing of their Complaints until finality of this Decision.
+>
+> The Court of Appeals February 19, 2013 Decision and September 10, 2013 Resolution in CA-G.R. SP No. 119093, finding that the National Labor Relations Commission had no jurisdiction to adjudicate petitioner Nicanor F. Malcaba's claims is SUSTAINED. Petitioner Malcaba is further ordered to RETURN the amount of P4,937,420.40 to respondents for having been erroneously awarded. This shall be without prejudice to the filing of petitioner Malcaba's claims in the proper forum.
+>
+> This case is hereby REMANDED to the Labor Arbiter for the proper computation of petitioners Christian C. Nepomuceno's and Laura Mae Fatima F. Palit-Ang's money claims.
+>
+> SO ORDERED."
+
+*Notes: Sec. 25 of the Corporation Code has been replaced by Sec. 24 of the Revised Corporation Code (R.A. 11232). Check current numbering before citing. The quotations are from the SC E-Library text, with footnote markers removed and ellipses where I skipped quoted material. Please verify them against the official reporter (832 Phil. 460; 864 SCRA 518) before citing.*
