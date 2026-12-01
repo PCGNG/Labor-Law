@@ -1,27 +1,86 @@
-PMI-Faculty and Employees Union v. PMI Colleges Bohol
+# PMI-Faculty and Employees Union v. PMI Colleges Bohol (G.R. No. 211526, 29 June 2016)
 
-G.R. No. 211526, June 29, 2016
+*Scope note: this case matches your requirement, nature of proceedings before labor tribunals. It holds that technical rules of procedure may be relaxed in labor cases, and it also applies the rules on evidence and doubts in labor cases. The decision does not discuss jurisdiction or venue as such, although the facts include the DOLE Secretary's certification and assumption of jurisdiction for compulsory arbitration. I note that in the principles section.*
 
-Third Division, Perez, J.
-Facts	The PMI-Faculty and Employees Union and PMI Colleges Bohol entered into a Collective Bargaining Agreement (CBA) providing for a Grievance Machinery to settle disputes arising from contract interpretation. A controversy arose concerning the non-payment of salary increases and holiday pay. The Union submitted the dispute to the National Conciliation and Mediation Board (NCMB) for preventive mediation and subsequently elevated the case to a Voluntary Arbitrator. PMI Colleges challenged the jurisdiction of the Voluntary Arbitrator, arguing that the Union bypassed the intermediate steps of the Grievance Machinery outlined in the CBA, and that technical rules required strict exhaustion of internal grievance ladders before a Voluntary Arbitrator could acquire jurisdiction. The Voluntary Arbitrator resolved the wage dispute on the merits. The Court of Appeals set aside the arbitral decision, ruling that the failure to strictly comply with the multi-step grievance procedure deprived the Voluntary Arbitrator of jurisdiction.
-Issue	Whether the failure to strictly exhaust the preliminary procedural stages of a contractual grievance machinery deprives the Voluntary Arbitrator of jurisdiction to resolve a labor dispute.
-Held	The Voluntary Arbitrator HAS JURISDICTION; rigid adherence to technical procedural stages of a grievance machinery cannot defeat voluntary arbitration, especially where the employer actively participated in conciliation proceedings.
+## Facts
+PMI-Faculty and Employees Union (the Union) is the collective bargaining representative of the rank-and-file faculty and staff of PMI Colleges Bohol, a school. The Union filed a notice of strike against PMI over a CBA violation. The DOLE Secretary certified that dispute to the NLRC for compulsory arbitration. The Union later filed a second notice of strike over the same violation, and submitted its strike vote.
 
+On the last day of the cooling-off and strike vote periods, the Union's officers and members reported for work. According to their sworn statements, school guards stopped them from entering the school premises, saying they were following PMI management's orders. In protest of what the Union considered a lockout, the Union struck that same day, one day earlier than the 22 days the law requires. PMI filed a petition to declare the strike illegal, and the DOLE Secretary assumed jurisdiction over the dispute, ordering the strikers back to work.
 
-Verbatim Legal Basis:
+The Labor Arbiter dismissed PMI's petition. He found the lockout credible because the Union members testified to it and PMI did not present the guards' statements. The NLRC reversed. It rejected the Union's affidavits as self-serving and relied on a video footage compact disc that PMI submitted for the first time on appeal, about 15 months after the strike. It declared the strike illegal and that the Union officers lost their employment.
 
-Article 274 [formerly Article 261], Labor Code of the Philippines:
+The Union filed a Rule 65 petition with the CA. The CA dismissed it on technical grounds only. These included a P30 deficiency in docket fees, no affidavit of service, no postal registry receipts, no explanation for the mode of filing, photocopies of certified true copies, a defective verification and certification against forum shopping, and the notarial certificate's lack of details. The Union elevated the case to the SC.
 
-"Art. 274. Jurisdiction of Voluntary Arbitrators and Panel of Voluntary Arbitrators. — The Voluntary Arbitrator or panel of Voluntary Arbitrators shall have original and exclusive jurisdiction to hear and decide all unresolved grievances arising from the interpretation or implementation of the Collective Bargaining Agreement and those arising from the interpretation or enforcement of company personnel policies..."
+## Issues
+1. Did the CA err in dismissing the Union's certiorari petition solely on technical grounds, given that proceedings in labor cases are not governed by strict technical rules of procedure?
+2. Did the NLRC gravely abuse its discretion in rejecting the Union's affidavits and relying on video evidence that PMI submitted only on appeal, 15 months after the strike?
 
+## Ruling
+1. **Yes.** The CA erred. Relaxation of the rules was the more prudent move in the interest of substantial justice, and the SC resolved the case on the merits instead of remanding it.
+2. **Yes.** The NLRC overstepped its discretion in rejecting the Union's affidavits as "self-serving" with no basis and in "swallowing hook, line, and sinker" a belatedly submitted compact disc whose authenticity was in doubt. The doubt had to be resolved in favor of labor.
 
-Article 227 [formerly Article 221], Labor Code of the Philippines:
+**Legal basis (verbatim):**
 
-"Art. 227. Technical rules not binding... In any proceeding before the Commission or any of the Labor Arbiters, the rules of evidence prevailing in courts of law or equity shall not be controlling..."
-Ratio Decidendi	1. Plenary Jurisdiction Over CBA Disputes: Under Article 274 of the Labor Code, the law vests original and exclusive jurisdiction in Voluntary Arbitrators to resolve all unresolved grievances arising from CBA interpretation or implementation. Once parties submit their grievances through the NCMB and voluntary arbitration, technical procedural steps within the internal grievance machinery are not jurisdictional bars.
+*On relaxing the rules of procedure:*
 
-2. Waiver of Procedural Objections: When an employer participates in conciliation meetings and submits issues before an arbitrator, it cannot subsequently invoke procedural omissions in the grievance ladder to nullify an adverse decision on the merits.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is GRANTED. The Decision of the Court of Appeals is REVERSED and SET ASIDE, and the Decision of the Voluntary Arbitrator ordering the payment of accrued CBA monetary benefits is REINSTATED.
+> "After a careful study of the records, we find that the relaxation of the rules of procedure in this case was the more prudent move to follow in the interest of substantial justice. Rules of procedure are not inflexible tools designed to hinder or delay, but rather to facilitate and promote the administration of justice. Their strict and rigid application which would result in technicalities that tend to frustrate rather than promote substantial justice must always be eschewed. Procedural rules were conceived to aid in the attainment of justice. If the stringent application of the rules would hinder rather than service the demands of justice, the former must yield to the latter."
 
+*On the right to appeal and the NLRC as a quasi-judicial body:*
 
-SO ORDERED.
+> "Moreover, it must be emphasized that the right to appeal should not be lightly disregarded by a stringent application of rules of procedure especially where the appeal is on its face meritorious and the interest of substantial justice would be served by permitting the appeal. This principle finds particular significance in administrative and quasi-judicial bodies, like the NLRC, which are not bound by technical rules of procedure in the adjudication of cases."
+
+*On resolving the case instead of remanding it:*
+
+> "Had the CA also looked into the merits of the case, it could have found that the Union's certiorari petition was not without basis, as we shall discuss below. The case calls for a resolution on the merits. And, although the Court is not a trier of facts, we deem it proper not to remand the case to the CA anymore and to resolve the appeal ourselves, without further delay."
+
+> "In Metro Eye Security, Inc., v. Julie V. Salsona, the Court avoided a remand of the case to the CA, "x x x since all the records of this case are before us, there is no need to remand the case to the Court of Appeals. On many occasions, the Court, in the public interest and for expeditious administration of justice, has resolved actions on the merits, instead of remanding them for further proceedings, as where the ends of justice would not be sub-served by the remand of the case.""
+
+*On the NLRC's treatment of the affidavits:*
+
+> "It was thus grave abuse of discretion for the NLRC to completely ignore the affidavits of the officers and members of the Union directly saying that they were refused entry into the school premises on August 9, 2010, especially when LA Montenegro intimated that the respondent could have presented the testimonies of the guards on duty at the time to belie the statements of the Union officers and members."
+
+*On the belatedly submitted video footage:*
+
+> "The much belated submission of the video footage puts in question, as the Union argued in its certiorari petition, the authenticity and, therefore, the credibility of the footage."
+
+> "Like its immediate rejection of the affidavits of the Union members and officers for being "self-serving," without giving any credible basis for its sweeping declaration, we find the NLRC to have overstepped the bounds of its discretionary authority in "swallowing hook, line, and sinker," as the Union put it, the compact disc submitted by the school, as it is obvious that it was suffering from a serious doubt in credibility because of its much belated submission. The doubt should have been resolved in favor of the Union."
+
+*On doubts resolved in favor of labor (Art. 4, Labor Code):*
+
+> "At this point, it is well to stress that under Article 4 of the Labor Code, "all doubts in the implementation and interpretation of the provisions of this Code, including its implementing rules and regulations, shall be resolved in favor of labor." In Peñaflor v. Outdoor Clothing Manufacturing Corporation, the Court reiterated that the principle laid down in the law has been extended by jurisprudence to cover doubts in the evidence presented by the employer and the employee. As discussed earlier, the Union has raised serious doubt on the evidence relied on by the NLRC. Consistent with Article 4 of the Labor Code, we resolve the doubt in the Union's favor."
+
+**Law and doctrines relied upon:**
+- **Art. 4, Labor Code** (doubts resolved in favor of labor).
+- **Art. 278 [formerly Art. 263](c), (e), and (f), Labor Code** (15-day strike notice and 7-day strike vote periods), cited in a footnote on the 22-day requirement.
+- **Rule 13, Secs. 11 and 13; Rule 7, Secs. 3 and 4; Rule 46, Sec. 3; Rule 65, Sec. 1, Rules of Court**, whose defects the CA relied on.
+- **2004 Rules on Notarial Practice**, whose defects the CA also noted.
+- ***Jaworski v. PAGCOR*, 464 Phil. 375 (2004)**; ***City of Dumaguete v. Philippine Port Authority*, 671 Phil. 610 (2011)**; ***Basco v. CA*, 392 Phil. 251 (2000)** (rules are aids to justice).
+- ***Pacific Asia Overseas Shipping Corp. v. NLRC*, 244 Phil. 127 (1988)**; ***Ford Philippines Salaried Employees Association v. NLRC*, 240 Phil. 284 (1987)** (NLRC is not bound by technical rules).
+- ***Metro Eye Security, Inc. v. Salsona*, 560 Phil. 632 (2007)** (resolving on the merits instead of remanding).
+- ***Peñaflor v. Outdoor Clothing Manufacturing Corp.*, 624 Phil. 490 (2010)** and ***Fujitsu Computer Products of the Philippines v. CA*, 494 Phil. 697 (2005)** (doubts in evidence resolved for the employee).
+
+## Ratio Decidendi
+**On procedure.** The CA decided a labor dispute solely on technical grounds such as a P30 docket fee deficiency, missing proof of service, and defects in the verification and notarial certificate. Rules of procedure are tools for justice and must yield where strict application would defeat it. This applies with more force in labor cases, since the NLRC and other quasi-judicial bodies are not bound by technical rules, and the right to appeal should not be lightly lost where the appeal is meritorious. Since the records were complete and the case would only be delayed by remand, the SC decided the merits itself.
+
+**On the merits.** The Union's early strike was a reaction to the lockout. Four faculty members testified credibly that they were barred by guards from entering the school to teach their classes, and the Union officers had no reason to abandon a lawful strike on the last day. The NLRC rejected the affidavits without any basis and accepted a video that PMI had submitted only on appeal, 15 months after the strike, without explaining why it was not presented to the Labor Arbiter. This showed doubt on the footage's authenticity. Under Art. 4 of the Labor Code, doubts in the evidence are resolved in favor of labor, so the Labor Arbiter's decision was reinstated.
+
+## Nature of Proceedings Before Labor Tribunals: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Procedural rules are aids to justice.** Rules are not inflexible tools to hinder or delay the administration of justice, and technicalities that frustrate substantial justice must be avoided.
+2. **Labor tribunals are not bound by technical rules.** The NLRC, as an administrative and quasi-judicial body, is not bound by technical rules of procedure.
+3. **Right to appeal.** It should not be lightly disregarded by stringent application of the rules, especially where the appeal is meritorious.
+4. **Relaxation of rules by the CA.** The CA should not dismiss a labor certiorari petition solely on technical grounds when the merits show a possible grave abuse of discretion.
+5. **Resolution on the merits.** Where the records are complete and a remand would delay justice, the SC may resolve the merits itself, even though it is not a trier of facts.
+6. **Evidence.** A tribunal may not reject sworn statements as "self-serving" without any basis other than who submitted them. Evidence offered long after it could have been presented, such as video footage submitted 15 months later on appeal, raises doubts about authenticity.
+7. **Doubts favor labor.** Art. 4 of the Labor Code is extended to doubts in the evidence presented by the employer and the employee.
+8. **Strike and compulsory arbitration.** The dispute reached the NLRC through the DOLE Secretary's certification for compulsory arbitration and later assumption of jurisdiction over the strike, which is the context in which the NLRC heard the strike's legality. The SC did not analyze the Secretary's authority.
+9. **Related rulings.** See *De Roca v. Dabuyan* and *Fernandez v. MERALCO* (earlier briefs) on the non-litigious nature of labor proceedings and liberal application of the rules.
+10. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, premises considered, the petition for review on certiorari is GRANTED. The assailed resolutions of the Court of Appeals are SET ASIDE. The September 26, 2011 decision of Labor Arbiter Leo N. Montenegro is REINSTATED, and the April 30, 2012 decision of the National Labor Relations Commission VACATED.
+>
+> SO ORDERED"
+
+*Notes: Art. 263 of the Labor Code is now Art. 278. Check current numbering before citing. The Court's liberal approach does not excuse parties from complying with the rules, so cases applying the opposite rule on perfection of appeals (see Malcaba v. ProHealth on appeal bonds, earlier brief) should be read together. The quotations are from the SC E-Library text (788 Phil. 774), with footnote markers removed. Please verify them against the official reporter before citing.*
