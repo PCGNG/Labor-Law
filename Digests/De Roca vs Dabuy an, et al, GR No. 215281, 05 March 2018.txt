@@ -1,27 +1,85 @@
-Norma M. De Roca v. Eduardo C. Dabuyan, et al.
+De Roca v. Dabuyan (G.R. No. 215281, 5 March 2018)
 
-G.R. No. 215281, March 05, 2018
+## Fact
+Dabuyan and three others worked as cook, waitress, and housekeeper at the RAF Mansion Hotel. They filed a complaint for illegal dismissal against "RAF Mansion Hotel Old Management and New Management" and Ewayan, who owned Oceanic Travel and Tours Agency. They later amended the complaint to include De Roca as a co-respondent, after discovering that Ewayan had absconded.
 
-First Division, Del Castillo, J.
-Facts	Eduardo C. Dabuyan, et al. filed an illegal dismissal complaint against "RAF Commercial and/or its owner Norma M. De Roca". De Roca, an elderly woman, failed to file her position paper within the period directed by the Labor Arbiter. The Labor Arbiter rendered a default decision holding RAF Commercial and De Roca solidarily liable for full backwages, separation pay, and money claims. On appeal to the NLRC, De Roca submitted her verified position paper accompanied by official DTI and SEC certifications proving that: (a) she never owned, managed, or operated RAF Commercial; (b) she had no employer-employee relationship with respondents; and (c) RAF Commercial was a sole proprietorship owned and registered exclusively by a third party (Enrico Soriano). The NLRC admitted De Roca’s late-filed position paper in the interest of substantial justice, reevaluated the evidence, and absolved her from liability. The Court of Appeals reversed the NLRC, holding that the NLRC committed grave abuse of discretion in admitting a position paper submitted for the first time on appeal in violation of procedural rules.
-Issue	Whether the NLRC may relax technical rules of procedure and admit an employer's position paper and evidence submitted for the first time on appeal to prevent a miscarriage of justice.
-Held	The NLRC has the power to RELAX TECHNICAL RULES; the non-observance of rigidities of technical procedure in labor proceedings is sanctioned by law to serve substantial justice.
+De Roca owned the hotel building. Under a five-year lease, Oceanic leased the entire premises and operated the hotel under its original name, with all operating expenses for its own account. He had no other connection with Oceanic. Dabuyan et al. impleaded him as the "new management" of the hotel.
 
+De Roca did not attend the conference or the hearings after summons was served. The Labor Arbiter ordered Dabuyan et al. to submit their position paper. On the day they filed it, De Roca filed a motion to dismiss for lack of jurisdiction, arguing there was no employer-employee relationship between him and the workers. The Labor Arbiter denied the motion as a prohibited pleading filed after the mandatory conference. He ruled that De Roca had not controverted the allegations, and held him liable with the others for backwages and other monetary claims.
 
-Verbatim Legal Basis:
+De Roca did not appeal. Instead, he filed a petition for annulment of judgment with the NLRC, which dismissed it as filed beyond the 10-day period. The CA affirmed on the same ground and declined to consider the employment relationship because De Roca had no evidence on record. De Roca elevated the case to the SC.
 
-Article 227 [formerly Article 221], Labor Code of the Philippines:
+## Issue
+1. Should the Labor Arbiter and the NLRC have denied, on technical grounds, De Roca's belated motion to dismiss for lack of jurisdiction, where the existence of an employer-employee relationship was in issue and proceedings before labor tribunals are non-litigious in nature?
+2. Can a Labor Arbiter's decision against a person who is not the workers' employer attain finality?
 
-"Art. 227. Technical rules not binding and prior resort to amicable settlement. — In any proceeding before the Commission or any of the Labor Arbiters, the rules of evidence prevailing in courts of law or equity shall not be controlling and it is the spirit and intention of this Code that the Commission and its members and the Labor Arbiters shall use every and all reasonable means to ascertain the facts in each case speedily and objectively and without regard to technicalities of law or procedure, all in the interest of due process."
+## Ruling
+1. **No.** The labor tribunals and the CA should have scrutinized the facts, especially the lease agreement. Technical rules do not strictly apply in proceedings before the Labor Arbiter and the NLRC, and the belated motion should have been given attention.
+2. **No.** A decision against a person who is not the employer is null and void, so it could not attain finality.
 
+**Legal basis (verbatim):**
 
-Section 2, Rule VII, 2011 NLRC Rules of Procedure, as amended:
+*On the lack of employment relationship:*
 
-"The rules of procedure and evidence prevailing in courts of law and equity shall not be controlling in proceedings before the Commission."
-Ratio Decidendi	1. Non-Observance of Technical Rigidities in Labor Cases: Under Article 227 of the Labor Code, labor tribunals are not bound by the strict, technical rules of evidence and civil procedure. The overarching statutory objective is to ascertain the true facts through reasonable means. The NLRC has the authority to admit evidence and position papers submitted for the first time on appeal when necessary to prevent an erroneous monetary judgment.
+> "Contracts take effect only between the parties, their assigns and heirs, except in case where the rights and obligations arising from the contract are not transmissible by their nature, or by stipulation or by provision of law." The contract of employment between respondents, on the one hand, and Oceanic and Ewayan on the other, is effective only between them; it does not extend to petitioner, who is not a party thereto. His only role is as lessor of the premises which Oceanic leased to operate as a hotel; he cannot be deemed as respondent's employer - not even under the pretext that he took over as the "new management" of the hotel operated by Oceanic. There simply is no truth to such claim."
 
-2. Primacy of the Employer-Employee Relationship: Holding a party liable for illegal dismissal requires proof of an underlying employer-employee relationship. A money judgment cannot be sustained against a party who established through public commercial registries that she had no connection to the employing enterprise, merely because of procedural delay. Substantive justice overrides procedural technicalities.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is GRANTED. The Decision dated June 11, 2014 and Resolution dated October 28, 2014 of the Court of Appeals in CA-G.R. SP No. 129037 are REVERSED and SET ASIDE. The Decision of the National Labor Relations Commission dated October 30, 2012 absolving petitioner Norma M. De Roca from liability is REINSTATED.
+*On unjust enrichment:*
 
+> "Thus, to allow respondents to recover their monetary claims from petitioner would necessarily result in their unjust enrichment."
 
-SO ORDERED.
+*On substantive law over technicalities:*
+
+> "In rendering justice, courts have always been, as they ought to be, conscientiously guided by the norm that on the balance, technicalities take a backseat against substantive rights, and not the other way around." In short, substantive law outweighs procedural technicalities as in this case."
+
+> "Indeed, where as here, there is a strong showing that grave miscarriage of justice would result from the strict application of the [r]ules, we will not hesitate to relax the same in the interest of substantial justice. It bears stressing that the rules of procedure are merely tools designed to facilitate the attainment of justice. They were conceived and promulgated to effectively aid the court in the dispensation of justice. Courts are not slaves to or robots of technical rules, shorn of judicial discretion. In rendering justice, courts have always been as they ought to be, conscientiously guided by the norm that on the balance, technicalities take a backseat against substantive rights, and not the other way around. Thus, if the application of the Rules would tend to frustrate rather than promote justice, it is always within our power to suspend the rules, or except a particular case from its operation."
+
+*On the nature of proceedings before labor tribunals:*
+
+> "Taking this to mind, the labor tribunals and the CA should have considered petitioner's repeated pleas to scrutinize the facts and particularly the lease agreement executed by him and Oceanic, which would naturally exculpate him from liability as this would prove the absence of an employment relation between him and respondents. Instead, the case was determined on pure technicality which in labor disputes, is not necessarily sanctioned - given that proceedings before the Labor Arbiter and the NLRC are non-litigious in nature where they are encouraged to avail of all reasonable means to ascertain the facts of the case without regard to technicalities of law or procedure. Petitioner's motion to dismiss, though belated, should have been given due attention."
+
+*The rules cited by the Court (2011 NLRC Rules of Procedure):*
+
+> "RULE V, SECTION 2. NATURE OF PROCEEDINGS. - The proceedings before the Labor Arbiter shall be non-litigious in nature. Subject to the requirements of due process, the technicalities of law and procedure and the rules obtaining in the courts of law shall not strictly apply thereto. The Labor Arbiter may avail himself/herself of all reasonable means to ascertain the facts of the controversy speedily, including ocular inspection and examination of well-informed persons."
+
+> "RULE VII, SECTION 10. TECHNICAL RULES NOT BINDING. - The rules of procedure and evidence prevailing in courts of law and equity shall not be controlling and the Commission shall use every and all reasonable means to ascertain the facts in each case speedily and objectively, without regard to technicalities of law or procedure, all in the interest of due process."
+
+*On ruling on the issue at the SC level:*
+
+> "Since the issue was raised in the Petition and adequately met by the respondents in their Comment thereto, the Court is not precluded from ruling thereon. There is thus no need to remand the case to the Labor Arbiter for further proceedings."
+
+*On nullity and finality:*
+
+> "With the view taken of the case, it necessarily follows that the decision of the Labor Arbiter must be set aside for being grossly erroneous and unjust. At worst, it is null and void, and, as petitioner correctly put it, it is a "lawless thing, which can be treated as an outlaw and slain at sight, or ignored wherever it exhibits its head." Being of such nature, it could not have acquired finality, contrary to what respondents believe - as it "creates no rights and imposes no duties. Any act performed pursuant to it and any claim emanating from it have no legal effect.""
+
+**Law and doctrines relied upon:**
+- **Rule V, Sec. 2, 2011 NLRC Rules of Procedure** (nature of proceedings before the Labor Arbiter).
+- **Rule VII, Sec. 10, 2011 NLRC Rules of Procedure** (technical rules not binding on the NLRC).
+- **Art. 1311, Civil Code** (relativity of contracts).
+- **Doctrine on unjust enrichment**, citing *Flores v. Spouses Lindo, Jr.*, 664 Phil. 210 (2011).
+- **Substantive rights over technicalities**, citing *7107 Islands Publishing, Inc. v. The House Printers Corp.*, 771 Phil. 161 (2015), and *Coronel v. Hon. Desierto*, 448 Phil. 894 (2003).
+- **Void judgments**, citing *Saldana v. CA*, 268 Phil. 424 (1990), and *Imperial v. Armes*, G.R. Nos. 178842 & 195509 (30 January 2017).
+
+## Ratio Decidendi
+De Roca was only the lessor of the building. The employment contract was between Dabuyan et al. and Oceanic and Ewayan, so it did not bind him. He was never the workers' employer, and holding him liable would unjustly enrich them.
+
+The labor tribunals and the CA decided the case on technicalities: a belated motion to dismiss, a late petition for annulment, and failure to attach the opposing party's position paper. The SC held that proceedings before the Labor Arbiter and the NLRC are non-litigious, so technical rules do not strictly apply. Where strict application would produce a grave miscarriage of justice, the rules may be relaxed. The labor tribunals should have examined the lease contract and given the belated motion due attention.
+
+Since there was no employer-employee relationship, the Labor Arbiter's decision against De Roca was grossly erroneous and "at worst, null and void." A void judgment cannot attain finality. The SC also decided the employment issue itself and did not remand, because the parties had squarely addressed it in the Petition and the Comment.
+
+## Nature of Proceedings Before Labor Tribunals: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Non-litigious.** Proceedings before the Labor Arbiter are non-litigious (Rule V, Sec. 2, 2011 NLRC Rules).
+2. **Technical rules do not strictly apply.** This is subject to due process requirements. The rules of procedure and evidence of the regular courts are not controlling.
+3. **Duty to ascertain the facts.** The Labor Arbiter and the NLRC may use all reasonable means to ascertain the facts speedily and objectively. The NLRC "shall use every and all reasonable means" without regard to technicalities (Rule VII, Sec. 10).
+4. **Substance over form.** Decisions should not rest on pure technicality. Substantive rights prevail, and the Rules may be relaxed to avoid a grave miscarriage of justice.
+5. **Jurisdiction depends on an employer-employee relationship.** A labor tribunal cannot hold liable someone who is not the employer. A contract of employment binds only its parties (Art. 1311, Civil Code), and a person cannot be made liable as the "new management" or by mere ownership of the premises where the employees worked.
+6. **Void decisions never become final.** A decision of a tribunal against someone it has no jurisdiction over is null and void. Finality does not attach, and it creates no rights and imposes no duties.
+7. **SC may resolve the issue itself.** The SC may rule on the employment relationship without remanding where the issue is squarely raised and met by the parties.
+
+## Fallo
+> "WHEREFORE, the Petition is GRANTED. The June 19,2014 Decision and October 28, 2014 Resolution of the Court of Appeals in CA-G.R. SP No. 127974 are REVERSED and SET ASIDE. NLRC-NCR-Case No. 02-02490-12 is ordered DISMISSED, but only as against petitioner Rolando De Roca.
+>
+> SO ORDERED."
+
+*Notes: the Rule V, Sec. 6 and 7 provisions on motions to dismiss, which the Labor Arbiter applied, appear only in his quoted ruling and the SC did not endorse them. The case does not address territorial venue. The quotations are from the SC E-Library text (827 Phil. 98), with footnote markers removed. Please verify them against the official reporter before citing.*
