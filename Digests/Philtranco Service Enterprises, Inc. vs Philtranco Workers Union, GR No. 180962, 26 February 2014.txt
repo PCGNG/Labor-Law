@@ -1,26 +1,82 @@
-Philtranco Service Enterprises, Inc. v. Philtranco Workers Union - Association of Genuine Labor Organizations (PWU-AGLO)
+# Philtranco Service Enterprises, Inc. v. Philtranco Workers Union-AGLO (PWU-AGLO) (G.R. No. 180962, 26 February 2014)
 
-G.R. No. 180962, February 26, 2014
+*Scope note: this case matches your topic. It addresses which remedy and forum apply to a DOLE Secretary's decision on a labor dispute involving an impending strike, and whether the Secretary acted as voluntary arbitrator or under Art. 263 (now Art. 278). Your requirement, parties in labor relations and labor dispute, is covered in the principles section. The decision does not discuss venue, and it did not decide whether Philtranco's retrenchment was valid.*
 
-Second Division, Del Castillo, J.
-Facts	Philtranco Service Enterprises, Inc. (Philtranco) retrenched 21 employees on the ground of business losses. The union (PWU-AGLO) filed a Notice of Strike with the National Conciliation and Mediation Board (NCMB), alleging unfair labor practice (ULP) and union busting. Because public bus transportation is imbued with public interest, the Secretary of Labor intervened and assumed jurisdiction over the dispute under Article 263(g) [now Art. 278(g)] of the Labor Code. The Acting Secretary of Labor issued an Order directing Philtranco to reinstate the retrenched workers with backwages, remit withheld union dues, and comply with the CBA. Philtranco filed a Motion for Reconsideration, but the Secretary issued a resolution noting the motion as a pleading that needed "no action," believing that assumption decisions are immediately executory and not subject to reconsideration. Philtranco then filed an original Petition for Certiorari under Rule 65 before the Court of Appeals. The CA dismissed the petition on procedural grounds, holding that under Article 263(g), decisions of the Secretary of Labor become final within ten (10) days, making a Rule 65 petition improper without a resolved motion for reconsideration.
-Issues	1. What is the scope of the Secretary of Labor’s assumption of jurisdiction under Article 263(g) [now Art. 278(g)] of the Labor Code?
+## Facts
+Philtranco is a land transportation company that carries passengers and freight. Claiming business losses, it retrenched 21 employees. PWU-AGLO, the company union, filed a notice of strike with the DOLE, alleging unfair labor practice. The case was docketed with the NCMB. When the parties could not settle at the NCMB's preliminary conference, the Conciliator-Mediator referred the case to the Office of the DOLE Secretary.
 
-2. Is a Motion for Reconsideration required before filing a Rule 65 Petition for Certiorari to challenge an Assumption Order of the Secretary of Labor, and did the CA err in dismissing the petition on technicality?
-Held	1. The Secretary of Labor’s assumption power under Article 263(g) is PLENARY and covers all issues and disputes arising from or connected with the threatened strike.
+The Acting DOLE Secretary decided the case. He ordered Philtranco to reinstate 17 illegally terminated union officers with backwages, to maintain the existing CBA terms until a new agreement was reached, and to remit withheld union dues. Philtranco received the decision on June 14, 2007 and moved for reconsideration on June 25. The Union filed a "Partial Appeal."
 
-2. A Motion for Reconsideration is a jurisdictional prerequisite to Rule 65; the Secretary erred in refusing to resolve the Motion for Reconsideration, and the CA erred in dismissing the petition without passing on the substantive merits.
+The Secretary declined to act on both. He cited a DOLE regulation providing that voluntary arbitrators' decisions are not subject to motions for reconsideration. Philtranco received that order on August 17 and filed a petition for certiorari and prohibition with the CA on August 29. The CA dismissed it. It ruled that the decision was that of a voluntary arbitrator, so the proper remedy was a petition for review under Rule 43, and that the petition was also late, since the motion for reconsideration did not toll the 60-day period. Philtranco elevated the case to the SC.
 
+## Issues
+1. Is the DOLE Secretary's decision, rendered after the NCMB referred a dispute with an impending strike in a public transportation company to him, reviewable by a petition for certiorari under Rule 65, or by a petition for review under Rule 43 as a voluntary arbitrator's decision?
+2. Was Philtranco's certiorari petition timely, given that its motion for reconsideration was not allowed by DOLE's rules?
 
-Verbatim Legal Basis:
+## Ruling
+1. **Rule 65.** The Secretary acted under Art. 263, not as a voluntary arbitrator. His decision is reviewable by a petition for certiorari under Rule 65, after a motion for reconsideration, filed with the CA.
+2. **Timely.** The 60-day period under Rule 65 runs from notice of the denial of the motion for reconsideration, whether or not the motion is required or even prohibited.
 
-Article 278 [formerly Article 263] (g), Labor Code of the Philippines:
+**Legal basis (verbatim):**
 
-"Art. 278. Strikes, picketing and lockouts. — ... (g) When, in his opinion, there exists a labor dispute causing or likely to cause a strike or lockout in an industry indispensable to the national interest, the Secretary of Labor and Employment may assume jurisdiction over the dispute and decide the same or certify the same to the Commission for compulsory arbitration... The decision of the President, the Secretary of Labor and Employment, the Commission or the voluntary arbitrator shall be final and executory ten (10) calendar days after receipt thereof by the parties."
-Ratio Decidendi	1. Plenary Scope of Assumption Power: In industries indispensable to the national interest (such as public passenger transportation), the assumption power of the DOLE Secretary is complete and plenary. It encompasses the power to enjoin work stoppages, evaluate retrenchment validity, direct reinstatement, order remittance of dues, and resolve economic disputes.
+*On the capacity in which the Secretary acted:*
 
-2. Procedure for Judicial Review via Rule 65 (St. Martin Funeral Home applied): The 10-day finality rule in Article 263 does not bar the filing of a timely motion for reconsideration. An aggrieved party must file a motion for reconsideration within 10 days to give the Secretary an opportunity to rectify any errors. Once the motion is denied, the party has sixty (60) days under Rule 65 to file a Petition for Certiorari before the CA. The Secretary cannot evade resolving a motion for reconsideration by merely "noting" it, nor can the CA dismiss the certiorari action on that basis.
-Fallo	WHEREFORE, the Petition is GRANTED. The September 20, 2007 and December 14, 2007 Resolutions of the Court of Appeals in CA-G.R. SP No. 100324 are REVERSED and SET ASIDE. The case is REMANDED to the Court of Appeals for resolution of the petition for certiorari on the merits.
+> "It cannot be said that in taking cognizance of NCMB-NCR CASE No. NS-02-028-07, the Secretary of Labor did so in a limited capacity, i.e., as a voluntary arbitrator. The fact is undeniable that by referring the case to the Secretary of Labor, Conciliator-Mediator Aglibut conceded that the case fell within the coverage of Article 263 of the Labor Code; the impending strike in Philtranco, a public transportation company whose business is imbued with public interest, required that the Secretary of Labor assume jurisdiction over the case, which he in fact did. By assuming jurisdiction over the case, the provisions of Article 263 became applicable, any representation to the contrary or that he is deciding the case in his capacity as a voluntary arbitrator notwithstanding."
 
+*On the remedy against the Secretary's decision:*
 
-SO ORDERED.
+> "It has long been settled that the remedy of an aggrieved party in a decision or resolution of the Secretary of Labor is to timely file a motion for reconsideration as a precondition for any further or subsequent remedy, and then seasonably file a special civil action for certiorari under Rule 65 of the 1997 Rules on Civil Procedure. There is no distinction: when the Secretary of Labor assumes jurisdiction over a labor case in an industry indispensable to national interest, "he exercises great breadth of discretion" in finding a solution to the parties' dispute. "[T]he authority of the Secretary of Labor to assume jurisdiction over a labor dispute causing or likely to cause a strike or lockout in an industry indispensable to national interest includes and extends to all questions and controversies arising therefrom. The power is plenary and discretionary in nature to enable him to effectively and efficiently dispose of the primary dispute." This wide latitude of discretion given to the Secretary of Labor may not be the subject of appeal."
+
+> "Accordingly, the Secretary of Labor's Decision in Case No. OS-VA-2007-008 is a proper subject of certiorari, pursuant to the Court's pronouncement in National Federation of Labor v. Laguesma."
+
+*On the forum (National Federation of Labor v. Laguesma, quoted):*
+
+> "In fine, we find that it is procedurally feasible as well as practicable that petitions for certiorari under Rule 65 against the decisions of the Secretary of Labor rendered under the Labor Code and its implementing and related rules be filed initially in the Court of Appeals. Paramount consideration is strict observance of the doctrine on the hierarchy of the courts, emphasized in St. Martin Funeral Homes v. NLRC, on "the judicial policy that this Court will not entertain direct resort to it unless the redress desired cannot be obtained in the appropriate courts or where exceptional and compelling circumstances justify availment of a remedy within and calling for the exercise of our primary jurisdiction.""
+
+*On the timeliness of the petition:*
+
+> "Rule 65 states that where a motion for reconsideration or new trial is timely filed, whether such motion is required or not, the petition shall be filed not later than 60 days counted from the notice of the denial of the motion. This can only mean that even though a motion for reconsideration is not required or even prohibited by the concerned government office, and the petitioner files the motion just the same, the 60-day period shall nonetheless be counted from notice of the denial of the motion. The very nature of certiorari – which is an extraordinary remedy resorted to only in the absence of plain, available, speedy and adequate remedies in the course of law – requires that the office issuing the decision or order be given the opportunity to correct itself. Quite evidently, this opportunity for rectification does not arise if no motion for reconsideration has been filed."
+
+> "Indeed, what needs to be realized is that while a government office may prohibit altogether the filing of a motion for reconsideration with respect to its decisions or orders, the fact remains that certiorari inherently requires the filing of a motion for reconsideration, which is the tangible representation of the opportunity given to the office to correct itself. Unless it is filed, there could be no occasion to rectify. Worse, the remedy of certiorari would be unavailing. Simply put, regardless of the proscription against the filing of a motion for reconsideration, the same may be filed on the assumption that rectification of the decision or order must be obtained, and before a petition for certiorari may be instituted."
+
+*Application:*
+
+> "Petitioner received a copy of the Acting Secretary of Labor's Decision on June 14, 2007. It timely filed a Motion for Reconsideration on June 25, which was a Monday, or the first working day following the last day (Sunday, June 24) for filing the motion. But for lack of procedural basis, the same was effectively denied by the Secretary of Labor via his August 15, 2007 Order which petitioner received on August 17. It then filed the Petition for Certiorari on August 29, or well within the fresh 60-day period allowed by the Rules from August 17. Given these facts, the Court finds that the Petition was timely filed."
+
+**Law and doctrines relied upon:**
+- **Art. 263 [now Art. 278](g), Labor Code** (the Secretary's assumption of jurisdiction over a dispute in an industry indispensable to the national interest, or certification to the NLRC for compulsory arbitration).
+- **Art. 263(i)** (decision final and executory 10 days after receipt).
+- **Art. 262 [now Art. 275], Labor Code** (jurisdiction of voluntary arbitrators over other labor disputes upon agreement of the parties), distinguished.
+- **Rule 65, Sec. 4, 1997 Rules of Civil Procedure** (60-day period from notice of denial of a motion for reconsideration, "whether such motion is required or not").
+- **Rule 43, Secs. 1 and 2** (not applicable to judgments or final orders issued under the Labor Code; voluntary arbitrators), as argued by the parties.
+- **Sec. 8, Rule VIII, Book V, Omnibus Rules Implementing the Labor Code** (the Secretary's decision on appeal is final and inappealable).
+- **DOLE Department Order No. 40-03, Rule XIX, Sec. 7** (no motions for reconsideration of voluntary arbitrators' decisions), cited by the Secretary.
+- **Supreme Court Circular No. 2-90, Guidelines to be Observed in Appeals to the CA and SC**, on erroneous appeals.
+- ***National Federation of Labor v. Laguesma*, 364 Phil. 44 (1999)**; ***St. Martin Funeral Home v. NLRC*, 356 Phil. 811 (1998)**; ***ABS-CBN Union Members v. ABS-CBN Corp.*, 364 Phil. 133 (1999)**; ***Pearl S. Buck Foundation, Inc. v. NLRC***.
+- ***PLDT v. MKP*, 501 Phil. 704 (2005)**; ***LMG Chemicals Corp. v. Secretary of Labor*, 408 Phil. 701 (2001)**; ***Steel Corp. of the Philippines v. SCP Employees Union-NFL*, G.R. Nos. 169829-30 (2008)** (plenary and discretionary power of the Secretary).
+
+## Ratio Decidendi
+By referring the case to the Secretary instead of a voluntary arbitrator, the NCMB conceded that Art. 263 covered the dispute. The impending strike in a public transportation company, whose business is imbued with public interest, required the Secretary to assume jurisdiction, and he did. That assumption made Art. 263 applicable, regardless of whether he described himself as a voluntary arbitrator. The Secretary's power over the dispute is plenary and discretionary and covers all questions arising from it, so his decision is not appealable. Its only review is by certiorari under Rule 65, filed with the CA in observance of the hierarchy of courts, and not by petition for review under Rule 43.
+
+Certiorari requires a prior motion for reconsideration to give the agency a chance to correct itself, even if the agency's rules prohibit one. Rule 65 counts the 60-day period from notice of the denial of such a motion. Philtranco's motion was filed on the first working day after the 10-day period lapsed, and the petition was filed 12 days after notice of the Secretary's order. It was timely. The CA therefore erred on both points.
+
+## Parties in Labor Relations and Labor Dispute: Controlling Principles
+These are drawn from the facts and the quoted passages above.
+
+1. **Parties.** The employer was Philtranco and the labor organization was PWU-AGLO, the company union and bargaining representative of its employees. The union's members included the 17 terminated union officers.
+2. **Labor dispute.** The dispute was the union's unfair labor practice charge over the retrenchment of 21 employees, which led to a notice of strike and conciliation before the NCMB.
+3. **Government agencies.** The NCMB conciliates and mediates, and it refers unsettled cases to the Office of the DOLE Secretary. The Secretary may assume jurisdiction or certify the dispute to the NLRC for compulsory arbitration. The CA reviews the Secretary's decision by Rule 65.
+4. **Public interest.** A land transportation company is imbued with public interest, which supports the Secretary's assumption of jurisdiction over a dispute that could cause a strike.
+5. **Art. 263 versus Art. 262.** When the Secretary assumes jurisdiction over a dispute under Art. 263, he does not act as a voluntary arbitrator, even if he says so. Voluntary arbitrators' jurisdiction under Art. 262 depends on the parties' agreement.
+6. **Remedy.** Motion for reconsideration, then Rule 65 certiorari initially with the CA within 60 days from notice of the denial. Rule 43 does not apply to judgments or final orders issued under the Labor Code.
+7. **Scope of the Secretary's power.** It is plenary and discretionary, covering all questions and controversies arising from the dispute, and it is not appealable.
+8. **Motion for reconsideration.** An agency may prohibit it, but certiorari still requires that the agency be given the chance to correct itself, so it may be filed anyway and the 60-day period runs from its denial.
+9. **Related rulings.** See *MKP v. PLDT* (earlier brief) on the Secretary's assumption of jurisdiction and return-to-work orders, and *Guagua National Colleges v. CA* for voluntary arbitrators' decisions.
+10. **Venue.** Not discussed, although the Court directed that certiorari petitions be filed initially with the CA.
+
+## Fallo
+> "WHEREFORE , the Petition is GRANTED. The assailed September 20, 2007 and December 14, 2007 Resolutions of the Court of Appeals are REVERSED and SET ASIDE. The Petition in CA-G.R. SP No. 100324 is ordered REINSTATED and the Court of Appeals is DIRECTED to RESOLVE the same with DELIBERATE DISPATCH.
+>
+> SO ORDERED."
+
+*Notes: the decision cites Arts. 262 and 263 of the Labor Code, now Arts. 275 and 278. Check current numbering before citing. A later case, G.R. No. 207684 (2017), notes that the issue before the SC here was confined to the correct remedy and that the CA petition on the validity of the retrenchment remained pending. The quotations are from the SC E-Library text (728 Phil. 99), with footnote markers removed. Please verify them against the official reporter before citing.*
