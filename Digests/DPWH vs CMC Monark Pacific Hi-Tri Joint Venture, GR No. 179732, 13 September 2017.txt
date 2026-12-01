@@ -1,1 +1,112 @@
+# DPWH v. CMC/Monark/Pacific/Hi-Tri Joint Venture (G.R. No. 179732, 13 September 2017)
 
+**This is not a labor case.** It is a construction industry arbitration case decided under E.O. 1008 (the Construction Industry Arbitration Law). The CIAC is a statutory voluntary arbitration body, but it does not resolve employer-employee disputes. The Court refers to labor voluntary arbitration only in a comparison passage that distinguishes it from commercial and construction arbitration. The case does not decide jurisdiction or venue of labor disputes, so I briefed it around your stated requirement, voluntary arbitration. Use it only for that comparison and for the exhaustion and deference points below. I did not force a labor-jurisdiction issue onto it.
+
+## Facts
+DPWH and the Joint Venture executed a construction contract incorporating the FIDIC Conditions of Contract. Sub-Clause 67.1 requires disputes to be referred first to the Engineer, and allows arbitration only if a party is dissatisfied with the Engineer's decision or the Engineer fails to decide on time.
+
+While the project was ongoing, the Joint Venture's truck and equipment were set on fire and its batching plant was bombed, reportedly by MILF members. The Joint Venture repeatedly demanded extension of time and payment of the foreign component of the contract. It sent at least 17 demand letters, four directly to the DPWH Secretary. DPWH's consultant, BCEOM, recommended that DPWH promptly pay the outstanding sums. DPWH did not.
+
+The Joint Venture filed a complaint before the CIAC for about P77 million in claims. While it was pending, the Joint Venture requested mutual termination of the contract, expressly reserving its claims, and DPWH accepted. The CIAC awarded most of the claims. The CA affirmed with modifications and remanded the case to the CIAC on time extensions and the peso conversion. DPWH elevated the case to the SC, arguing among other things that:
+- the mutual termination made the arbitration moot, and
+- the CIAC complaint was premature because the Joint Venture had not exhausted administrative remedies.
+
+## Issues
+1. Was the Joint Venture's CIAC complaint premature for failure to exhaust the contractual administrative remedies in Sub-Clause 67.1 before resorting to arbitration?
+2. Should the SC defer to the CIAC's findings of fact, given its nature as a statutory voluntary arbitration body?
+3. Did the parties' mutual termination of the contract render the arbitration moot?
+
+## Ruling
+1. **Not premature.** The Joint Venture complied with Sub-Clause 67.1, and in any event the exhaustion doctrine admits exceptions where strict compliance would be unreasonable.
+2. **Yes, defer.** The CIAC is a quasi-judicial body with specialized expertise, and its findings, affirmed by the CA, are accorded respect and finality.
+3. **No.** The termination did not extinguish the Joint Venture's claims or waive its rights.
+
+**Legal basis (verbatim):**
+
+*On the CIAC's jurisdiction and the requirement of agreement to arbitrate (Sec. 4, E.O. 1008):*
+
+> "Section 4. Jurisdiction. - The CIAC shall have original and exclusive jurisdiction over disputes arising from, or connected with, contracts entered into by parties involved in construction in the Philippines, whether the dispute arises before or after the completion of the contract, or after the abandonment or breach thereof. These disputes may involve government or private contracts. For the Board to acquire jurisdiction, the parties to a dispute must agree to submit the same to voluntary arbitration.
+>
+> The jurisdiction of the CIAC may include but is not limited to violation of specifications for materials and workmanship; violation of the terms of agreement; interpretation and/or application of contractual time and delays; maintenance and defects; payment, default of employer or contractor and changes in contract cost.
+>
+> Excluded from the coverage of this law are disputes arising from employer-employee relationships which shall continue to be covered by the Labor Code of the Philippines."
+
+*On CIAC's purpose and nature:*
+
+> "CIAC's specific purpose is the "early and expeditious settlement of disputes" in the construction industry as a recognition of the industry's role in "the furtherance of national development goals.""
+
+*On the distinction among commercial, labor voluntary, and construction arbitration (quoting Fruehauf):*
+
+> "In distinguishing between commercial arbitration, voluntary arbitration under Article 219(14) of the Labor Code, and construction arbitration, Freuhauf Electronics Philippines Corporation v. Technology Electronics Assembly and Management Pacific ruled that commercial arbitral tribunals are purely ad hoc bodies operating through contractual consent, hence, they are not quasi-judicial agencies. In contrast, voluntary arbitration under the Labor Code and construction arbitration derive their authority from statute in recognition of the public interest inherent in their respective spheres. Furthermore, voluntary arbitration under the Labor Code and construction arbitration exist independently of the will of the contracting parties:
+>
+> Voluntary Arbitrators resolve labor disputes and grievances arising from the interpretation of Collective Bargaining Agreements. These disputes were specifically excluded from the coverage of both the Arbitration Law and the ADR Law.
+>
+> Unlike purely commercial relationships, the relationship between capital and labor are heavily impressed with public interest. Because of this, Voluntary Arbitrators authorized to resolve labor disputes have been clothed with quasi-judicial authority.
+>
+> On the other hand, commercial relationships covered by our commercial arbitration laws are purely private and contractual in nature. Unlike labor relationships, they do not possess the same compelling state interest that would justify state interference into the autonomy of contracts. Hence, commercial arbitration is a purely private system of adjudication facilitated by private citizens instead of government instrumentalities wielding quasi-judicial powers.
+>
+> Moreover, judicial or quasi-judicial jurisdiction cannot be conferred upon a tribunal by the parties alone. The Labor Code itself confers subject-matter jurisdiction to Voluntary Arbitrators.
+>
+> Notably, the other arbitration body listed in Rule 43 - the Construction Industry Arbitration Commission (CIAC) - is also a government agency attached to the Department of Trade and Industry. Its jurisdiction is likewise conferred by statute. By contrast, the subject matter jurisdiction of commercial arbitrators is stipulated by the parties."
+
+*On deference to CIAC's findings:*
+
+> "As a general rule, findings of fact of CIAC, a quasi-judicial tribunal which has expertise on matters regarding the construction industry, should be respected and upheld."
+
+> "To reiterate, findings of fact of administrative agencies and quasi-judicial bodies are entitled to great respect and even finality when affirmed by the appellate court."
+
+*On exhaustion of administrative remedies:*
+
+> "Under the doctrine of exhaustion of administrative remedies, the concerned administrative agency must be given the opportunity to decide a matter within its jurisdiction before an action is brought before the courts, otherwise, the action will be declared premature."
+
+> "In this case, CIAC found and correctly ruled that respondent had duly complied with the contractual obligation to exhaust administrative remedies provided for under sub-clause 67.1 of the Conditions of Contract before it brought the case before the tribunal."
+
+> "A total of 17 demand letters were sent to petitioner to no avail. To require respondent to wait for the DPWH Secretary's response while respondent continued to suffer financially would be to condone petitioner's avoidance of its obligations to respondent. Hence, even assuming that subclause 67.1 was not applicable, the case would still fall within the exceptions to the doctrine of exhaustion of administrative remedies since strict application of the doctrine will be set aside when requiring it would only be unreasonable under the circumstances."
+
+*On mootness:*
+
+> "In this case, issues arising from the mutually terminated Contract are not moot and academic. As the Court of Appeals found, there are actual substantial reliefs that respondent is entitled to. There is a practical use or value to decide on the issues raised by the parties despite the mutual termination of the Contract between them."
+
+> "The agreement to mutually terminate the Contract did not wipe out petitioner's obligation to pay respondent on works done before the Contract's termination on October 27, 2004."
+
+**Law and doctrines relied upon:**
+- **Sec. 4, E.O. 1008** (CIAC jurisdiction; agreement to submit to voluntary arbitration).
+- **Secs. 2 and 3, E.O. 1008** (purpose and administrative supervision of the CIAC).
+- **Sec. 59, R.A. 9184 (Government Procurement Reform Act)** (disputes within CIAC competence are referred to it).
+- **Secs. 34 and 35, R.A. 9285 (ADR Act of 2004)** (arbitration of construction disputes governed by E.O. 1008; CIAC's original and exclusive jurisdiction).
+- **Art. 212(14) [now Art. 219(14)], Labor Code** (definition of Voluntary Arbitrator).
+- **Sub-Clause 67.1, FIDIC Conditions of Contract** (settlement of disputes; Engineer's decision; notice of intention to commence arbitration).
+- **Rule 43 and Rule 45, Rules of Court.**
+- **Rule 8, Sec. 10, Rules of Court** (specific denial), applied to hold that DPWH admitted the Joint Venture's claims for additional costs.
+- ***Fruehauf Electronics Phils. Corp. v. Technology Electronics Assembly and Management Pacific Corp.*, G.R. No. 204197 (2016)**.
+- ***National Housing Authority v. First United Constructors Corp.*, 672 Phil. 621 (2011)**.
+- ***Carpio v. CA*, 705 Phil. 153 (2013)** (mootness).
+- ***Nacar v. Gallery Frames*, 716 Phil. 267 (2013)** (legal interest).
+- ***Paat v. CA*, 334 Phil. 146 (1997)** and ***Information Technology Foundation v. COMELEC*, 464 Phil. 173 (2004)** (exceptions to the exhaustion doctrine).
+
+## Ratio Decidendi
+The CIAC is a statutory arbitral tribunal created by E.O. 1008 to settle construction disputes quickly. It has original and exclusive jurisdiction over disputes connected with construction contracts, whether government or private, but it acquires jurisdiction only when the parties agree to submit the dispute to voluntary arbitration. Like Voluntary Arbitrators under the Labor Code, and unlike purely commercial arbitrators, the CIAC's authority is conferred by statute and it exists independently of the parties' will. It is thus a quasi-judicial body whose factual findings, when affirmed by the CA, are accorded respect and finality.
+
+The Joint Venture complied with Sub-Clause 67.1 by referring its disagreements to the Engineer, and in any case requiring more would have been unreasonable after 17 unanswered demand letters. The mutual termination did not waive its claims or moot the case, since it expressly reserved its rights and there remained practical reliefs to be decided.
+
+On the merits, the SC affirmed the CIAC and CA on the foreign component, time extensions, additional costs from the bombing (an assumed risk of the employer under Clause 20.4), and DPWH's failure to specifically deny the claim for additional costs under Rule 8, Sec. 10. It denied the 24% interest and price adjustment claims and revised legal interest under *Nacar*.
+
+## Voluntary Arbitration: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Voluntary arbitration requires agreement.** The CIAC acquires jurisdiction only if the parties agree to submit the dispute to voluntary arbitration (Sec. 4, E.O. 1008).
+2. **Statutory source of authority.** Voluntary arbitration under the Labor Code and construction arbitration under E.O. 1008 derive their authority from statute, not merely from the parties' contract. Their subject-matter jurisdiction cannot be conferred by the parties alone.
+3. **Quasi-judicial status.** Labor voluntary arbitrators and the CIAC exercise quasi-judicial authority because of public interest in their spheres. Commercial arbitration is purely private and contractual, and its arbitrators are not quasi-judicial bodies.
+4. **Labor disputes are excluded from E.O. 1008.** Employer-employee disputes remain governed by the Labor Code.
+5. **Judicial review.** Both labor voluntary arbitration and CIAC awards are reviewable by the CA by petition under Rule 43.
+6. **Deference.** The findings of fact of specialized quasi-judicial tribunals like the CIAC, affirmed by the CA, are generally final and are not reviewed by the SC in a Rule 45 petition except for compelling reasons.
+7. **Contractual pre-arbitration steps.** Steps such as referral to the Engineer under Sub-Clause 67.1 should be complied with, but the exhaustion doctrine admits exceptions, such as futility or unreasonableness.
+8. **Mootness.** Mutual termination of the underlying contract does not moot a pending arbitration where substantial reliefs remain.
+9. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the Petition is DENIED. The Court of Appeals Decision dated September 20, 2007 in CA-G.R. SP Nos. 88953 and 88911 is AFFIRMED with MODIFICATION as follows: (1) that the order remanding the case to the Construction Industry Arbitration Commission for proper disposition is REVERSED for being moot and academic; and (2) that the legal interest rate is pegged at twelve percent (12%) per annum until June 30, 2013, and then at six percent (6%) per annum until full satisfaction.
+>
+> SO ORDERED."
+
+*Notes: the decision's own text cites the Labor Code definition as Art. 219(14) in the body and Art. 212(14) in the footnote, reflecting the old and renumbered numbers. Please verify numbering before citing. The Court did not decide a labor dispute here, so for a labor voluntary arbitration case on jurisdiction, see 7K Corp. v. Albarico and Guagua National Colleges v. CA (earlier briefs). The quotations are from the SC E-Library text (818 Phil. 27), with footnote markers removed. Please verify them against the official reporter before citing.*
