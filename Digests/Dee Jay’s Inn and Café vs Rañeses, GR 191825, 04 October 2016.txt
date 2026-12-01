@@ -1,31 +1,90 @@
-Dee Jay’s Inn and Café and/or Melinda Ferraris v. Ma. Lorina Rañeses
+# Dee Jay's Inn and Café v. Rañeses (G.R. No. 191823, 5 October 2016)
 
-G.R. No. 191825, October 05, 2016
+*Notes before the brief:*
+- *The correct docket number is **G.R. No. 191823**, not 191825.*
+- *The "questions/requirement" field in your request was blank. I covered the procedural point that touches the topic: whether a Labor Arbiter may take cognizance of a cause of action raised in the position paper but not in the complaint. The Court did not rule on venue, and the case has no compulsory arbitration issue.*
 
-First Division, Leonardo-De Castro, J.
-Facts	Ma. Lorina Rañeses was employed as a cashier by Dee Jay’s Inn and Café, owned by Melinda Ferraris. In 2005, Rañeses filed a complaint before the Labor Arbiter for underpayment of wages, non-payment of holiday pay, service incentive leave, and 13th-month pay. Later, during the submission of position papers, Rañeses added an entirely new charge: illegal constructive dismissal, claiming that after she initiated her wage claim, Ferraris verbally humiliated her, cut her work shifts, and constructively forced her to leave. Dee Jay’s Inn opposed, arguing that: (a) constructive dismissal was never pleaded or alleged in the initial pro-forma Complaint form; (b) the Labor Arbiter had no jurisdiction over an unpleaded cause of action raised for the first time in a position paper; and (c) Rañeses abandoned her job. The Labor Arbiter, NLRC, and CA ruled that the Labor Arbiter validly acquired jurisdiction over the constructive dismissal claim and held that Rañeses was constructively dismissed.
-Issues	1. Can a Labor Arbiter acquire jurisdiction over and adjudicate a cause of action (such as constructive illegal dismissal) that was not specifically checked or pleaded in the initial pro-forma Complaint form, but was raised and argued in the employee’s Position Paper?
+## Facts
+Ferraris owned and managed Dee Jay's Inn and Café (DJIC) and employed Rañeses as cashier. Rañeses filed a complaint with the SSS against Ferraris for non-remittance of SSS contributions. She also filed a complaint against Ferraris and DJIC before the NLRC Arbitration Unit for underpayment or non-payment of wages, overtime pay, holiday pay, service incentive leave pay, 13th month pay, and damages. She filed it in January 2005.
 
-2. Does the employee bear the initial burden of proving the fact of constructive dismissal before the employer is required to prove valid cause?
-Held	1. The Labor Arbiter ACQUIRED JURISDICTION; in labor proceedings, a cause of action not pleaded in the pro-forma complaint may be validly raised and adjudicated if set forth in the Position Paper.
+On February 5, 2005, after the complaints were filed, Rañeses allegedly was dismissed by Ferraris. Rañeses added a claim for illegal dismissal in her position paper, filed in September 2005. Ferraris denied dismissing her and said that after being scolded over a P400 cash shortage, Rañeses stopped reporting for work. Rañeses' only supporting evidence of dismissal was a joint affidavit of two co-workers, whom she had herself testified for in their own cases against DJIC.
 
-2. There was NO ILLEGAL DISMISSAL; respondent failed to present substantial evidence establishing the fact of dismissal, and bare allegations of hostility do not satisfy the evidentiary threshold.
+The 2002 NLRC Rules of Procedure were in effect when the complaint and position paper were filed. The 2005 NLRC Rules took effect only in January 2006.
 
+The Labor Arbiter refused to consider the illegal dismissal claim. He held that it was not in the verified complaint and that, in any case, Rañeses had not proven a positive and unequivocal act of dismissal. He awarded only P500 as 13th month pay differential. The NLRC affirmed. The CA reversed, held that Rañeses was illegally dismissed, and remanded the case for computation. DJIC and Ferraris elevated the case to the SC.
 
-Verbatim Legal Basis:
+## Issues
+1. Could the Labor Arbiter take cognizance of an illegal dismissal claim that was not in the complaint but was alleged and argued in the position paper?
+2. Was Rañeses illegally dismissed, and on whom does the burden of proving the fact of dismissal rest?
 
-Article 227 [formerly Article 221], Labor Code of the Philippines:
+## Ruling
+1. **Yes.** The Labor Arbiter could take cognizance of the illegal dismissal claim, because under the 2002 NLRC Rules a cause of action may be raised in the position paper. Rañeses could not have included it in her January complaint because the alleged dismissal occurred only in February.
+2. **No illegal dismissal.** The employee must first establish the fact of dismissal by substantial evidence. Rañeses failed to do so, so the burden never shifted to DJIC and Ferraris. The SC awarded separation pay because reinstatement was no longer practical.
 
-"Art. 227. Technical rules not binding and prior resort to amicable settlement. — In any proceeding before the Commission or any of the Labor Arbiters, the rules of evidence prevailing in courts of law or equity shall not be controlling and it is the spirit and intention of this Code that the Commission and its members and the Labor Arbiters shall use every and all reasonable means to ascertain the facts in each case speedily and objectively and without regard to technicalities of law or procedure, all in the interest of due process."
+**Legal basis (verbatim):**
 
+*On the applicable NLRC rules (Sec. 4, Rule V, 2002 NLRC Rules of Procedure, as amended):*
 
-Section 7, Rule V, 2011 NLRC Rules of Procedure, as amended:
+> "Section 4. Submission of Position Papers/Memoranda. - Without prejudice to the provisions of the last paragraph, Section 2, of this Rule, the Labor Arbiter shall direct both parties to submit simultaneously their position papers with supporting documents and affidavits within an inextendible period of ten (10) days from notice of termination of the mandatory conference.
+>
+> These verified position papers to be submitted shall cover only those claims and causes of action raised in the complaint excluding those that may have been amicably settled, and shall be accompanied by all supporting documents including the affidavits of their respective witnesses which shall take the place of the latter's direct testimony. The parties shall thereafter not be allowed to allege facts, or present evidence to prove facts, not referred to and any cause or causes of action not included in the complaint or position papers, affidavits and other documents."
 
-"The position papers shall cover only those claims and causes of action stipulated in the complaint or for which a verification has been submitted; provided, that causes of action which may be properly joined under the Labor Code may be included in the position paper."
-Ratio Decidendi	1. Pleadings in Labor Cases Not Controlled by Civil Rigidities: A labor complaint form is a simplified, non-technical instrument designed for easy access by ordinary workers. Under the liberal procedure of Article 227 and the NLRC Rules, an omission to check a specific box or cause of action in the initiation form is not fatal, provided the cause of action is explicitly alleged, substantiated, and verified in the employee’s Position Paper, and the employer is given an opportunity to answer it in its reply paper.
+> "Stated differently, the parties could allege and present evidence to prove any cause or causes of action included, not only in the complaint, but in the position papers as well."
 
-2. Failure to Prove the Fact of Constructive Dismissal: Although the Labor Arbiter had jurisdiction to evaluate the claim, constructive dismissal requires positive proof of unbearable working conditions, discrimination, or demotion. Bare assertions of verbal hostility or scoldings over cash shortages do not amount to constructive dismissal. If there is no proof of dismissal, the claim for backwages and separation pay cannot stand, and the worker is entitled only to proved statutory wage benefits.
-Fallo	WHEREFORE, the Petition for Review on Certiorari is PARTIALLY GRANTED. The Decision dated December 14, 2009 and the Resolution dated April 13, 2010 of the Court of Appeals in CA-G.R. SP No. 106336 are AFFIRMED with MODIFICATION. The finding of constructive illegal dismissal and the awards of separation pay, backwages, and moral and exemplary damages are DELETED. Petitioners Dee Jay's Inn and Café and Melinda Ferraris are ORDERED to PAY respondent Ma. Lorina Rañeses her statutory wage differentials, holiday pay, service incentive leave, and 13th-month pay, with legal interest of six percent (6%) per annum from finality until fully paid.
+*On the position paper as the operative act (Tegimenta Chemical Phils. v. Buensalida):*
 
+> "[T]he complaint is not the only document from which the complainant's cause of action is determined in a labor case. Any cause of action that may not have been included in the complaint or position paper, can no longer be alleged after the position paper is submitted by the parties. In other words, the filing of the position paper is the operative act which forecloses the raising of other matters constitutive of the cause of action. This necessarily implies that the cause of action is finally ascertained only after both the complaint and position paper are properly evaluated."
 
-SO ORDERED.
+*On the complaint not being the final determinant (Our Haus Realty v. Parian):*
+
+> "A cause of action is the delict or wrongful act or omission committed by the defendant in violation of the primary right of the plaintiff. A complaint before the NLRC does not contain specific allegations of these wrongful acts or omissions which constitute the cause of action. All that it contains is the term by which such acts or omissions complained of are generally known. It cannot therefore be considered as the final determinant of the cause of action."
+
+*Application to the case:*
+
+> "The Court observes herein that respondent could not have included the charge of illegal dismissal in her complaint because she filed said complaint (which were for various money claims against petitioners) in January 2005, and petitioners purportedly dismissed her from employment only on February 5, 2005. However, since respondent subsequently alleged and argued the matter of her illegal dismissal in her position paper filed on September 8, 2005, then the Labor Arbiter could still take cognizance of the same."
+
+*On the burden of proof as to the fact of dismissal:*
+
+> "In Exodus International Construction Corporation v. Biscocho, the Court pronounced that "[i]n illegal dismissal cases, it is incumbent upon the employees to first establish the fact of their dismissal before the burden is shifted to the employer to prove that the dismissal was legal.""
+
+> "The Court reiterated in Brown Madonna Press, Inc. v. Casas that "[i]n illegal dismissal cases, the employer has the burden of proving that the employee's dismissal was legal. However, to discharge this burden, the employee must first prove, by substantial evidence, that he had been dismissed from employment.""
+
+> "Given the jurisprudence cited in the preceding paragraphs, the application by the Court of Appeals of the equipoise doctrine and the rule that all doubts should be resolved in favor of labor was misplaced. Without the joint affidavit of Mercy and Mea, there only remained the bare allegation of respondent that she was dismissed by petitioners on February 5, 2005, which hardly constitute substantial evidence of her dismissal. As both the Labor Arbiter and the NLRC held, since respondent was unable to establish with substantial evidence her dismissal from employment, the burden of proof did not shift to petitioners to prove that her dismissal was for just or authorized cause."
+
+*On separation pay (quoting Nightowl Watchman & Security Agency v. Lumahan):*
+
+> "In a case where the employee was neither found to have been dismissed nor to have abandoned his/her work, the general course of action is for the Court to dismiss the complaint, direct the employee to return to work, and order the employer to accept the employee. However, the Court recognized in Nightowl that when a considerable length of time had already passed rendering it impossible for the employee to return to work, the award of separation pay is proper."
+
+**Law and doctrines relied upon:**
+- **Sec. 4, Rule V, 2002 NLRC Rules of Procedure, as amended by NLRC Resolution No. 01-02** (position papers cover claims in the complaint and position paper; the 2005 NLRC Rules were not yet in effect).
+- ***Tegimenta Chemical Phils. v. Buensalida*, 577 Phil. 534 (2008)**; ***Our Haus Realty Development Corp. v. Parian*, G.R. No. 204651 (2014)**; ***Samar-Med Distribution v. NLRC*, 714 Phil. 16 (2013)**.
+- ***Exodus International Construction Corp. v. Biscocho*, 659 Phil. 142 (2011)**; ***Cañedo v. Kampilan Security and Detective Agency*, 715 Phil. 625 (2013)**; ***Brown Madonna Press, Inc. v. Casas*, G.R. No. 200898 (2015)**.
+- ***Nightowl Watchman & Security Agency, Inc. v. Lumahan*, G.R. No. 212096 (2015)**; ***Tatel v. JLFP Investigation and Security Agency, Inc.*, G.R. No. 206942 (2015)**.
+- **Substantial evidence standard** in cases before the NLRC.
+
+## Ratio Decidendi
+**On the procedural point.** Under the 2002 NLRC Rules, the cause of action in a labor case is ascertained from both the complaint and the position paper. The NLRC complaint is only a checklist of possible causes of action, and the position paper is the operative act that forecloses raising other matters. Rañeses' dismissal happened after she filed her complaint, so she could not have included it there. Alleging and arguing it in her position paper was enough, and the Labor Arbiter could take cognizance of it.
+
+**On the substantive point.** The employer bears the burden of proving that a dismissal was legal, but only after the employee first proves by substantial evidence that she was dismissed. Without the biased joint affidavit, Rañeses had only her bare allegation. DJIC and Ferraris never raised abandonment as a defense. They merely alleged that she stopped reporting for work. The equipoise doctrine and the rule resolving doubts in favor of labor did not apply, because there was no evidence of dismissal to weigh.
+
+Since more than 10 years had passed, reinstatement was no longer reasonable, so the SC awarded separation pay of one month's salary per year of service.
+
+## Jurisdiction and Venue of Labor Disputes: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Cause of action in NLRC cases.** The NLRC complaint is a mere checklist and is not the final determinant of the cause of action. The causes of action are ascertained from the complaint together with the position paper.
+2. **Position paper as operative act.** Claims not raised in the complaint or position paper cannot be raised afterward.
+3. **Later-arising claims.** A claim that arose after the complaint was filed, such as a later dismissal, may be raised in the position paper and the Labor Arbiter may take cognizance of it.
+4. **Rules in force at the time.** The 2002 NLRC Rules governed because the complaint and position paper were filed before the 2005 Rules took effect.
+5. **Burden of proof in dismissal cases.** The employee must first prove the fact of dismissal by substantial evidence. If there is no dismissal, there is no question about its legality.
+6. **No dismissal and no abandonment.** The general course is to dismiss the complaint, direct the employee to return, and direct the employer to accept her. Separation pay may be awarded if reinstatement is no longer feasible.
+7. **Equipoise doctrine.** It applies only where there is evidence of the fact in doubt, not where the employee has failed to prove dismissal.
+8. **Other forums.** Rañeses' SSS contribution complaint was filed with the SSS, which has its own jurisdiction, as discussed in the *KMU v. Aquino* brief. The SC did not address that complaint here.
+9. **Venue.** The decision does not discuss territorial venue. The complaint was filed with the NLRC Arbitration Unit in Cotabato City.
+
+## Fallo
+> "WHEREFORE, premises considered, the Petition is GRANTED. The Decision dated April 29, 2009 and Resolution dated February 8, 2010 of the Court of Appeals in CA-G.R. SP No. 01877-MIN is REVERSED and SET ASIDE. The Resolution dated August 30, 2006 of the National Labor Relations Commission in NLRC CA No. M-009173-06, affirming en toto the Decision dated February 21, 2006 of the Labor Arbiter in RAB 12-01-00026-05, is REINSTATED with MODIFICATION that petitioners Dee Jay's Inn and Café and Melinda Ferraris, for just and equitable reasons extant in this case, are additionally ORDERED to jointly and severally pay respondent Ma. Lorina P. Rañeses separation pay equivalent to one (1) month salary for every year of service, computed up to the time she stopped working, or until February 4, 2005.
+>
+> SO ORDERED."
+
+*Notes: the quotations are from the SC E-Library text (796 Phil. 574), with footnote markers removed. Please verify them against the official reporter before citing. If your reviewer assigns this case under a specific topic heading, send me that heading and I'll adjust the emphasis.*
