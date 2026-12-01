@@ -1,1 +1,123 @@
+# Baronda v. Court of Appeals (G.R. No. 161006, 14 October 2015)
 
+*Note: the petitioner's name is **Baronda**, not "Boronda" (771 Phil. 56, First Division, penned by Justice Bersamin). Your topic is jurisdiction and venue of labor disputes, so the brief highlights the CA's appellate jurisdiction over voluntary arbitrators' orders and the nature of the reinstatement order the Court analyzed. The Court did not discuss venue.*
+
+## Facts
+Baronda was a mud press truck driver at HIDECO. He hit HIDECO's transmission lines while driving a dump truck and caused a total factory blackout. After an investigation, HIDECO dismissed him for negligence. Baronda and another dismissed employee filed an illegal dismissal complaint with the Voluntary Arbitrator at the NCMB.
+
+The Voluntary Arbitrator found the dismissal illegal and ordered Baronda reinstated. He treated Baronda's separation period as suspension without pay and ordered him to pay HIDECO P26,484.41 in damages in installments. HIDECO's motion for reconsideration was denied, and HIDECO reinstated Baronda only on September 29, 2000.
+
+Baronda then moved for a writ of execution for his reinstatement wages, 13th month pay, and bonuses from the date of the award until actual reinstatement. HIDECO opposed, arguing that the decision did not award these. The Voluntary Arbitrator granted the motion, relying on Art. 223 of the Labor Code on the immediately executory nature of reinstatement.
+
+HIDECO filed a Rule 65 petition for certiorari with the CA 56 days after receiving the order, claiming grave abuse of discretion. The CA treated the petition as a Rule 43 petition for review and annulled the order. The CA reasoned that the award contained no backwages and that Art. 223 applies only to Labor Arbiter decisions, not to Voluntary Arbitrators. Baronda elevated the case to the SC.
+
+## Issues
+1. Did the CA err in granting HIDECO's petition for certiorari against the Voluntary Arbitrator's order, where the proper remedy was an appeal by petition for review under Rule 43?
+2. Is the reinstatement aspect of a Voluntary Arbitrator's decision immediately executory pending appeal, like a Labor Arbiter's reinstatement order under Art. 223?
+
+## Ruling
+1. **Yes, the CA erred.** The order was a final order, and the proper remedy was an appeal by petition for review under Rule 43. HIDECO's certiorari petition was not an allowable substitute and was filed late.
+2. **Yes.** The reinstatement order of a Voluntary Arbitrator is immediately executory, with the same force as a Labor Arbiter's reinstatement order.
+
+**Legal basis (verbatim):**
+
+*On the nature of the order and the proper remedy:*
+
+> "The order issued on July 25, 2001 by the Voluntary Arbitrator, albeit directing the execution of the award or decision of January 13, 1999, was a final order, as contrasted from a merely interlocutory order, because its issuance left nothing more to be done or taken by the Voluntary Arbitrator in the case. It thus completely disposed of what the reinstatement of the petitioner as ordered by the Voluntary Arbitrator in the award or decision of January 13, 1999 signified.
+>
+> The proper remedy from such order was to appeal to the CA by petition for review under Rule 43 of the Rules of Court, whose Section 1 specifically provides:
+>
+> Section 1. Scope. - This Rule shall apply to appeals from judgments or final orders of the Court of Tax Appeals and from awards, judgments, final orders or resolutions of or authorized by any quasi-judicial agency in the exercise of its quasi-judicial functions. Among these agencies are the Civil Service Commission, Central Boards of Assessment Appeals, Securities and Exchange Commission, Office of the President, Land Registration Authority, Social Security Commission, Civil Aeronautics Board, Bureau of Patents, Trademarks and Technology Transfer, National Electrification Administration, Energy Regulation Board, National Telecommunications Commission, Department of Agrarian Reform under Republic Act No. 6657, Government Service Insurance System, Employees Compensation Commission, Agricultural Inventions Board, Insurance Commission, Philippine Atomic Energy Commission, Board of Investments, Construction Industry Arbitration Commission, and voluntary arbitrators authorized by law."
+
+*On the period to appeal (Art. 262-A):*
+
+> "The period of appeal was 10 days from receipt of the copy of the order of July 25, 2001 by the parties. It is true that Section 4 of Rule 43 stipulates that the appeal shall be taken within 15 days from notice of the award, judgment, final order or resolution, or from the date of its last publication, if publication is required by law for its effectivity, or of the denial of the petitioner's motion for new trial or reconsideration duly filed in accordance with the governing law of the court or agency a quo. However, Article 262-A of the Labor Code, the relevant portion of which follows, expressly states that the award or decision of the Voluntary Arbitrator shall be final and executory after 10 calendar days from receipt of the copy of the award or decision by the parties, viz.:
+>
+> Art. 262-A. Procedures. -
+>
+> x x x x
+>
+> The award or decision of the Voluntary Arbitrator or panel of Voluntary Arbitrators shall contain the facts and the law on which it is based. It shall be final and executory after ten (10) calendar days from receipt of the copy of the award or decision by the parties.
+>
+> Upon motion of any interested party, the Voluntary Arbitrator or panel of Voluntary Arbitrators or the Labor Arbiter in the region where the movant resides, in case of the absence or incapacity of the Voluntary Arbitrator or panel of Voluntary Arbitrators for any reason, may issue a writ of execution requiring either the sheriff of the Commission or regular courts or any public official whom the parties may designate in the submission agreement to execute the final decision, order or award."
+
+*On certiorari not substituting for appeal:*
+
+> "To begin with, even if the error sought to be reviewed concerned grave abuse of discretion on the part of the Voluntary Arbitrator, the remedy was an appeal in due course by filing the petition for review within 10 days from notice of the award or decision. This was because certiorari, as an extraordinary remedy, was available only when there was no appeal, or any plain, speedy and adequate remedy in the ordinary course of law."
+
+> "Whenever appeal is belatedly resorted to, therefore, the litigant forfeits the right to appeal, and the higher court ipso facto loses the authority to review, reverse, modify or otherwise alter the judgment. The loss of such authority is jurisdictional, and renders the adverse judgment both final and immutable."
+
+*On the immediately executory reinstatement:*
+
+> "We answer the query in the affirmative. Although the timely filing of a motion for reconsideration or of an appeal forestalls the finality of the decision or award of the Voluntary Arbitrator, the reinstatement aspect of the Voluntary Arbitrator's decision or award remains executory regardless of the filing of such motion for reconsideration or appeal."
+
+*Art. 223, as amended by R.A. 6715 (Sec. 12):*
+
+> "Art. 223. Appeal. -
+>
+> x x x x
+>
+> In any event, the decision of the Labor Arbiter reinstating a dismissed or separated employee, in so far as the reinstatement aspect is concerned, shall immediately be executory, even pending appeal. The employee shall either be admitted back to work under the same terms and conditions prevailing prior to his dismissal or separation or, at the option of the employer, merely reinstated in the payroll. The posting of a bond by the employer shall not stay the execution for reinstatement provided herein."
+
+*On the consequences of illegal dismissal:*
+
+> "The normal consequences of a finding that an employee was illegally dismissed are, firstly, that the employee becomes entitled to reinstatement to his former position without loss of seniority rights; and, secondly, the payment of wages corresponding to the period from his illegal dismissal up to the time of actual reinstatement. These two consequences give meaning and substance to the constitutional right of labor to security of tenure."
+
+*On treating the Voluntary Arbitrator's reinstatement like the Labor Arbiter's:*
+
+> "We also see no reason to obstruct the reinstatement decreed by the Voluntary Arbitrator, or to treat it any less than the reinstatement that is ordered by the Labor Arbiter. Voluntary arbitration really takes precedence over other dispute settlement devices. Such primacy of voluntary arbitration is mandated by no less than the Philippine Constitution, and is ingrained as a policy objective of our labor relations law. The reinstatement order by the Voluntary Arbitrator should have the same authority, force and effect as that of the reinstatement order by the Labor Arbiter not only to encourage parties to settle their disputes through this mode, but also, and more importantly, to enforce the constitutional mandate to protect labor, to provide security of tenure, and to enhance social justice."
+
+*On the procedural guidelines:*
+
+> "Sec. 2. Issuance, Form and Contents of a Writ of Execution. -
+>
+> x x x x
+>
+> b) If the execution be for the reinstatement of any person to any position, office or employment, such writ shall be served by the sheriff upon the losing party or in case of death of the losing party upon his successor-in-interest, executor or administrator and such party or person may be punished for contempt if he disobeys such decision or order for reinstatement."
+
+> "Sec. 6. Effect of Filing of Petition for Ceriiorari on Execution. The filing of a petition for certiorari with the Court of Appeals or the Supreme Court shall not stay the execution of the assailed decision unless a temporary restraining order or injunction is issued by the Court of Appeals or the Supreme Court pending resolution of such petition."
+
+> "We declare, therefore, that the reinstatement decreed by the Voluntary Arbitrator was immediately executory upon the receipt of the award or decision by the parties."
+
+**Law and doctrines relied upon:**
+- **Art. 223, Labor Code, as amended by Sec. 12, R.A. 6715** (reinstatement aspect of a Labor Arbiter's decision is immediately executory pending appeal).
+- **Art. 262-A [now Art. 276], Labor Code** (procedures and finality of a Voluntary Arbitrator's decision; writ of execution).
+- **Art. 279 [now Art. 294], Labor Code** (reinstatement and full backwages for illegally dismissed employees).
+- **Art. 211, Labor Code** (policy of the State on primacy of voluntary arbitration).
+- **Sec. 1 and Sec. 4, Rule 43, Rules of Court** (appeal from quasi-judicial agencies, including voluntary arbitrators).
+- **Sec. 1, Rule 65, Rules of Court** (certiorari available only when there is no appeal or plain, speedy, and adequate remedy).
+- **Art. XIII, Sec. 3, 1987 Constitution** (protection to labor, security of tenure, preferential use of voluntary modes of settling disputes).
+- **2001 Procedural Guidelines in the Execution of Voluntary Arbitration Awards/Decisions, Rule III, Sec. 2(b)**, and **2005 NCMB Revised Procedural Guidelines, Rule VIII, Sec. 6**.
+- ***Aris (Phil.) Inc. v. NLRC*, 200 SCRA 246 (1991)** (policy behind reinstatement pending appeal).
+- ***Santos v. NLRC*, 154 SCRA 166 (1987)** (consequences of illegal dismissal).
+- ***PHILEC v. CA*, 744 SCRA 361 (2014)** (10-day period); ***Teng v. Pahagac*, 635 SCRA 173 (2010)** (a motion for reconsideration forestalls finality).
+- ***Francisco Motors Corp. v. CA*, 505 SCRA 8 (2006)** (exceptions allowing certiorari despite the availability of appeal).
+- ***United Overseas Bank v. Ros*, 529 SCRA 334 (2007)** (final versus interlocutory orders).
+
+## Ratio Decidendi
+**On the remedy.** The Voluntary Arbitrator's July 25, 2001 order left nothing more to be done, so it was a final order. A voluntary arbitrator is among the quasi-judicial bodies covered by Rule 43, so the proper remedy was a petition for review with the CA. Under Art. 262-A, the period was 10 days, since a decision becomes final after 10 calendar days from receipt, and HIDECO filed 56 days after. HIDECO could not rely on certiorari as a substitute for a lost appeal. It did not show any of the exceptional circumstances that would allow it, and the CA's liberal treatment of the petition as one under Rule 43 was unwarranted. HIDECO forfeited its right to appeal, so the CA lost the authority to review and the order became final and immutable.
+
+**On reinstatement.** Illegal dismissal has two consequences: reinstatement and wages up to actual reinstatement. Art. 223 makes a Labor Arbiter's reinstatement order immediately executory pending appeal as a compassionate measure for workers deprived of their livelihood. The SC extended this to Voluntary Arbitrators. Voluntary arbitration has primacy under the Constitution and the Labor Code, and the 2001 and 2005 procedural guidelines punish non-compliance with reinstatement orders and provide that a petition for certiorari does not stay execution. Treating the Voluntary Arbitrator's reinstatement order as less enforceable would defeat security of tenure and discourage parties from using voluntary arbitration.
+
+## Reinstatement Order: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Consequences of illegal dismissal.** Reinstatement without loss of seniority rights and payment of wages from dismissal until actual reinstatement (Art. 279, now Art. 294).
+2. **Immediately executory.** The reinstatement aspect of a Labor Arbiter's decision is executory pending appeal (Art. 223). The Voluntary Arbitrator's reinstatement order has the same authority, force, and effect.
+3. **Options of the employer.** Admit the employee back to work under the same terms and conditions, or at its option, merely reinstate him in the payroll. Posting a bond does not stay execution of the reinstatement.
+4. **Reinstatement wages.** If the employer fails to reinstate in either way, it must pay the employee's wages from the date the order was received until actual reinstatement or payroll reinstatement. The Voluntary Arbitrator's order for reinstatement wages in this case was reinstated.
+5. **Only the reinstatement aspect is immediately executory.** Timely filing of a motion for reconsideration or an appeal prevents finality of the rest of the award.
+6. **Execution.** Upon motion, the Voluntary Arbitrator may issue a writ of execution. A party who disobeys a reinstatement order may be punished for contempt. A petition for certiorari does not stay execution unless a TRO or injunction is issued.
+7. **Appellate jurisdiction.** The CA reviews voluntary arbitrators' final orders through Rule 43. Certiorari under Rule 65 is available only where there is no appeal or other adequate remedy, and its exceptions require a strong showing.
+8. **Policy.** The primacy of voluntary arbitration and the constitutional protection of labor and security of tenure support equal treatment of Voluntary Arbitrators' and Labor Arbiters' reinstatement orders.
+9. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the Court GRANTS the petition for review on certiorari; REINSTATES the order dated July 25, 2001 of the Voluntary Arbitrator; and ORDERS respondent Hideco Sugar Milling Co., Inc. to pay the costs of suit.
+>
+> SO ORDERED."
+
+*Notes for review:*
+- ***Appeal period has since changed.** In Guagua National Colleges v. CA (G.R. No. 188492, 2018, En Banc, the earlier brief), the SC held that the 10-day period in Art. 276 is for filing a motion for reconsideration with the Voluntary Arbitrator, and the petition for review under Rule 43 is filed within 15 days from notice (after the motion is resolved). Baronda's 10-day appeal period should be read in light of that later en banc ruling. The immediately executory reinstatement holding was not affected.*
+- *The Labor Code article numbers have been renumbered (Art. 223 is now Art. 229, Art. 262-A is now Art. 276, and Art. 279 is now Art. 294). Check current numbering before citing.*
+- *The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (771 Phil. 56) before citing.*
