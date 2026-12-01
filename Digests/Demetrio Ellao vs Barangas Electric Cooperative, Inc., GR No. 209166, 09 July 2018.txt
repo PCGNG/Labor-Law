@@ -1,27 +1,95 @@
-Demetrio L. Ellao v. Batangas I Electric Cooperative, Inc. (BATELEC I) and Raquel Rowena Rodriguez
+# Ellao v. Batangas I Electric Cooperative, Inc. (BATELEC I) (G.R. No. 209166, 9 July 2018)
 
-G.R. No. 209166, July 09, 2018
+*Note: this case squarely matches your topic. It decides whether a Labor Arbiter or a regular court has jurisdiction over an illegal dismissal complaint filed by an electric cooperative's general manager. Your requirement line, "Labor Dispute," is addressed in the principles section, which sets out what makes a dispute a labor dispute and when it is intra-cooperative instead. The Court did not discuss venue.*
 
-Third Division, Bersamin, J.
-Facts	Demetrio L. Ellao was hired by Batangas I Electric Cooperative, Inc. (BATELEC I) in 1982 and rose through the ranks to become its General Manager in 2006. In 2009, the Board of Directors of BATELEC I adopted a resolution suspending and thereafter removing Ellao from the post of General Manager on the grounds of gross inefficiency, willful neglect of duties, and loss of confidence. Ellao filed a complaint for illegal dismissal and payment of backwages, damages, and attorney's fees before the Labor Arbiter. BATELEC I filed a motion to dismiss, claiming that electric cooperatives are non-profit corporate entities governed by P.D. No. 269 and the National Electrification Administration (NEA), and that the General Manager is an officer whose removal is an intra-cooperative controversy beyond the jurisdiction of the Labor Arbiter. The Labor Arbiter, NLRC, and Court of Appeals ruled that the dispute was an intra-corporate/intra-cooperative controversy, holding that the Labor Arbiter lacked jurisdiction over the termination of the General Manager.
-Issue	Whether the dismissal of a General Manager of an electric cooperative organized under P.D. No. 269 is an intra-corporate/intra-cooperative controversy falling outside the jurisdiction of the Labor Arbiter.
-Held	The case is an INTRA-COOPERATIVE CONTROVERSY; the Labor Arbiter has NO JURISDICTION over the termination of an officer whose election and appointment are vested by law in the Board of Directors.
+## Fact
+BATELEC I is an electric cooperative organized under P.D. 269 that distributes electric power in Batangas. Ellao rose through BATELEC I's ranks and was appointed General Manager by its Board of Directors. The cooperative's by-laws provide that the General Manager manages the cooperative, is appointed by the Board, is responsible to the Board, and that his appointment and dismissal require approval of the National Electrification Administration (NEA).
 
+Irregularities were charged against Ellao, including contracts allegedly entered into without bidding or Board approval, and he was placed under preventive suspension. After a fact-finding body recommended his termination, the Board terminated him for gross and habitual neglect of duties and willful disobedience resulting in loss of trust and confidence. The NEA confirmed the termination.
 
-Verbatim Legal Basis:
+Ellao filed an illegal dismissal complaint against BATELEC I and its Board President before the Labor Arbiter, after R.A. 8799 took effect. BATELEC I moved to dismiss, arguing that the NEA, not the NLRC, had jurisdiction, and later argued that the RTC had jurisdiction over intra-corporate disputes. The Labor Arbiter upheld his jurisdiction and found that Ellao had been illegally dismissed. The NLRC affirmed, reasoning that BATELEC I is not an SEC-registered corporation and that Ellao was a mere employee, not an officer. The CA reversed. It ruled that the General Manager is a corporate officer, so the dismissal was an intra-corporate controversy for the RTC. Ellao elevated the case to the SC.
 
-Section 24, Presidential Decree No. 269 (National Electrification Administration Decree):
+## Issue
+Does jurisdiction over the illegal dismissal complaint of an electric cooperative's General Manager belong to the labor tribunals or to the RTC, where the cooperative was organized under P.D. 269 and is not registered with the SEC?
 
-"Sec. 24. Officers. — The officers of a cooperative shall consist of a president, vice-president, secretary and treasurer, who shall be elected annually by and from the board... The board may also choose such other officers, including a general manager, as it deems necessary, who shall have such powers and perform such duties as the board may provide."
+## Ruling
+The RTC has jurisdiction. The General Manager is a cooperative officer, and his illegal dismissal complaint is an intra-cooperative controversy, not a labor dispute. Absence of SEC registration is not the operative factor. The labor tribunals' rulings were void for lack of jurisdiction.
 
+**Legal basis (verbatim):**
 
-Section 5(c), Presidential Decree No. 902-A:
+*On SEC registration not being the test, and on the corporate personality of electric cooperatives:*
 
-"Sec. 5. ... jurisdiction to hear and decide cases involving: ... (c) Controversies in the election or appointments of directors, trustees, officers or managers of such corporations, partnerships or associations."
-Ratio Decidendi	1. Corporate Officer Status of General Manager: Under Section 24 of P.D. No. 269, the General Manager of an electric cooperative is not a mere employee; the position is a statutory corporate office created by the charter, whose appointment, power, compensation, and removal are vested directly in the Board of Directors.
+> "Ellao's main resistance to the regional trial court's exercise of jurisdiction over his complaint for illegal dismissal rests on his theory that BATELEC I, as a cooperative, is not a corporation registered with the SEC. Registration with the SEC, however, is not the operative factor in determining whether or not the latter enjoys jurisdiction over a certain dispute or controversy."
 
-2. Exclusion from Labor Arbiter Jurisdiction: When the position occupied is that of a corporate/cooperative officer created by law or by-laws, the controversy surrounding their removal, tenure, or compensation relates to corporate governance and is not a common labor dispute. Resolving whether Ellao was validly removed requires the interpretation of cooperative governance statutes, board resolutions, and NEA guidelines, divesting the labor tribunals of jurisdiction.
-Fallo	WHEREFORE, the petition is DENIED for lack of merit. The Decision dated August 22, 2012 and the Resolution dated September 3, 2013 of the Court of Appeals in CA-G.R. SP No. 120593 are hereby AFFIRMED. Petitioner Demetrio L. Ellao's complaint is DISMISSED for lack of jurisdiction.
+> "Thus, organization under P.D. 269 sufficiently vests upon electric cooperatives' juridical personality enjoying corporate powers. Registration with the SEC becomes relevant only when a non-stock, non-profit electric cooperative decides to convert into and register as a stock corporation. As such, and even without choosing to convert and register as a stock corporation, electric cooperatives already enjoy powers and corporate existence akin to a corporation."
 
+*On the distinction between officers and employees (Tabang v. NLRC):*
 
-SO ORDERED.
+> "By jurisprudence, termination disputes involving corporate officers are treated differently from illegal dismissal cases lodged by ordinary employees. Oft-cited is the case of Tabang v. NLRC distinguishing between "officers" and "employees" as follows:
+>
+> xxx an "office" is created by the charter of the corporation and the officer is elected by the directors or stockholders. On the other hand, an "employee" usually occupies no office and generally is employed not by action of the directors or stockholders but by the managing officer of the corporation who also determines the compensation to be paid to such employee."
+
+*On the general rule and the exception:*
+
+> "As a rule, the illegal dismissal of an officer or other employee of a private employer is properly cognizable by the labor arbiter pursuant to Article 217 (a)2 of the Labor Code, as amended."
+
+> "By way of exception, where the complaint for illegal dismissal involves a corporate officer, the controversy falls under the jurisdiction of the SEC, because the controversy arises out of intra-corporate or partnership relations between and among stockholders, members, or associates, or between any or all of them and the corporation, partnership, or association of which they are stockholders, members, or associates, respectively; and between such corporation, partnership, or association and the State insofar as the controversy concerns their individual franchise or right to exist as such entity; or because the controversy involves the election or appointment of a director, trustee, officer, or manager of such corporation, partnership, or association."
+
+*On the transfer of jurisdiction to the RTC (R.A. 8799):*
+
+> "With the advent of Republic Act No. 8799 (R.A. 8799) or The Securities Regulation Code, the SEC's jurisdiction over all intra-corporate disputes was transferred to the regional trial courts. Since Ellao filed his Complaint for illegal dismissal on February 23, 2011, after the passage and approval of R.A. 8799, his complaint may either fall under the jurisdiction of the labor arbiter or the regional trial courts, depending on his position. If Ellao is determined to be a corporate officer then jurisdiction over his complaint for illegal dismissal is to be treated as an intra-corporate dispute, hence jurisdiction belongs to the regional trial courts."
+
+*On what makes a position a corporate office (Matling):*
+
+> "In Matling Industrial and Commercial Corporation, et al., v. Ricardo Coros, the Court held that in conformity with Section 25 of the Corporation Code, "a position must be expressly mentioned in the By-Laws in order to be considered as a corporate office. Thus, the creation of an office pursuant to or under a By-Law enabling provision is not enough to make a position a corporate office." Citing Guerrea v. Lezama, et al., Matling held that the only officers of a corporation were those given that character either by the Corporation Code or by the By-Laws so much so that the rest of the corporate officers could be considered only as employees or subordinate officials."
+
+*Application to the General Manager:*
+
+> "Evidently, the functions of the office of the General Manager, i.e., management of the Cooperative and to keep the Board fully informed of all aspects of the operations and activities of the Cooperative are specifically laid down under BATELEC I's By-laws itself. It is therefore beyond cavil that Ellao's position as General Manager is a cooperative office. Accordingly, his complaint for illegal dismissal partakes of the nature of an intra-cooperative controversy; it involves a dispute between a cooperative officer on one hand, and the Board of Directors, on the other."
+
+*On the nature of an officer's dismissal (Pascual v. Caniogan Credit and Development Cooperative):*
+
+> "Petitioners clarify that they do not take issue on the power of the Board of Directors to remove them. Rather, they dispute the "manner, cause[,] and legality" of their removal from their respective offices as General Manager and Collection Manager. Even so, we hold that an officer's dismissal is a matter that comes with the conduct and management of the affairs of a cooperative and/or an intra-cooperative controversy, and that nature is not altered by reason or wisdom that the Board of Directors may have in taking such action. Accordingly, the case a quo is not a labor dispute requiring the expertise of the Labor Arbiter or of the National Labor Relations Commission. It is an intra-cooperative dispute that is within the jurisdiction of the Regional Trial Court xxx."
+
+*Effect of lack of jurisdiction:*
+
+> "As such, the CA committed no reversible error when it ordered the dismissal of Ellao's Complaint for illegal dismissal without prejudice to the latter's filing of his complaint at the proper forum. Considering that the Labor Arbiter and the NLRC were without ample jurisdiction to take cognizance of Ellao's Complaint, the labor tribunals' rulings therein made are resultantly void. There is therefore no need to discuss the issue on illegal dismissal and monetary claims at this point."
+
+**Law and doctrines relied upon:**
+- **Art. 217(a)(2), Labor Code** (Labor Arbiter's original and exclusive jurisdiction over termination disputes), now renumbered Art. 224.
+- **Sec. 5, P.D. 902-A** (SEC's jurisdiction over intra-corporate controversies).
+- **Sec. 5.2, R.A. 8799 (Securities Regulation Code)** (transfer of intra-corporate jurisdiction from the SEC to the RTC).
+- **Sec. 25, Corporation Code** (corporate officers must be provided for in the by-laws).
+- **P.D. 269 (National Electrification Administration Decree)**, Sec. 3(b), Sec. 15, Sec. 16 (an electric cooperative's corporate powers and personality).
+- **Sec. 4(q), R.A. 9136 (EPIRA)** (definition of electric cooperative).
+- **Sec. 12, R.A. 10531** (amending Sec. 32, P.D. 269; registration of electric cooperatives).
+- **Art. VI, Sec. 10, BATELEC I By-laws** (General Manager).
+- ***Tabang v. NLRC*, 334 Phil. 424 (1997)**; ***Matling Industrial and Commercial Corp. v. Coros*, 647 Phil. 324 (2010)**; ***Guerrea v. Lezama*, 103 Phil. 553 (1958)**; ***Pascual v. Caniogan Credit and Development Cooperative*, 764 Phil. 477 (2015)**.
+
+## Ratio Decidendi
+Illegal dismissal complaints generally fall within the Labor Arbiter's jurisdiction under Art. 217(a)(2). The exception is when the complainant is a corporate officer, because the case then is an intra-corporate controversy involving the election or appointment of an officer or manager. Since R.A. 8799, this jurisdiction belongs to the RTC.
+
+An electric cooperative organized under P.D. 269 has juridical personality and corporate powers, so SEC registration is not the test of jurisdiction. The relevant question is whether Ellao is an officer or an ordinary employee. An office is created by the charter or by-laws and filled by election or appointment of the Board. The General Manager's position and functions are expressly provided in BATELEC I's by-laws, and the Board appointed Ellao with NEA approval. So he is a cooperative officer, and his dismissal is a matter of the conduct and management of the cooperative's affairs. The Board's wisdom or the legality of the cause of removal does not change that nature.
+
+Since the Labor Arbiter and the NLRC had no jurisdiction, their decisions were void. The Court did not decide whether the dismissal was illegal, so the complaint was dismissed without prejudice to filing in the proper forum.
+
+## Labor Dispute: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **General rule.** A labor dispute in the form of a termination dispute, including an officer's or employee's illegal dismissal complaint against a private employer, is cognizable by the Labor Arbiter (Art. 217(a)(2)).
+2. **Exception.** Where the complainant is a corporate (or cooperative) officer, the case is an intra-corporate controversy, and jurisdiction belongs to the RTC.
+3. **Officer versus employee.** An officer holds an office created by the charter or by-laws and is elected or appointed by the directors or stockholders. An employee usually occupies no corporate office and is hired by the managing officer, who also sets his compensation.
+4. **By-laws requirement.** To be a corporate office, the position must be expressly mentioned in the by-laws. A by-law enabling provision is not enough.
+5. **Registration is not the test.** SEC registration is not the operative factor for jurisdiction. Electric cooperatives under P.D. 269 enjoy juridical personality and corporate powers.
+6. **Nature of an officer's removal.** It is a matter of the conduct and management of corporate affairs, even if the officer disputes the manner, cause, or legality of the removal. It is not a labor dispute requiring the Labor Arbiter's expertise.
+7. **Effect of lack of jurisdiction.** The labor tribunals' decisions are void, and the complaint is dismissed without prejudice to filing in the proper forum.
+8. **Other agencies.** The NEA's power to confirm the dismissal of cooperative personnel does not give it jurisdiction to hear and decide termination cases, which the Labor Arbiter had noted.
+9. **Related ruling.** See *Cacho v. Balagtas* (earlier brief) for the two-tier test (relationship and nature of the controversy) used to determine whether a dismissal is intra-corporate.
+10. **Venue.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the petition is DENIED. The Decision dated April 26, 2013 and Resolution dated August 28, 2013 of the Court of Appeals in CA-G.R. SP No. 127281 are AFFIRMED.
+>
+> SO ORDERED."
+
+*Notes: Art. 217 is now Art. 224 of the Labor Code, and Sec. 25 of the Corporation Code has been replaced by Sec. 24 of the Revised Corporation Code (R.A. 11232). Check current numbering before citing. The quotations are from the SC E-Library text (835 Phil. 914), with footnote markers removed. Please verify them against the official reporter before citing.*
