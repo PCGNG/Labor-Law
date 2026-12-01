@@ -1,31 +1,112 @@
-Kilusang Mayo Uno, represented by its Secretary General Rogelio Soluta, et al. v. Hon. Benigno Simeon C. Aquino III, Social Security Commission, and Social Security System
+Kilusang Mayo Uno v. Aquino III (G.R. No. 210500, 2 April 2019)
 
-G.R. No. 210500, April 02, 2019
+*Note: this is not a Labor Arbiter/NLRC case. It deals with the Social Security Commission's (SSC) exclusive jurisdiction over disputes under the Social Security Act. It is useful for review on jurisdiction in social legislation disputes, exhaustion of administrative remedies, and primary administrative jurisdiction. The Court did not discuss venue.*
 
-En Banc, Leonen, J.
-Facts	In 2013, the Social Security Commission (SSC) issued Resolution No. 262-s.2013, approved by President Benigno S. Aquino III under Executive Order No. 2013-010, approving an upward adjustment of the SSS contribution rate from 10.4% to 11% and raising the maximum monthly salary credit ceiling from P15,000.00 to P16,000.00. Petitioners Kilusang Mayo Uno (KMU) and several labor federation leaders filed an original Petition for Certiorari and Prohibition directly before the Supreme Court under Rule 65. Petitioners argued that: (1) the premium increase constituted an unlawful delegation of legislative power under vague standards; (2) it violated Section 4(b)(2) of the Social Security Act because contributions were raised without an immediate increase in benefits; and (3) the hike was an invalid, oppressive exercise of police power. Respondents countered that the petition bypassed the hierarchy of courts, failed to exhaust administrative remedies before the SSC, and improperly impleaded the sitting President who was immune from suit.
-Issues	1. Whether the Supreme Court can exercise judicial review over administrative labor/social security rate adjustments despite non-exhaustion of administrative remedies.
+## Facts
+The SSC issued a resolution raising the SSS members' contribution rate from 10.4% to 11% and the maximum monthly salary credit from P15,000 to P16,000. The increase took effect after the President approved it and the SSC confirmed it. SSS then issued a circular with the revised contribution schedule, under which the employer and employee equally shoulder the 0.6% increase.
 
-2. Whether the Social Security Commission’s upward adjustment of contribution rates and monthly salary credits is a valid exercise of delegated quasi-legislative authority under the Social Security Act.
-Held	1. The Court may exercise judicial review as an exception to the exhaustion rule because the petition raises purely legal and constitutional questions of transcendental importance; however, President Aquino was improperly impleaded due to presidential immunity from suit.
+KMU and other labor groups, party-list representatives, and individual SSS members assailed these issuances as an unlawful delegation of power, as contrary to Sec. 4(b)(2) of the Social Security Act, and as unduly oppressive on workers. They filed a petition for certiorari and prohibition directly with the SC. They alleged that they had "no appeal nor any plain, speedy[,] and adequate remedy under the ordinary course of law." Nothing in the records showed that they filed a case before the SSC or sought reconsideration of the issuances.
 
-2. The contribution hike is VALID; the Social Security Act contains sufficient standards, and fixing contributions based on actuarial calculations is reasonably necessary to protect the solvency and actuarial life of the State Insurance Fund.
+## Issue
+Should KMU et al. have first brought their challenge to the contribution increase before the SSC, which has jurisdiction over disputes on contributions under the Social Security Act, instead of directly filing a petition for certiorari and prohibition with the SC?
 
+## Ruling
+Yes, but the SC still ruled on the merits. KMU et al. violated the doctrine of exhaustion of administrative remedies and the principle of primary administrative jurisdiction, because the SSC has jurisdiction over disputes on contributions. The SC nevertheless relaxed the technical infirmities and resolved the case, citing the transcendental importance of the issue and the exceptions to the mootness rule. It then denied the petition for lack of merit.
 
-Verbatim Legal Basis:
+**Legal basis (verbatim):**
 
-Article VIII, Section 1, 1987 Philippine Constitution:
+*On the SSC's jurisdiction:*
 
-"The judicial power shall be vested in one Supreme Court and in such lower courts as may be established by law. Judicial power includes the duty of the courts of justice to settle actual controversies involving rights which are legally demandable and enforceable, and to determine whether or not there has been a grave abuse of discretion amounting to lack or excess of jurisdiction on the part of any branch or instrumentality of the Government."
+> "However, Sections 4 and 5 of the Social Security Act are clear that the Social Security Commission has jurisdiction over any dispute arising from the law regarding coverage, benefits, contributions, and penalties. The law further provides that the aggrieved party must first exhaust all administrative remedies available before seeking review from the courts:
+>
+> SECTION 4. Powers and Duties of the Commission and SSS. — (a) The Commission. — For the attainment of its main objectives as set forth in Section 2 hereof, the Commission shall have the following powers and duties:
+>
+> (1) To adopt, amend and rescind, subject to the approval of the President of the Philippines, such rules and regulations as may be necessary to carry out the provisions and purposes of this Act;
+>
+> . . . .
+>
+> SECTION 5. Settlement of Disputes. — (a) Any dispute arising under this Act with respect to coverage, benefits, contributions and penalties thereon or any other matter related thereto, shall be cognizable by the Commission, and any case filed with respect thereto shall be heard by the Commission, or any of its members, or by hearing officers duly authorized by the Commission and decided within the mandatory period of twenty (20) days after the submission of the evidence. The filing, determination and settlement of disputes shall be governed by the rules and regulations promulgated by the Commission.
+>
+> (b) Appeal to Courts. — Any decision of the Commission, in the absence of an appeal therefrom as herein provided, shall become final and executory fifteen (15) days after the date of notification, and judicial review thereof shall be permitted only after any party claiming to be aggrieved thereby has exhausted his remedies before the Commission. The Commission shall be deemed to be a party to any judicial action involving any such decision and may be represented by an attorney employed by the Commission, or when requested by the Commission, by the Solicitor General or any public prosecutor."
 
+*On prior rulings (Luzon Stevedoring and Enorme):*
 
-Section 18, Republic Act No. 8282 (Social Security Act of 1997):
+> "In Luzon Stevedoring Corporation v. Social Security Commission, this Court upheld the jurisdiction and competence of the Social Security Commission with regard to the grant of authority under the unambiguous provisions of the Republic Act No. 8282."
 
-"Sec. 18. Employee's Contribution. — (a) Beginning as of the last day of the calendar month when an employee's compulsory coverage takes effect and every month thereafter during his employment, the employer shall deduct and withhold from such employee's monthly salary, wage, compensation or earnings, the employee's contribution in an amount corresponding to his salary, wage, compensation or earnings during the month in accordance with the following schedule... provided, that the Commission shall fix the contribution rate and maximum monthly salary credit based on actuarial calculations and the rate of benefits."
-Ratio Decidendi	1. Exceptions to Exhaustion of Administrative Remedies: While disputes regarding social security coverage and contribution adjustments must ordinarily be initiated before the SSC, the doctrine of exhaustion of administrative remedies is relaxed where: (a) the issue is purely legal and constitutional; (b) the controversy is of transcendental importance to millions of workers; and (c) an administrative appeal to the Commission would be futile since it issued the challenged resolution.
+> "In Enorme v. Social Security System, this Court categorically sustained the Social Security Commission's exclusive power and jurisdiction to take cognizance of all disputes covered under the Social Security Act. Consequently, plaintiffs must first exhaust all administrative remedies before judicial recourse is allowed."
 
-2. Validity of Delegated Power and Police Power: The delegation under Section 18 meets both the completeness test and the sufficient standard test (the standard being "actuarial calculations" and "rate of benefits"). The law does not mandate that every contribution increase be simultaneously tied to an immediate benefit hike; contributions may be adjusted to extend the actuarial lifespan of the fund and ensure future pension viability, which is a legitimate exercise of the police power of the State.
-Fallo	WHEREFORE, the Petition for Certiorari and Prohibition is DENIED for lack of merit. The validity of Social Security Commission Resolution No. 262-s. 2013 and Executive Order No. 2013-010 is UPHELD.
+*On exhaustion of administrative remedies:*
 
+> "The doctrine of exhaustion of administrative remedies applies to a petition for certiorari, regardless of the act of the administrative agency concerned, i.e., whether the act concerns a quasi-judicial, or quasi-legislative function, or is purely regulatory."
 
-SO ORDERED.
+> "In every case, remedies within the agency's administrative process must be exhausted before external remedies can be applied. Thus, even if a governmental entity may have committed a grave abuse of discretion, litigants should, as a rule, first ask reconsideration from the body itself, or a review thereof before the agency concerned. This step ensures that by the time the grave abuse of discretion issue reaches the court, the administrative agency concerned would have fully exercised its jurisdiction and the court can focus its attention on the questions of law presented before it."
+
+> "The reason for the principle rests upon the presumption that the administrative body, if given the chance to correct its mistake or error, may amend its decision on a given matter and decide it properly. The principle insures orderly procedure and withholds judicial interference until the administrative process would have been allowed to duly run its course. This is but practical since availing of administrative remedies entails lesser expenses and provides for a speedier disposition of controversies. Even comity dictates that unless the available administrative remedies have been resorted to and appropriate authorities given an opportunity to act and correct the errors committed in the administrative forum, judicial recourse must be held to be inappropriate, impermissible, premature, and even unnecessary."
+
+*On jurisdiction being determined by law:*
+
+> "Furthermore, jurisdiction is determined by laws enacted by Congress. The doctrine of exhaustion of administrative remedies ensures that this legislative power is respected by courts. Courts cannot ignore Congress' determination that the Social Security Commission is the entity with jurisdiction over any dispute arising from the Social Security Act with respect to coverage, benefits, contributions, and penalties."
+
+*On the failure to exhaust and the exceptions:*
+
+> "Here, nothing in the records shows that petitioners filed a case before the Social Security Commission or asked for a reconsideration of the assailed issuances. Moreover, petitioners did not even try to show that their Petition falls under one (1) of the exceptions to the doctrine of exhaustion of administrative remedies:
+>
+> However, we are not unmindful of the doctrine that the principle of exhaustion of administrative remedies is not an ironclad rule. It may be disregarded (1) when there is a violation of due process, (2) when the issue involved is purely a legal question, (3) when the administrative action is patently illegal amounting to lack or excess of jurisdiction, (4) when there is estoppel on the part of the administrative agency concerned, (5) when there is irreparable injury, (6) when the respondent is a department secretary whose acts as an alter ego of the President bears the implied and assumed approval of the latter, (7) when to require exhaustion of administrative remedies would be unreasonable, (8) when it would amount to a nullification of a claim, (9) when the subject matter is a private land in land case proceedings, (10) when the rule does not provide a plain, speedy and adequate remedy, (11) when there are circumstances indicating the urgency of judicial intervention, (12) when no administrative review is provided by law, (13) where the rule of qualified political agency applies, and (14) when the issue of non-exhaustion of administrative remedies has been rendered moot."
+
+> "Thus, petitioners have prematurely invoked this Court's power of judicial review in violation of the doctrine of exhaustion of administrative remedies."
+
+*On primary administrative jurisdiction:*
+
+> "Notably, petitioners failed to abide by the principle of primary administrative jurisdiction. This principle states that:
+>
+> . . . courts cannot or will not determine a controversy involving a question which is within the jurisdiction of the administrative tribunal prior to the resolution of that question by the administrative tribunal, where the question demands the exercise of sound administrative discretion requiring the special knowledge, experience and services of the administrative tribunal to determine technical and intricate matters of fact."
+
+> "Thus, the doctrine of primary administrative jurisdiction refers to the competence of a court to take cognizance of a case at first instance. Unlike the doctrine of exhaustion of administrative remedies, it cannot be waived."
+
+> "Thus, under the doctrine of primary administrative jurisdiction, petitioners should have first filed their case before respondent Social Security Commission."
+
+*On why the SC nonetheless took cognizance:*
+
+> "Here, since respondent Social Security Commission is set to issue new resolutions for the Social Security System members' contributions, the issue on the assailed issuances' validity may be rendered moot. Nonetheless, all the discussed exceptions are present: (1) petitioners raise violations of constitutional rights; (2) the situation is of paramount public interest; (3) there is a need to guide the bench, the bar, and the public on the power of respondent Social Security Commission to increase the contributions; and (4) the matter is capable of repetition yet evading review, as it involves a question of law that can recur. Thus, this Court may rule on this case."
+
+> "For all these reasons, and despite the technical infirmities in this Petition, this Court reviews the assailed issuances."
+
+**Law and doctrines relied upon:**
+- **Secs. 4 and 5, R.A. 8282 (Social Security Act of 1997)** (powers of the SSC; settlement of disputes; appeal to courts).
+- **Sec. 3, R.A. 8282** (composition of the SSC).
+- **Sec. 18, R.A. 8282** (contributions) and **Sec. 4(b)(2)**, relevant to the merits.
+- **Art. VIII, Sec. 1, 1987 Constitution** (expanded judicial power).
+- **Rule 65, Secs. 1 and 2, Rules of Court** (certiorari and prohibition).
+- **Doctrine of exhaustion of administrative remedies**, citing *Association of Medical Clinics for Overseas Workers, Inc. v. GCC Approved Medical Centers Association, Inc.*, 802 Phil. 116 (2016), and *SSC v. CA*, 482 Phil. 449 (2004).
+- **Primary administrative jurisdiction**, citing *Republic v. Gallo* and *Republic v. Lacap*.
+- ***Luzon Stevedoring Corp. v. SSC*, 145 Phil. 199 (1970)**; ***Enorme v. SSS*, 158 Phil. 394 (1974)**; ***Philippine American Life Insurance Co. v. SSC*, 126 Phil. 497 (1967)**.
+- **Exceptions to the mootness rule**, citing *David v. Macapagal-Arroyo*, 522 Phil. 705 (2006).
+
+## Ratio Decidendi
+Sec. 5 of the Social Security Act makes disputes on coverage, benefits, contributions, and penalties cognizable by the SSC. Judicial review is allowed only after the aggrieved party has exhausted remedies before the Commission. Because Congress determines jurisdiction, courts must respect its choice of the SSC as the forum for contribution disputes.
+
+KMU et al. went directly to the SC without filing a case before the SSC or seeking reconsideration. They did not even try to show that they fell under any exception. That violated both the doctrine of exhaustion of administrative remedies, which can be waived or excused for recognized exceptions, and the principle of primary administrative jurisdiction, which cannot be waived. The SSC's composition and powers show that contribution rates call for specialized expertise.
+
+Despite these infirmities, the SC reviewed the case because of its transcendental importance and because the exceptions to the mootness rule applied. On the merits, it held that the issuances were valid. The delegation to the SSC under Sec. 18 was complete and had sufficient standards. The increase did not violate Sec. 4(b)(2). It was a reasonable exercise of police power. There was no grave abuse of discretion.
+
+## Jurisdiction and Venue of Labor Disputes: Controlling Principles
+These are drawn from the quoted passages above.
+
+1. **Special jurisdiction in social legislation.** Disputes on SSS coverage, benefits, contributions, and penalties belong to the SSC under Sec. 5, R.A. 8282. They are not labor disputes cognizable by the Labor Arbiter or NLRC.
+2. **Jurisdiction is statutory.** Congress determines it, and courts cannot ignore its choice of forum.
+3. **Exhaustion of administrative remedies.** The remedies within the agency must be exhausted before judicial review. This applies to certiorari regardless of whether the agency's act is quasi-judicial, quasi-legislative, or regulatory. A motion for reconsideration with the SSC is mandatory as a precondition to judicial remedies (*SSC v. CA*).
+4. **Exceptions.** The rule is not ironclad. The Court listed 14 exceptions, such as a purely legal question, irreparable injury, urgency of judicial intervention, and lack of an administrative review procedure.
+5. **Primary administrative jurisdiction.** Courts will not determine a controversy that is within an administrative tribunal's jurisdiction before that tribunal resolves it, when the question needs special knowledge and technical expertise. Unlike exhaustion, it cannot be waived.
+6. **Direct resort to the SC.** Rule 65 petitions to the SC must still meet the requisites for judicial review: an actual case or controversy, ripeness, proper parties, and constitutional issues raised at the earliest opportunity. Ripeness manifests as compliance with the exhaustion doctrine.
+7. **Relaxation.** The SC may relax technical infirmities, such as standing and mootness, in cases of transcendental importance and paramount public interest.
+8. **Venue.** The decision does not discuss territorial venue.
+
+## Fallo
+> "WHEREFORE, the Petition is DENIED for lack of merit. Resolution Nos. 262-s. 2013 and 711-s. 2013 issued by the Social Security Commission, as well as Circular No. 2013-010 issued by the Social Security System, are valid. The prayer for the issuance of a temporary restraining order and/or writ of preliminary injunction is also DENIED.
+>
+> SO ORDERED."
+
+*Notes for review:*
+- *The Social Security Act has since been replaced by R.A. 11199 (Social Security Act of 2018). The Sec. 4 and 5 provisions quoted above are from R.A. 8282, so check the current section numbers before citing them.*
+- *The Court also held that former President Aquino was improperly impleaded, citing presidential immunity from suit during incumbency. That is not part of the jurisdiction discussion.*
+- *The quotations are from the SC E-Library text (850 Phil. 1168), with footnote markers removed. Please verify them against the official reporter before citing.*
