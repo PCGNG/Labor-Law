@@ -1,0 +1,84 @@
+# De Ocampo v. RPN-9 (G.R. No. 192947, 9 December 2015)
+
+**This case does not discuss compulsory arbitration, and it does not rule on jurisdiction or venue as such.** I read the full decision (775 Phil. 169, Second Division, penned by Justice Leonen). The SC resolved only one question: whether a worker could seek a recomputation and increase of a monetary award that had already become final and been fully paid. The decision does not discuss the SOLE's assumption of jurisdiction or certification for arbitration, which is what "compulsory arbitration" usually means in labor law (see the *MKP v. PLDT* brief). This is the third case in a row where the requirement line does not match the decision, so please check your reading list.
+
+The closest connection to your topic is the effect of finality on a labor tribunal's jurisdiction and the NLRC rules on execution pending a Rule 65 petition. I briefed the case on that basis. If you meant a different case, send it and I'll prepare that instead.
+
+## Facts
+De Ocampo filed an illegal dismissal complaint against RPN-9 and several of its officers. The Executive Labor Arbiter ruled that she was illegally dismissed and awarded separation pay in lieu of reinstatement, full backwages, 13th month pay, and attorney's fees, as computed by the arbitration branch's computation unit. The officers were absolved. De Ocampo did not move for reconsideration or appeal the decision, and she did not question the computation.
+
+RPN-9 appealed to the NLRC, which affirmed the decision, and then filed a Rule 65 petition with the CA with a prayer for a TRO and preliminary injunction. The CA issued a 60-day TRO. The period lapsed without a preliminary injunction being issued, and the Labor Arbiter's decision became final and executory. Entry of judgment followed.
+
+De Ocampo then moved for a writ of execution. The NLRC granted the motion, and RPN-9 paid P410,826.85 in full satisfaction of the award. The day after the amount was deposited with the NLRC cashier, she moved to release it. Soon after, she filed a Motion to Recompute the Monetary Award, seeking an additional P518,700 in backwages, separation pay, and 13th month pay, and P53,188.83 in 12% interest. The Labor Arbiter denied the motion because the decision had become final. The NLRC and the CA affirmed, and De Ocampo elevated the case to the SC.
+
+## Issue
+Can a worker still seek a recomputation and increase of a monetary award granted by a Labor Arbiter, where the decision had already become final and executory (because the 60-day TRO against its enforcement lapsed without an injunction) and had been fully satisfied?
+
+## Ruling
+No. A pending Rule 65 petition does not stay a labor judgment unless a restraining order or injunction is in force, so the decision became final. None of the recognized exceptions to the finality rule applied, and De Ocampo was estopped by her own inaction and acts from seeking modification.
+
+**Legal basis (verbatim):**
+
+*On immutability of final judgments:*
+
+> "It is basic that a judgment can no longer be disturbed, altered, or modified as soon as it becomes final and executory; "[n]othing is more settled in law." Once a case is decided with finality, "the controversy is settled and the matter is laid to rest." Accordingly, a final judgment may no longer be modified in any respect "even if the modification is meant to correct what is perceived to be an erroneous conclusion of fact or law, and regardless of whether the modification is attempted to be made by the court rendering it or by the highest court of the land." Once a judgment becomes final, the court or tribunal loses jurisdiction, and any modified judgment that it issues, as well as all proceedings taken for this purpose, is null and void."
+
+*On the exceptions (Sacdalan v. CA):*
+
+> "The only exceptions to the general rule are the correction of clerical errors, the so-called nunc pro tunc entries which cause no prejudice to any party, void judgments, and whenever circumstances transpire after the finality of the decision rendering its execution unjust and inequitable."
+
+*On the effect of a pending certiorari petition:*
+
+> "As basic as the principle of finality of judgments is the rule that filing a petition for certiorari under Rule 65 of the 1997 Rules of Civil Procedure "shall not interrupt the course of the principal case unless a temporary restraining order or a writ of preliminary injunction has been issued against the public respondent from further proceeding in the case." Unlike an appeal, a pending petition for certiorari shall not stay the judgment or order that it assails."
+
+*On the NLRC Rules (2005 NLRC Rules of Procedure):*
+
+> "The 2005 Rules of Procedure of the National Labor Relations Commission, which were in effect when the material incidents of this case occurred, explicitly and specifically makes this principle applicable to decisions of labor arbiters and of the National Labor Relations Commission. Rule XI, Section 10 of the 2005 Rules of Procedure of the National Labor Relations Commission states:
+>
+> SECTION 10. Effect of Petition for Certiorari on Execution. — A petition for certiorari with the Court of Appeals or the Supreme Court shall not stay the execution of the assailed decision unless a restraining order is issued by said courts.
+>
+> In contrast, Rule XI, Section 9 states the following with respect to appeals:
+>
+> SECTION 9. Effect of Perfection of Appeal on Execution. — The perfection of an appeal shall stay the execution of the decision of the Labor Arbiter on appeal, except execution for reinstatement pending appeal."
+
+> "Accordingly, where no restraining order or writ of preliminary injunction is issued, the assailed decision lapses into finality. Thereafter, execution may ensue."
+
+*On execution upon finality (Rule XI, Sec. 1(a), 2005 NLRC Rules):*
+
+> "SECTION 1. Execution Upon Finality of Decision or Order. — a) A writ of execution may be issued motu proprio or on motion, upon a decision or order that finally disposes of the action or proceedings after the parties and their counsels or authorized representatives are furnished with copies of the decision or order in accordance with these Rules, but only after the expiration of the period to appeal if no appeal has been filed, as shown by the certificate of finality. If an appeal has been filed, a writ of execution may be issued when there is an entry of judgment as provided for in Section 14 of Rule VII."
+
+*On the exceptions not applying:*
+
+> "What petitioner seeks is not a mere clerical correction. Rather, she seeks an overhaul of Executive Labor Arbiter Manansala's Decision in order that it may award her a total additional sum of P571,888.83 representing backwages, separation pay, 13th month pay, and accrued interest. Petitioner does not merely seek an entry into the records of acts done but not entered (i.e., nunc pro tunc entries). Petitioner does not claim that Executive Labor Arbiter Manansala's Decision is void, only that its computation of monetary awards is inadequate. Neither does petitioner allege that certain events transpired after May 27, 2006 rendering Executive Labor Arbiter Manansala's Decision unjust or inequitable."
+
+*On estoppel by laches and acceptance of the judgment:*
+
+> "She failed "to assert a right within a reasonable time, [and this] warrant[ed] a presumption that the party entitled to assert it [i.e., petitioner] either has abandoned it or declined to assert it." Stated otherwise, to petitioner may be imputed estoppel by laches."
+
+> "Accordingly, petitioner's willful acceptance of the judgment rendered by Executive Labor Manansala is not only something that may be implied from her omission or inaction. Rather, it is something explicitly affirmed by her own motions and submissions."
+
+**Law and doctrines relied upon:**
+- **Rule XI, Secs. 1, 9, and 10, 2005 Rules of Procedure of the NLRC** (execution upon finality; effect of appeal and of a certiorari petition on execution).
+- **Rule 65, Sec. 7, 1997 Rules of Civil Procedure** (a certiorari petition does not interrupt the principal case absent a TRO or injunction).
+- **Rule 41, Sec. 1(f), 1997 Rules of Civil Procedure** (no appeal from an order of execution).
+- **Rule VII, Sec. 14, 2005 NLRC Rules** (entry of judgment).
+- **Doctrine of immutability of final judgments** and its exceptions: ***Sacdalan v. CA*, 428 SCRA 586 (2004)**; ***Filipro, Inc. v. Permanent Savings & Loan Bank*, 534 Phil. 551 (2006)**; ***Industrial Timber Corp. v. Ababon*, 515 Phil. 805 (2006)**; ***Siy v. NLRC*, 505 Phil. 265 (2005)**; ***Equatorial Realty Development v. Mayfair Theater*, 387 Phil. 885 (2000)**.
+- **Estoppel by laches**: ***PNCC v. NLRC*, 366 Phil. 678 (1999)**.
+
+## Ratio Decidendi
+RPN-9's Rule 65 petition did not stay the NLRC decision. The CA's 60-day TRO lapsed without a preliminary injunction, so the Labor Arbiter's decision became final and executory, and entry of judgment followed. Once final, the judgment cannot be altered, and a modified judgment issued by a tribunal that has lost jurisdiction is null and void.
+
+None of the exceptions applied. De Ocampo sought a substantial increase, not a clerical correction. She did not claim the decision was void or that events after finality made execution unjust. She also did not move for reconsideration, appeal, or file certiorari against the original decision. She moved for execution, accepted payment, and moved to release the amount, which showed acceptance of the award. She was therefore estopped by laches from seeking modification.
+
+## Relation to Your Topic (Compulsory Arbitration, Jurisdiction, and Venue)
+- **Compulsory arbitration:** not involved. The case concerns execution and finality of a Labor Arbiter's judgment.
+- **Jurisdiction:** the Labor Arbiter's jurisdiction over the illegal dismissal complaint was not contested. The only jurisdictional point is the statement that once a judgment becomes final, "the court or tribunal loses jurisdiction," and any modified judgment is null and void.
+- **Execution rules:** the NLRC distinguishes the effect of an appeal (stays execution, except for reinstatement) from a petition for certiorari (does not stay execution unless a restraining order is issued).
+- **Venue:** not discussed.
+
+## Fallo
+> "WHEREFORE, the Petition for Review on Certiorari is DENIED. The assailed March 5, 2010 Decision and July 8, 2010 Resolution of the Court of Appeals Former Sixth Division in CA-G.R. SP No. 108457 are AFFIRMED.
+>
+> SO ORDERED."
+
+*Notes: the 2005 NLRC Rules of Procedure cited in the decision have since been replaced by the 2011 NLRC Rules (as amended), so check the current rules on execution before citing. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (775 Phil. 169) before citing.*
