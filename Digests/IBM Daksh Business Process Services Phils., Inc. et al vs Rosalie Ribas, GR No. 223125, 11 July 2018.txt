@@ -1,0 +1,77 @@
+# IBM Daksh Business Process Services Philippines, Inc. v. Ribas (G.R. No. 223125, 11 July 2018)
+
+*Notes before the brief:*
+- *The respondent's name is **Rosallie** S. Ribas (836 Phil. 155, First Division, penned by Justice Tijam).*
+- *The "requirement" you listed, compulsory arbitration, does not match this decision. It is not a compulsory arbitration case, and the SC did not discuss the Labor Secretary's assumption of jurisdiction, jurisdiction of labor tribunals, or venue. It was decided on a procedural issue: the CA failed to consolidate two certiorari petitions against the same NLRC resolution, and its two divisions issued conflicting decisions. The closest link to your topic is the appellate path in labor cases (NLRC to CA by Rule 65 to SC), so I briefed the case on its actual issue. If your list assigns a different case under compulsory arbitration, send it and I'll prepare that instead.*
+
+## Facts
+IBM Daksh is an outsourcing company providing customer care services, and Ribas was its customer care specialist. After Ribas was absent for several days, IBM Daksh issued her a show cause memo for being absent without leave under its code of conduct. She explained that she had a threatened pre-term labor and later that her son was ill, and that she had notified her superior. IBM Daksh dismissed her for serious misconduct.
+
+Ribas filed an illegal dismissal complaint. The Labor Arbiter dismissed it. The NLRC first reversed and ordered reinstatement with backwages, but on reconsideration, it held that the dismissal was justified and still ordered Ribas reinstated without backwages for reasons of equity and compassion.
+
+Both parties filed separate Rule 65 petitions with the CA against the same NLRC Resolution. IBM Daksh filed first, in CA-G.R. SP No. 132743, and told the CA about Ribas's petition, but the petitions were not consolidated. The CA's Eleventh Division denied IBM Daksh's petition and affirmed the NLRC (valid dismissal but reinstatement without backwages). IBM Daksh decided not to pursue a petition for review, and this decision became final and executory.
+
+Later, the CA's Sixth Division granted Ribas's petition in CA-G.R. SP No. 132908. It set aside the NLRC Resolution, held the dismissal illegal, and ordered reinstatement with backwages (or separation pay if reinstatement was not feasible). Ribas's counsel never mentioned the final Eleventh Division decision. IBM Daksh elevated the Sixth Division's decision to the SC.
+
+## Issue
+Did the CA Sixth Division err in reversing the NLRC Resolution, where it failed to consolidate the related petitions assailing the same NLRC Resolution and the CA Eleventh Division's earlier decision on the same controversy had already become final and executory?
+
+## Ruling
+Yes. The CA's failure to consolidate the petitions was a patent procedural blunder, and the Eleventh Division's earlier decision, which had become final, was immutable. The SC reversed the Sixth Division's decision.
+
+**Legal basis (verbatim):**
+
+*On the failure to consolidate:*
+
+> "In the exercise of this Court's administrative supervision over the CA, this Court finds it proper and necessary to point out the CA's patent procedural blunder in failing to consolidate CA-G.R. SP No. 132743 and CA-G.R. SP No. 132908 despite notice. There is no question that the two petitions before the CA involved the exact same parties, same set of facts, and assailed the same NLRC Resolution. Further, the issues are not merely closely related but in fact, entirely identical as they both involved questions on the validity of respondent's dismissal from employment, propriety of reinstatement, and the propriety of awarding backwages."
+
+> "Unfortunately, one of the evils sought to be prevented by the mandatory rule of consolidating such cases, has occurred – the CA rendered two conflicting and irreconcilable decisions on the matter."
+
+*On the mandatory rule at the appellate stage (Section 3(a), Rule III, 2009 Internal Rules of the CA):*
+
+> "Section 3. Consolidation of Cases. – When related cases are assigned to different Justices, they shall be consolidated and assigned to one Justice.
+>
+> (a) Upon motion of a party with notice to the other party/ies, or at the instance of the Justice to whom any or the related cases is assigned, upon notice to the parties, consolidation shall ensue when the cases involve the same parties and/or related questions of fact and/or law."
+
+> "Thus, unlike in the trial stage where the consolidation of cases is permissive and a matter of judicial discretion, in the appellate stage, the rigid policy is to make the consolidation of all cases and proceedings resting on the same set of facts, or involving identical claims or interests or parties mandatory. Regardless of whether or not there was a request therefor, consolidation should be made as a matter of course. Indeed, this "mandatory policy eliminates conflicting results concerning similar or like issues between the same parties or interests even as it enhances the administration of justice.""
+
+*On counsel's duty:*
+
+> "Thus, at this juncture, this Court also reminds all counsels of this rigid policy of consolidating cases and their responsibility, not only to give prompt notice to the court of any related pending cases but also to move for consolidation thereof."
+
+*On finality and immutability:*
+
+> "Facing now these conflicting decisions on the matter, this Court is constrained to reverse the assailed CA Decision herein and uphold the CA's ruling in CA-G.R. SP No. 132743 on the ground that the same has already attained finality."
+
+> "It is a hornbook doctrine that once a judgment attains finality, it becomes immutable and unalterable."
+
+> "The only exceptions to the rule on the immutability of final judgments are: (1) correction of clerical errors; (2) nunc pro tunc entries which cause no prejudice to any party; (3) void judgments; and (4) whenever circumstances transpire after the finality of the decision rendering its execution unjust and inequitable. None of these exists in this case. The case at bar is simply brought about by the patent procedural mistake committed in the appellate court."
+
+> "At this point, there is nothing left to do but to uphold the ruling of the CA in the said Decision considering that the same is immutable, unalterable, binding between the parties, and conclusive to this Court."
+
+**Law and doctrines relied upon:**
+- **Sec. 3(a), Rule III, 2009 Internal Rules of the Court of Appeals** (mandatory consolidation of related cases at the appellate stage).
+- **Sec. 5, Rule 7, Rules of Court** (certification against forum shopping, including the duty to report related actions).
+- **Doctrine of finality and immutability of judgments** and its four exceptions: ***Lomondot v. Judge Balindong*, 763 Phil. 617 (2015)**; ***Sps. Navarra v. Liongson*, 784 Phil. 942 (2016)**.
+- ***Re: Letter Complaint of Fabiana against Presiding Justice Reyes, Jr.*, 713 Phil. 161 (2013)** (A.M. No. CA-13-51-J).
+- The Court's **administrative supervision over the CA.**
+
+## Ratio Decidendi
+Both petitions challenged the same NLRC Resolution, involved the same parties and facts, and raised identical issues on the validity of the dismissal, reinstatement, and backwages. Under the CA's own rules, consolidation of related cases is mandatory at the appellate stage and should occur as a matter of course, even without a request, to avoid conflicting results. The CA failed to consolidate despite IBM Daksh's notice, and the feared conflict occurred: one division held the dismissal valid and the other held it illegal.
+
+Between the two, the Eleventh Division's decision had become final and executory first, since IBM Daksh did not pursue a petition for review. A final judgment is immutable and binding even on the SC, and none of the exceptions applied. The SC therefore upheld the Eleventh Division's ruling of valid dismissal with reinstatement without backwages and set aside the Sixth Division's decision.
+
+## Relation to Your Topic
+These points come from the decision and its context.
+- **Compulsory arbitration:** not involved.
+- **Jurisdiction and appellate path:** the case illustrates the route of a labor case from the Labor Arbiter to the NLRC and then to the CA by Rule 65, with the SC reviewing by Rule 45. The SC did not decide any question of the labor tribunals' jurisdiction.
+- **Parallel remedies:** both the employer and the employee may file separate Rule 65 petitions against the same NLRC resolution. These must be consolidated, and counsel must report related pending cases.
+- **Finality across divisions:** the first CA decision to become final prevails, even against a later decision of another CA division.
+- **Venue:** not discussed.
+
+## Fallo
+> "WHEREFORE, premises considered, the petition is GRANTED. The Decision dated December 18, 2015 of the Court of Appeals in CA-G.R. SP No. 132908 is hereby REVERSED and SET ASIDE.
+>
+> SO ORDERED."
+
+*Notes: the SC did not itself decide whether Ribas's absences justified dismissal. It held that the CA's earlier final decision, which sustained the NLRC's finding of a valid dismissal with reinstatement without backwages for equity, controls. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (836 Phil. 155) before citing.*
