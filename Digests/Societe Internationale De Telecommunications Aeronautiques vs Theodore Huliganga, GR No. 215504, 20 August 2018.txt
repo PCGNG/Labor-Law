@@ -2,13 +2,13 @@
 G.R. No. 215504, August 20, 2018
 Second Division, Caguioa, *J.*
 
-**Facts**
+Facts
 Theodore Huliganga was employed by Societe Internationale De Telecommunications Aeronautiques (SITA) and was eventually promoted to managerial positions, serving as Country Representative and Operations Manager. SITA maintained a Collective Bargaining Agreement (CBA) covering its rank-and-file workers that provided an early retirement program granting 1.5 to 2.0 months' basic salary for every year of service. For its managerial personnel, SITA maintained a separate corporate Staff Regulations manual providing retirement benefits under terms similar to the statutory rate. Upon reaching retirement age, Huliganga demanded that his retirement benefits be computed using the more favorable retirement multipliers under the rank-and-file CBA. SITA denied his demand, contending that as a managerial employee, Huliganga was disqualified by law from joining the bargaining unit and could not claim benefits under the CBA. Huliganga filed a complaint for payment of retirement differentials before the Labor Arbiter (LA). The LA dismissed the complaint, ruling that managerial employees are excluded from CBA benefits. On appeal, the National Labor Relations Commission (NLRC) reversed the LA and awarded the CBA-based retirement pay, and the Court of Appeals (CA) affirmed. SITA elevated the case to the Supreme Court (SC).
 
-**Issue**
+Issue
 May a managerial employee claim retirement benefits provided exclusively under a Collective Bargaining Agreement covering rank-and-file employees?
 
-**Held**
+Ruling
 No. A managerial employee is disqualified by law from joining any labor organization or collective bargaining unit and cannot claim benefits under a Collective Bargaining Agreement in the absence of an express company policy or individual contract extending the same to them.
 
 *Verbatim Legal Basis:*
@@ -21,10 +21,10 @@ No. A managerial employee is disqualified by law from joining any labor organiza
 
 > "Art. 302. Retirement. — Any employee may be retired upon reaching the retirement age established in the collective bargaining agreement or other applicable employment contract..."
 
-**Ratio Decidendi**
+Ratio
 Under Article 255 [formerly Article 245] of the Labor Code, managerial employees are expressly prohibited from joining, assisting, or forming any labor organization due to conflict of interest and loyalty. Because a Collective Bargaining Agreement (CBA) is negotiated exclusively between the employer and the certified bargaining agent on behalf of the covered rank-and-file bargaining unit, managerial employees are legally excluded from its coverage and cannot demand benefits stipulated therein. While an employer may voluntarily extend CBA-equivalent retirement formulas to its managerial staff through an individual employment contract or an established company practice, Huliganga failed to prove any written stipulation or consistent company practice granting rank-and-file CBA retirement rates to managerial employees. Accordingly, his retirement benefits were properly governed by SITA's Staff Regulations manual and the statutory minimum under Article 302 [formerly Article 287] of the Labor Code.
 
-**Fallo**
+Fallo
 **WHEREFORE**, the Petition for Review on Certiorari is **GRANTED**. The Decision dated May 21, 2014 and Resolution dated November 19, 2014 of the Court of Appeals in CA-G.R. SP No. 110960 are **REVERSED and SET ASIDE**. The Decision dated December 22, 2008 of the Labor Arbiter in NLRC NCR Case No. 00-06-05041-08 dismissing respondent's complaint is **REINSTATED**.
 
 **SO ORDERED.**
