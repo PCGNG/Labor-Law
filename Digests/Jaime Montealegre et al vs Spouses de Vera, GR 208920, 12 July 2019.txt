@@ -1,0 +1,81 @@
+# Montealegre v. Spouses De Vera (G.R. No. 208920, 10 July 2019)
+
+*Notes before the brief:*
+- *The decision was promulgated on **July 10, 2019**, not July 12 (856 Phil. 305, First Division, penned by Justice Jardeleza). The petitioners are Jaime Bilan Montealegre and Chamon'te, Inc.*
+- *The "questions/requirement" field in your request was blank. This case matches your topic. It decides whether a Labor Arbiter acts without jurisdiction when he issues writs of execution that exceed the terms of a final judgment. I also covered the related rule on personal liability of corporate officers. The Court did not discuss venue or compulsory arbitration.*
+
+## Facts
+Servandil filed an illegal dismissal complaint with the NLRC against A. De Vera Corporation. Only the corporation was impleaded. The Labor Arbiter found the corporation guilty of illegal dismissal and ordered it to pay backwages, separation pay, and unpaid salary. The corporation's appeal was dismissed for failure to post the appeal bond, and the decision became final and executory.
+
+The Labor Arbiter then issued a writ of execution and later an alias writ of execution. Both commanded the sheriff to collect from "A. De Vera Corporation and Abraham De Vera" and to proceed against the properties of both. After the writs were returned unsatisfied, a parcel of land registered in the names of Abraham and Remedios De Vera was levied on and sold at public auction to Montealegre and Chamon'te, Inc. They then moved for a final deed of sale and a new title.
+
+The De Veras objected. The property did not belong to the judgment debtor, the corporation. Abraham was never impleaded in the illegal dismissal case, and the property was conjugal property, with no benefit shown to the conjugal partnership. The Labor Arbiter denied their objection and ordered the final deed issued. The NLRC affirmed. It reasoned that Abraham's earlier challenge to the sale had been denied in a final order, that the corporation was no longer existing, and that Remedios had failed to file a third-party claim on time. The CA reversed, quashed both writs, and annulled the sale. Montealegre and Chamon'te elevated the case to the SC.
+
+## Issues
+1. Did the Labor Arbiter act without jurisdiction in issuing writs of execution against the corporation's president, who was never impleaded or held liable in the final judgment, so that the writs, the levy, and the sale are void?
+2. Can the corporation's separate personality be disregarded to hold its president personally liable for the judgment award on the ground that the corporation had ceased operating?
+
+## Ruling
+1. **Yes.** The writs exceeded the terms of the final judgment and were void. The levy and sale of the De Veras' property, and the orders and resolutions upholding them, were the offshoot of a void execution.
+2. **No.** The requisites for piercing the corporate veil or holding an officer personally liable were absent.
+
+**Legal basis (verbatim):**
+
+*On the rule that a writ of execution must conform to the judgment:*
+
+> "As a general rule, a writ of execution must strictly conform to every particular of the judgment to be executed. It should not vary the terms of the judgment it seeks to enforce, nor may it go beyond the terms of the judgment sought to be executed, otherwise, if it is in excess of or beyond the original judgment or award, the execution is void. Furthermore, the power of the courts in executing judgments extends only to properties unquestionably belonging to the judgment debtor and liability may even be incurred by the sheriff for levying properties not belonging to the judgment debtor."
+
+*On the controlling precedent (Mandaue Dinghow Dimsum House, Co., Inc. v. NLRC):*
+
+> "The Order and the Alias Writ of Execution issued by the LA are null and void for lack of jurisdiction and for altering the tenor of the NLRC decision dated October 24, 2000 which directed Mandaue Dinghow alone to pay the private respondents' separation pay. The private respondents did not assail this ruling. Thus, the same became final and executory. Even granting that the NLRC committed a mistake in failing to indicate in the dispositive portion that Uytengsu was solidarity liable with Mandaue Dinghow, the correction — which is substantial — can no longer be allowed in this case because the judgment has already become final and executory."
+
+*Application:*
+
+> "Here, it is undisputed that the final and executory November 27, 2003 LA Decision adjudged the corporation guilty of illegal dismissal and ordered it to pay Servandil separation pay and backwages. It did not mention respondents' liability. Nevertheless, the Writ of Execution dated May 22, 2007 and the Alias Writ of Execution dated February 11, 2008 were directed against the movable and immovable properties of both the corporation and respondent Abraham. Clearly, the writs of execution here exceeded the terms of the final and executory judgment of the LA."
+
+> "Consequently, the CA correctly set aside the levy and sale of the subject property pursuant to said writs and the August 25, 2011 Order, which directed the issuance of a Final Deed of Sale in favor of petitioners, for being the offshoot of a void execution, as well as the NLRC Resolutions dated March 29, 2012 and May 28, 2012, which affirmed the August 25, 2011 Order."
+
+*On piercing the veil and personal liability of officers (citing Zaragoza v. Tan):*
+
+> "Contrary to petitioners' assertions, the piercing of the veil of corporate fiction is unwarranted in this case."
+
+> "We further explained that Carag v. National Labor Relations Commission clarified that Article 212(e) of the Labor Code, by itself, does not make a corporate officer personally liable for the debts of the corporation. It emphasized that the governing law on personal liability of directors or officers for debts of the corporation is still Section 31 of the Corporation Code. Thus, We ruled that the doctrine of piercing the corporate veil applies only in three basic areas, namely: 1) defeat of public convenience as when the corporate fiction is used as a vehicle for the evasion of an existing obligation; 2) fraud cases or when the corporate entity is used to justify a wrong, protect fraud, or defend a crime; or 3) alter ego cases, where a corporation is merely a farce since it is a mere alter ego or business conduit of a person, or where the corporation is so organized and controlled and its affairs are so conducted as to make it merely an instrumentality, agency, conduit or adjunct of another corporation. In the absence of malice, bad faith, or a specific provision of law making a corporate officer liable, such corporate officer cannot be made personally liable for corporate liabilities."
+
+*On the requisites for an officer's personal liability (Lozada v. Mendoza):*
+
+> "In Lozada v. Mendoza, We likewise ruled that the general rule is corporate officers are not held solidarily liable with the corporation for separation pay because the corporation is invested by law with a personality separate and distinct from those persons composing it as well as from that of any other legal entity to which it may be related. To hold a director or officer personally liable for corporate obligation is the exception and it only occurs when the following requisites are present: (1) the complaint must allege that the director or officer assented to the patently unlawful acts of the corporation, or that the director or officer was guilty of gross negligence or bad faith; and (2) there must be proof that the director or officer acted in bad faith."
+
+> "Here, the two requisites are wanting. Servandil's complaint failed to allege or impute bad faith or malice on the part of respondent Abraham De Vera. There was likewise nothing in the November 27, 2003 LA Decision that would establish that respondent Abraham De Vera acted in bad faith when Servandil was dismissed from the service. There was likewise no invocation of bad faith on the part of respondent Abraham De Vera to evade any judgment against the corporation."
+
+**Law and doctrines relied upon:**
+- **Art. 212(e) [now Art. 219(e)], Labor Code** (definition of "employer," which does not by itself make an officer personally liable).
+- **Sec. 31, Corporation Code** (liability of directors, trustees, or officers), now Sec. 30 of the Revised Corporation Code.
+- **Doctrine that a writ of execution must conform to the judgment**: *Pascual v. Daquioag*, 720 SCRA 230 (2014); *Pantranco Employees Association (PEA-PTGWO) v. NLRC*, 581 SCRA 598 (2009).
+- ***Mandaue Dinghow Dimsum House, Co., Inc. v. NLRC-Fourth Division*, 547 SCRA 402 (2008)**.
+- **Piercing the corporate veil and officer liability**: *Zaragoza v. Tan*, 847 SCRA 437 (2017); *Carag v. NLRC*, 520 SCRA 28 (2007); *Lozada v. Mendoza*, 805 SCRA 673 (2016).
+- Distinguished: ***A.C. Ransom Labor Union-CCLU v. NLRC*, 142 SCRA 269 (1986)** and ***Restaurante Las Conchas v. Llego*, 314 SCRA 24 (1999)**.
+
+## Ratio Decidendi
+A writ of execution is only as broad as the judgment it enforces. The Labor Arbiter's decision found only the corporation liable, and Abraham De Vera was never impleaded. The writs of execution nonetheless directed the sheriff to collect from the corporation "and Abraham De Vera" and to proceed against both their properties. That altered the substance of a final and executory judgment, so the writs were void for lack of jurisdiction. The levy and sale of the De Veras' land, the Labor Arbiter's order for a final deed of sale, and the NLRC resolutions affirming it were the offshoot of a void execution and could not have attained finality, even though one earlier order had not been appealed.
+
+The corporation's separate personality could not be disregarded. *A.C. Ransom* involved a corporation that set up a new entity to evade the judgment, and its officers were impleaded from the start. Here, nothing in the complaint or the decision showed that De Vera acted with malice or bad faith, or that he used the corporation to evade a judgment. An officer is not personally liable for corporate debts, even separation pay and backwages, without these requisites.
+
+## Jurisdiction in Execution of Labor Judgments: Controlling Principles
+These are drawn from the quoted passages above.
+1. **Conformity rule.** A writ of execution must strictly conform to every particular of the judgment and may not vary its terms or go beyond it.
+2. **Effect of excess.** An execution in excess of the judgment is void. A Labor Arbiter's order or alias writ that alters the tenor of a final decision is null and void for lack of jurisdiction.
+3. **Finality bars modification.** Even a substantial mistake in a final decision, such as failing to state a solidary liability, cannot be corrected at the execution stage.
+4. **Properties.** Execution reaches only properties unquestionably belonging to the judgment debtor. A sheriff who levies on property not belonging to the debtor may incur liability.
+5. **Void execution.** The levy, sale, and orders and resolutions based on a void writ cannot validate it and never attain finality.
+6. **Corporate officers.** An officer is not personally liable for the corporation's debts, even illegal dismissal awards. Art. 212(e) of the Labor Code does not by itself make an officer liable, and the governing law is Sec. 31 of the Corporation Code. Personal liability requires an allegation of, and proof of, assent to patently unlawful acts or gross negligence or bad faith.
+7. **Piercing the veil.** It applies only to evasion of an existing obligation, fraud, or alter ego situations.
+8. **Impleading.** A person not impleaded in the labor case cannot be bound by the judgment.
+9. **Remedy.** A party aggrieved by the NLRC's rulings on execution may file a certiorari petition with the CA, as the De Veras did.
+10. **Venue and compulsory arbitration.** Not discussed.
+
+## Fallo
+> "WHEREFORE, the petition is DENIED. The Decision dated January 18, 2013 and Resolution dated August 30, 2013 of the Court of Appeals in CA-G.R. SP No. 126037 are AFFIRMED.
+>
+> SO ORDERED."
+
+*Notes: the CA's decision, as affirmed, quashed the writs, annulled the Labor Arbiter's August 25, 2011 Order, and directed the Labor Arbiter to implement the final decision only against the assets of A. De Vera Corporation. Art. 212 of the Labor Code is now Art. 219, and Sec. 31 of the Corporation Code is now Sec. 30 of the Revised Corporation Code (R.A. 11232). Check current numbering before citing. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (856 Phil. 305) before citing.*
