@@ -1,0 +1,35 @@
+**Hayden Kho, Sr. v. Dolores Magbanua, et al.**<br>
+
+<br>G.R. No. 237246, July 29, 2019<br>
+
+<br>Second Division, Perlas-Bernabe, *J.* |
+Facts:
+
+Dolores Magbanua and several co-workers were illegally dismissed by Fontana Resort and Country Club, Inc. (Fontana Resort) and its concessionaire, which was managed by Hayden Kho, Sr. The Labor Arbiter (LA) ruled in favor of Magbanua, et al., declaring them illegally dismissed and holding Fontana Resort and Kho, Sr., as its corporate officer, solidarily liable for backwages, separation pay, and monetary claims. Kho, Sr. did not actively participate in the proceedings, and the LA's decision became final and executory. During execution, the sheriff garnished and levied upon the personal bank accounts and properties of Kho, Sr. Kho, Sr. filed a motion to quash the writ of execution, arguing that Fontana Resort had a separate corporate personality and that the LA failed to make specific findings of malice or bad faith to hold him personally liable. The National Labor Relations Commission (NLRC) and the Court of Appeals (CA) denied the motion, ruling that the final judgment holding him solidarily liable could no longer be altered. Kho, Sr. elevated the case to the Supreme Court (SC). |
+Issue:
+May a labor tribunal, during execution proceedings, modify a final and executory judgment holding a corporate officer solidarily liable for monetary awards in an illegal dismissal case by absolving him from personal liability under the doctrine of separate corporate personality? |
+
+Ruling
+**No. Once a decision holding a corporate officer solidarily liable becomes final and executory, it is immutable and unalterable, and the labor tribunal has no jurisdiction to modify or nullify the solidary liability during execution proceedings.**<br>
+
+<br>
+
+<br>***Verbatim Legal Basis:***<br>
+
+<br>**Article 224 [formerly Article 217], Labor Code of the Philippines:**<br>
+
+<br>*"Art. 224. Jurisdiction of the Labor Arbiters and the Commission. — (a) Except as otherwise provided under this Code, the Labor Arbiters shall have original and exclusive jurisdiction to hear and decide, within thirty (30) calendar days after the submission of the case by the parties for decision without extension, even in the absence of stenographic notes, the following cases involving all workers, whether agricultural or non-agricultural: ... 2. Termination disputes..."*<br>
+
+<br>
+
+<br>**Section 31, Corporation Code of the Philippines [now Section 30, Revised Corporation Code]:**<br>
+
+<br>*"Sec. 31. Liability of directors, trustees or officers. — Directors or trustees who willfully and knowingly vote for or assent to patently unlawful acts of the corporation or who are guilty of gross negligence or bad faith in directing the affairs of the corporation or acquire any personal or pecuniary interest in conflict with their duty as such directors or trustees shall be liable jointly and severally for all damages resulting therefrom suffered by the corporation, its stockholders or members and other persons."* |
+| **Ratio Decidendi** | Under the **doctrine of immutability of judgment**, a decision that has acquired finality becomes immutable and unalterable, and may no longer be modified in any respect, even if the modification is meant to correct erroneous conclusions of fact and law, and whether it be made by the court that rendered it or by the Highest Court of the land. While the general rule in corporate law is that corporate officers are not solidarily liable with the corporation for labor claims absent clear proof of malice or bad faith, such substantive defense must be raised during the trial on the merits and through a timely appeal. Having been duly impleaded and having failed to appeal the LA's ruling, Kho, Sr. is bound by the final adjudication. Consequently, the LA and NLRC lacked jurisdiction to review the evidentiary basis of his solidary liability or to alter the dispositive portion during the execution stage; their ministerial duty was strictly limited to enforcing the judgment as written. |
+| **Fallo** | **WHEREFORE**, the Petition for Review on Certiorari is **DENIED**. The Decision dated June 30, 2017 and Resolution dated January 23, 2018 of the Court of Appeals in CA-G.R. SP No. 142106 are **AFFIRMED**. The execution against the personal assets and bank accounts of petitioner Hayden Kho, Sr. pursuant to the final judgment in NLRC NCR Case No. 00-01-00389-10 is **UPHELD**.<br>
+
+<br>
+
+<br>**SO ORDERED.**
+
+ |
