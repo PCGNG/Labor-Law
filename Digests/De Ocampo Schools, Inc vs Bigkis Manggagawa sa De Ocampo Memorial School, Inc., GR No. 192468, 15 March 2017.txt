@@ -1,0 +1,37 @@
+**De Ocampo Memorial Schools, Inc. v. Bigkis Manggagawa sa De Ocampo Memorial School, Inc.**
+G.R. No. 192648 [cited as G.R. No. 192468 in syllabus], March 15, 2017
+Second Division, Leonen, *J.*
+
+**Facts**
+De Ocampo Memorial Schools, Inc. (De Ocampo) operates two distinct operational divisions: De Ocampo Memorial Colleges (DOMC, a school) and De Ocampo Memorial Medical Center (DOMMC, a hospital). Bigkis Manggagawa sa De Ocampo Memorial School, Inc. (BMDOMSI) was issued a Certificate of Creation of a Local Chapter by the labor federation LAKAS. De Ocampo filed a Petition for Cancellation of Certificate of Registration against BMDOMSI before the Department of Labor and Employment (DOLE), alleging: (1) fraud and misrepresentation because BMDOMSI shared identical officers and members with a previously cancelled hospital union; (2) mixed membership of rank-and-file and supervisory/managerial personnel; and (3) an inappropriate bargaining unit resulting from the commingling of school and hospital personnel. The DOLE Regional Director ordered the cancellation of BMDOMSI’s registration. On appeal, the Bureau of Labor Relations (BLR) reversed, holding that De Ocampo failed to prove fraudulent intent and that inappropriate bargaining units are not grounds for cancellation. The Court of Appeals (CA) affirmed the BLR. De Ocampo elevated the case to the Supreme Court (SC).
+
+**Issue**
+May the registration and legal personality of a legitimate labor union be cancelled on the grounds of commingling of employees, inappropriate bargaining unit, or sharing officers with another union?
+
+**Held**
+No. The union's registration cannot be cancelled; the statutory grounds for cancellation under Article 247 [formerly Article 239] of the Labor Code are exclusive, and neither mixed membership nor an inappropriate bargaining unit is a lawful ground to cancel registration.
+
+*Verbatim Legal Basis:*
+
+**Article 247 [formerly Article 239], Labor Code of the Philippines:**
+
+> "Art. 247. Grounds for cancellation of union registration. — The following may constitute grounds for cancellation of union registration:
+> (a) Misrepresentation, false statement or fraud in connection with the adoption or ratification of the constitution and by-laws or amendments thereto, the minutes of ratification, and the list of members who took part in the ratification;
+> (b) Misrepresentation, false statements or fraud in connection with the election of officers, minutes of the election of officers, and the list of voters;
+> (c) Voluntary dissolution by the members."
+> 
+> 
+
+**Article 256 [formerly Article 245-A], Labor Code of the Philippines (as amended by R.A. No. 9481):**
+
+> "Art. 256. Effect of inclusion as members of employees outside the bargaining unit. — The inclusion as union members of employees outside the bargaining unit shall not be a ground for the cancellation of the registration of the union. Said employees are automatically deemed removed from the list of membership of said union."
+> 
+> 
+
+**Ratio Decidendi**
+Following the amendments introduced by Republic Act No. 9481 to safeguard the workers' constitutional right to self-organization, the grounds for cancellation of union registration under Article 247 are strictly limited to grave fraud or misrepresentation in the adoption or ratification of the constitution and by-laws, fraud in the election of officers, or voluntary dissolution. Direct challenges seeking to revoke union registration are viewed with strict scrutiny to prevent employers from destroying union legitimacy. Under Article 256, the inclusion of ineligible employees outside the appropriate bargaining unit or the commingling of rank-and-file and supervisory personnel does not warrant the cancellation of union registration; instead, the ineligible personnel are simply automatically removed from the union's membership roster. Furthermore, whether the bargaining unit is appropriate is an issue properly resolved during certification election proceedings before the Med-Arbiter, not through a petition to extinguish the union's legal personality. Sharing officers across chapters does not establish fraudulent intent.
+
+**Fallo**
+**WHEREFORE**, the Petition for Review on Certiorari is **DENIED**. The Decision dated July 15, 2009 and Resolution dated June 21, 2010 of the Court of Appeals in CA-G.R. SP No. 89162 affirming the Decision of the Bureau of Labor Relations are **AFFIRMED**. Respondent union shall remain in the roster of legitimate labor organizations.
+
+**SO ORDERED.**
