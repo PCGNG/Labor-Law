@@ -1,0 +1,137 @@
+# Bigg's, Inc. v. Boncacas (G.R. Nos. 200487 and 200636, 6 March 2019)
+
+*Note: the first-named respondent is **Jay** Boncacas, not "Joy" (848 Phil. 478, Second Division, penned by Justice Caguioa). The two consolidated petitions are G.R. No. 200487 and G.R. No. 200636. The case fits your topic. A union struck while claiming that the employer interfered with its right to self-organization and busted the union, and the Court applied the rules on concerted activities (strikes) to decide whether the strikes and the dismissals were valid. The Court did not discuss lockouts or picketing as such, although it quoted the Labor Code's prohibition on violence and obstruction during picketing.*
+
+## Facts
+Bigg's operates a chain of restaurants. Its employees formed the Bigg's Employees Union, which the DOLE registered in January 1996. The Union was not the certified bargaining agent. Boncacas was its president.
+
+On February 16, 1996, about 50 union members allegedly staged a sit-down strike at a Bigg's restaurant, refusing to work. Several company witnesses attested to it. The Union gave no Notice of Strike beforehand and held no strike vote. It filed a Notice of Strike with the NCMB on the same day. Bigg's placed the members under preventive suspension and sent termination letters on February 19.
+
+The union members claimed that Bigg's interfered with union activities by asking them to withdraw their membership on pain of losing their jobs, dismissed two employees for union membership, and barred Boncacas and other members from the premises on February 16. The union members filed a complaint for unfair labor practice and illegal dismissal, and Bigg's filed one for illegal strike. When NCMB mediation failed, the Union struck again on March 5, 1996. This time it had complied with the procedural requirements, but the members formed human barricades, threw stones at delivery vans, put rocks along the road, and used megaphones to discourage customers. The strike ended when the parties agreed to compulsory arbitration.
+
+The Labor Arbiter held both strikes illegal and upheld the dismissal of the Union officers, but ordered the other members reinstated. The NLRC reversed itself on reconsideration and reinstated that ruling. The CA found no sit-down strike on February 16 but held that the March 5 strike was illegal. It also found that Bigg's committed unfair labor practice and union busting, so the Union did not need to file a Notice of Strike. It exonerated Boncacas and ordered reinstatement with backwages for the members. Both parties elevated the case to the SC.
+
+## Issues
+1. Was the February 16, 1996 strike illegal for failure to comply with the requirements of a valid strike, where the Union, a non-certified bargaining agent, claimed it was grounded on unfair labor practice and union busting?
+2. Were the union officers and members validly dismissed for participating in the illegal strikes, and were the members entitled to reinstatement or separation pay and backwages?
+
+## Ruling
+1. **Illegal.** The Union failed to prove unfair labor practice or union busting and did not comply with the mandatory notice, cooling-off, and strike vote requirements.
+2. **Union officers validly dismissed, including Boncacas.** Members who did not commit illegal acts may not be dismissed, but they are not entitled to backwages. In lieu of reinstatement, they receive separation pay.
+
+**Legal basis (verbatim):**
+
+*On the definition of a strike and the requirements of a valid strike:*
+
+> "As defined under Article 219 (formerly Article 212) (o) of the Labor Code, a strike means any temporary stoppage of work by the concerted action of employees as a result of an industrial or labor dispute."
+
+> "The Labor Code and the IRR limit the grounds for a valid strike to: (1) a bargaining deadlock in the course of collective bargaining, or (2) the conduct of unfair labor practices by the employer."
+
+> "Only a certified or duly recognized bargaining representative may declare a strike in case of a bargaining deadlock. However, in cases of unfair labor practices, the strike may be declared by any legitimate labor organization."
+
+> "Thus, in a strike grounded on unfair labor practice, the following are the requirements: (1) the strike may be declared by the duly certified bargaining agent or legitimate labor organization; (2) the conduct of the strike vote in accordance with the notice and reportorial requirements to the NCMB and subject to the seven-day waiting period; (3) notice of strike filed with the NCMB and copy furnished to the employer, subject to the 15-day cooling-off period. In cases of union busting, the 15-day cooling-off period shall not apply."
+
+*On the February 16 strike (sit-down strike and cooling-off period):*
+
+> "The consistent and corroborative sworn declarations of Bigg's witnesses constitute substantial evidence to prove that the union members committed a sit-down strike on February 16, 1996."
+
+> "The union did not file the requisite Notice of Strike and failed to observe the cooling-off period. In an effort to legitimize the strike on February 16, 1996, the union filed a Notice of Strike on the same day. This cannot be considered as compliance with the requirement, as the cooling-off period is mandatory. The cooling-off period is not merely a period during which the union and the employer must simply wait. The purpose of the cooling-off period is to allow the parties to negotiate and seek a peaceful settlement of their dispute to prevent the actual conduct of the strike. In other words, there must be genuine efforts to amicably resolve the dispute."
+
+*On unfair labor practice and union busting:*
+
+> "Moreover, the Court affirms the findings of the labor tribunals that the union failed to prove with substantial evidence that Bigg's was guilty of unfair labor practice as defined under Article 259 of the Labor Code to allow the union, a non-certified bargaining agent to initiate the strike. Likewise, the union failed to prove that there was union busting to exempt compliance with the cooling-off period. The union did not present any substantial evidence to prove its allegations that union members were actually dismissed or threatened with dismissal for their union membership."
+
+> "In fine, the union's failure to comply with the mandatory requirements rendered the strike on February 16, 1996 illegal."
+
+*On the March 5 strike (violence and obstruction):*
+
+> "While the law protects the right of workers to engage in concerted activities for the purpose of collective bargaining or to seek redress for unfair labor practices, this right must be exercised in accordance with the law. Article 279 (formerly 264) (e) of the Labor Code provides:
+>
+> No person engaged in picketing shall commit any act of violence, coercion or intimidation or obstruct the free ingress to or egress from the employer's premises for lawful purposes, or obstruct public thoroughfares."
+
+*On the liability of union officers versus members:*
+
+> "The Labor Code provides for a stricter standard on union officers. Article 279 (formerly Article 264) (a) provides:
+>
+> x x x Any union officer who knowingly participates in an illegal strike and any worker or union officer who knowingly participates in the commission of illegal acts during a strike may be declared to have lost his employment status: Provided, That mere participation of a worker in a lawful strike shall not constitute sufficient ground for termination of his employment, even if a replacement had been hired by the employer during such lawful strike."
+
+> "The above-cited Art. 264 of the Code presents a substantial distinction of the consequences of an illegal strike between union officers and mere members of the union. For union officers, knowingly participating in an illegal strike is a valid ground for termination of their employment. But for union members who participated in a strike, their employment may be terminated only if they committed prohibited and illegal acts during the strike and there is substantial evidence or proof of their participation, i.e., that they are clearly identified to have committed such prohibited and illegal acts."
+
+> "Thus, for union members, what is required is that they knowing participated in the commission of illegal acts during the strike for there to be sufficient ground for termination of employment. For union officers, however, it suffices that they knowingly participated in an illegal strike."
+
+> "It must be noted that Boncacas not only knowingly participated but was the one who principally organized two illegal strikes on February 16, 1996 and March 5, 1996. Thus, the dismissal of Boncacas and the other union officers after the illegal strike on February 16, 1996 as well as the March 5, 1996 strike was valid. However, as to the union members who did not participate in any prohibited act during the strikes, their dismissal was invalid."
+
+*On the "no backwages" rule for strikers:*
+
+> "Conformably with the long honored principle of a fair day's wage for a fair day's labor, employees dismissed for joining an illegal strike are not entitled to backwages for the period of the strike even if they are reinstated by virtue of their being merely members of the striking union who did not commit any illegal act during the strike."
+
+> "Jurisprudential law, however, recognizes several exceptions to the "no backwages rule," to wit: when the employees were illegally locked to thus compel them to stage a strike; when the employer is guilty of the grossest form of ULP; when the employer committed discrimination in the rehiring of strikers refusing to readmit those against whom there were pending criminal cases while admitting non-strikers who were also criminally charged in court; or when the workers who staged a voluntary ULP strike offered to return to work unconditionally but the employer refused to reinstate them."
+
+> "None of the exceptions mentioned above is existing in these cases and, as found by the Court, both strikes conducted by the union were illegal. Thus, the listed employees are not entitled to backwages despite the CA's order of reinstatement."
+
+*On separation pay in lieu of reinstatement:*
+
+> "As prayed for by Bigg's, considering that 23 years have passed since the dismissal of the union members on February 19, 1996, and bearing in mind Bigg's manifestation that they could no longer trust the striking employees especially as the company is in the food service industry, separation pay may be more appropriate in lieu of reinstatement."
+
+> "Reinstatement without backwages of striking members of respondent who did not commit illegal acts would thus suffice under the circumstances of the case. If reinstatement is no longer possible, given the lapse of considerable time from the occurrence of the strike, the award of separation pay of one (1) month salary for each year of service, in lieu of reinstatement, is in order."
+
+**Law and doctrines relied upon:**
+- **Art. 219 [212](o), Labor Code** (definition of a strike).
+- **Art. 278 [263](c), (d), (e), and (f), Labor Code** (notice of strike, cooling-off period, strike vote, 7-day waiting period).
+- **Art. 279 [264](a) and (e), Labor Code** (prohibited activities: officers' and workers' liability in illegal strikes; violence or obstruction during picketing).
+- **Art. 259 [248], Labor Code** (unfair labor practices of employers).
+- **Sec. 5, 6, 7, and 10, Rule XXII, Implementing Rules of Book V, as amended by D.O. 40-03 and 40-A-03** (grounds for strike; who may declare; notice; strike vote).
+- ***Lapanday Workers Union v. NLRC*, 318 Phil. 114 (1995)**; ***CCBPI Postmix Workers Union v. NLRC*, 359 Phil. 741 (1998)**; ***Pilipino Telephone Corp. v. Pilipino Telephone Employees Association*, 552 Phil. 432 (2007)** (union busting).
+- ***Magdala Multipurpose & Livelihood Cooperative v. Kilusang Manggagawa ng LGS*, 675 Phil. 861 (2011)**.
+- ***Escario v. NLRC*, 645 Phil. 503 (2010)**; ***Philippine Diamond Hotel & Resort, Inc. v. Manila Diamond Hotel Employees Union*, 526 Phil. 679 (2006)**.
+- ***Municipality of Orion v. Pereyra*, 50 Phil. 679 (1927)** (effect of an appeal on non-appealing parties).
+- ***Nacar v. Gallery Frames*, 716 Phil. 267 (2013)** (legal interest).
+- **Substantial evidence** (*Valencia v. Classique Vinyl Products Corp.*, 804 Phil. 492 (2017)).
+
+## Ratio Decidendi
+**Feb. 16 strike.** A strike is valid only if it is grounded on a bargaining deadlock or unfair labor practice. Because the Union was not the certified bargaining agent, it could strike only on unfair labor practice grounds, and it had to observe the notice, cooling-off period, strike vote, and 7-day waiting period. Several Bigg's witnesses attested that the members refused to work, which was substantial evidence of a sit-down strike. The Union gave no notice, held no strike vote, and filed a Notice of Strike the same day, which could not cure the defect, since the cooling-off period exists so the parties can negotiate to avert the strike.
+
+The CA's finding of unfair labor practice and union busting was rejected. The Union presented no substantial evidence that members were dismissed or threatened with dismissal for their membership before the strike. Without that proof, it could not invoke the exception that excuses the cooling-off period, and the strike was illegal.
+
+**Mar. 5 strike.** Although the Union followed the procedural requirements, it committed acts of violence and obstruction prohibited by Art. 279(e), so the strike was illegal.
+
+**Dismissals.** Union officers who knowingly participate in an illegal strike may be dismissed, while members may be dismissed only for knowingly committing illegal acts during the strike, which must be proven by substantial evidence. Boncacas, as president, principally organized both illegal strikes, and his dismissal was valid. The members who did not commit prohibited acts could not be dismissed.
+
+**Relief.** The no-backwages rule applies to strikers, and none of its exceptions was present. After 23 years and with loss of trust in a food service company, separation pay in lieu of reinstatement was proper. Menandro Ramos and Sheila Raymundo, who were omitted from the Labor Arbiter's dispositive portion without any finding of illegal acts, were added to the award. Others who were not parties to the SC petition could not be included.
+
+## Concerted Activities, Strikes, Lockouts, and Picketing: Controlling Principles
+These are drawn from the quoted passages above and the Court's discussion.
+1. **Strike defined.** A temporary stoppage of work by the concerted action of employees as a result of an industrial or labor dispute (Art. 219(o)).
+2. **Valid grounds.** Only a bargaining deadlock or unfair labor practice.
+3. **Who may strike.** The certified or duly recognized bargaining representative for a bargaining deadlock or unfair labor practice. In the absence of a bargaining agent, any legitimate labor organization may strike on unfair labor practice grounds only.
+4. **Procedural requirements.**
+   - A notice of strike filed with the NCMB with a copy furnished to the employer.
+   - A cooling-off period: 30 days for bargaining deadlocks, 15 days for unfair labor practice.
+   - A strike vote by secret ballot, approved by a majority of the bargaining unit, with 24 hours' notice to the NCMB.
+   - Submission of the results to the NCMB at least 7 days before the strike.
+5. **Cooling-off period is mandatory.** Filing the notice on the day of the strike cannot cure the violation. The period is for genuine efforts to settle the dispute.
+6. **Union busting exception.** It requires the dismissal of union officers duly elected under the union constitution and by-laws, and that the union's existence be threatened. If proven, the 15-day cooling-off period does not apply. Mere allegations are not enough.
+7. **Illegal means.** A strike that is procedurally valid may still be illegal if marked by violence, coercion, intimidation, or obstruction of ingress and egress (Art. 279(e)). The same rule applies to picketing.
+8. **Liability of officers and members.**
+   - Union officers: knowing participation in an illegal strike is enough for dismissal.
+   - Members: dismissal requires knowing participation in the commission of illegal acts, proven by substantial evidence.
+   - Mere participation in a lawful strike is never a ground for dismissal.
+9. **Backwages.** Strikers who are dismissed for joining an illegal strike and later reinstated are not entitled to backwages, except in the recognized exceptions, such as illegal lockout, grossest form of unfair labor practice, discrimination in rehiring, or an unconditional offer to return to work in a voluntary ULP strike that was legal.
+10. **Separation pay.** The Court awards it in lieu of reinstatement when reinstatement is no longer feasible, including strained relations and the lapse of time.
+11. **Evidence.** Substantial evidence is the quantum of proof. Consistent, corroborated sworn declarations suffice.
+12. **Parties.** A judgment applies only to parties who appeal, absent a rule to the contrary. Non-appealing members could not benefit.
+13. **Compulsory arbitration.** Under the Rules cited, no strike may be declared after the Secretary assumes jurisdiction or after certification of the dispute to compulsory or voluntary arbitration. The parties here agreed to compulsory arbitration, which ended the March 5 strike.
+14. **Lockouts.** The Court did not discuss lockouts.
+
+## Fallo
+> "WHEREFORE, premises considered, the petitions in G.R. Nos. 200487 & 200636 are PARTIALLY GRANTED. The Court further RESOLVES to MODIFY the assailed Decision dated June 10, 2011 and Amended Decision dated January 20, 2012 of the Court of Appeals (CA) in CA-G.R. SP No. 78149, accordingly:
+>
+> - DECLARE the strike of February 16, 1996 illegal;
+> - DELETE the award of backwages;
+> - GRANT separation pay in lieu of reinstatement at the rate of one (1) month pay for every year of service from the time of dismissal on February 19, 1996 until the finality of this Decision;
+> - INCLUDE MENANDRO RAMOS and SHEILA RAYMUNDO in the award. The complete list of employees ENTITLED to the award follows: Alfredo Odiamar, Jr., Albert Tinasas, Allan Dy, Araceli Enriquez, Arlene Comia, Charvie Neo, Dante Bayta, Glen Rebusi, Jun Ladaban, Ma. Rebecca San Jose, Michael Mapa, Pura Sabater, Rachelle Mea, Richard Sabater, Thelma Divina, Wilheim Jardenario, Menandro Ramos, Sheila Raymundo - The monetary award shall earn legal interest of 12% per annum from February 19, 1996 until June 30, 2013. From July 1, 2013 until full satisfaction of the award, the interest rate shall be at 6%.
+> - REMAND THE CASE TO THE LABOR ARBITER FOR EXECUTION OF THE AWARD AND COMPUTATION OF SEPARATION PAY.
+>
+> SO ORDERED."
+
+*Notes: the decision cites Arts. 212, 248, 263, and 264 under their old numbers, now Arts. 219, 259, 278, and 279. The D.O. 40-03 provisions have since been amended by later DOLE issuances, so check the current rules on notice, cooling-off, and strike vote before citing. The names in the fallo list appear in a jumbled layout in the E-Library text, so I reproduced them in order. The quotations are from the SC E-Library text, with footnote markers removed. Please verify them against the official reporter (848 Phil. 478) before citing.*
