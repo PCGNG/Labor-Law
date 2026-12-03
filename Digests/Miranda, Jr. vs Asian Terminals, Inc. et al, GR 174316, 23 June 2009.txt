@@ -2,13 +2,13 @@
 G.R. No. 174316, June 23, 2009
 First Division, Carpio, *J.*
 
-**Facts**
+Facts
 Teodorico Miranda, Jr. was employed as Checker I by Asian Terminals, Inc. (ATI) and was a member of its certified bargaining union. Pursuant to the Collective Bargaining Agreement (CBA) between ATI and the union, the union appointed Shop Stewards to represent both the union and the company in resolving frontline grievances. Miranda, Jr. was appointed Shop Steward by the union leadership and received a special allowance. Subsequently, due to reports of union absenteeism and loss of confidence, the union president unilaterally revoked Miranda, Jr.’s appointment as Shop Steward and requested ATI to revert him to his original position of Checker I. ATI complied and reassigned Miranda, Jr. back to Checker I operations. Miranda, Jr. filed a complaint for illegal demotion and unfair labor practice against ATI before the Labor Arbiter (LA), and simultaneously initiated an intra-union dispute before the Med-Arbiter challenging the validity of his removal as Shop Steward. In the intra-union case, the Med-Arbiter and the Secretary of Labor ruled that the recall was invalid because, under the union constitution, only the Union Board could remove a Shop Steward. Meanwhile, during the pendency of the LA proceedings, Miranda, Jr. accepted separation pay from ATI and executed a comprehensive Release and Quitclaim. The Court of Appeals (CA) dismissed the consolidated petitions for being moot and academic. Miranda, Jr. elevated the case to the Supreme Court (SC).
 
-**Issue**
+Issue
 Does the Med-Arbiter or the Labor Arbiter have original and exclusive jurisdiction over a dispute concerning the validity of the removal or recall of an appointed Union Shop Steward?
 
-**Held**
+Ruling
 The Med-Arbiter and the Bureau of Labor Relations (BLR) have original and exclusive jurisdiction over disputes concerning the appointment and recall of a Union Shop Steward, as it constitutes an intra-union conflict involving the right to self-organization and internal union governance; furthermore, the employee's voluntary execution of a Release and Quitclaim renders any claim to reinstatement moot and academic.
 
 *Verbatim Legal Basis:*
@@ -19,10 +19,10 @@ The Med-Arbiter and the Bureau of Labor Relations (BLR) have original and exclus
 > 
 > 
 
-**Ratio Decidendi**
+Ratio
 A shop steward is a union representative appointed in a shop or plant charged with adjusting worker grievances with management. In exercising their constitutional and statutory right to self-organization, labor organizations possess internal autonomy to select, appoint, and recall their own union officers and representatives in accordance with their union constitution and by-laws. Consequently, a controversy questioning whether a union president had the authority under union by-laws to unilaterally recall a shop steward is strictly an intra-union dispute—one arising within the union and involving its internal administration—which falls within the original and exclusive jurisdiction of the Med-Arbiter and the Bureau of Labor Relations under Article 232 [formerly Article 226] of the Labor Code, rather than the Labor Arbiter. ATI’s act of reverting Miranda, Jr. to his regular Checker I post was merely a ministerial compliance with the union leadership's formal recall and did not constitute an unfair labor practice or illegal demotion. Finally, when Miranda, Jr. subsequently entered into an amicable settlement with ATI, accepted his separation benefits, and executed a valid Release and Quitclaim, his employment relationship was severed and any claim for reinstatement to the shop steward post was rendered moot and academic.
 
-**Fallo**
+Fallo
 **WHEREFORE**, the petition is **DENIED**. The Amended Decision dated July 27, 2005 and the Resolution dated August 22, 2006 of the Court of Appeals in CA-G.R. SP Nos. 64627 and 64639 dismissing the petitions for being **MOOT AND ACADEMIC** are **AFFIRMED**.
 
 **SO ORDERED.**
