@@ -1,0 +1,135 @@
+# Samahan ng Manggagawa sa Hanjin Shipyard v. Bureau of Labor Relations (G.R. No. 211145, 14 October 2015)
+
+*Note: this case matches your topic squarely (771 Phil. 365, Second Division, penned by Justice Mendoza). The decision cites the Labor Code under its old numbers and gives the new ones in parentheses. Your requirement line repeats the topic, so the principles section below sets out what the case teaches on the right to self-organization.*
+
+## Facts
+Samahan, a group of workers at the Hanjin shipyard in Subic, applied to the DOLE for registration as a workers' association under Art. 243 (now Art. 249) of the Labor Code. Its application listed 120 members and attached its Constitution and By-laws. The preamble began with the words "KAMI, ang mga Manggagawa sa HANJIN Shipyard" ("We, the workers of Hanjin Shipyard"). The DOLE regional office issued the certificate of registration.
+
+Hanjin petitioned to cancel the registration. It argued that:
+- only ambulant, intermittent, itinerant, rural, or self-employed workers and those without definite employers may form a workers' association,
+- about one-third of Samahan's members had definite employers, and
+- Samahan misrepresented in its application that all of its members qualified, and its use of "Hanjin Shipyard" prejudiced the company's goodwill.
+
+Only 57 of the 120 members actually worked for Hanjin. Samahan answered that "Hanjin Shipyard" referred to the common workplace and that the other 63 members had worked at Hanjin.
+
+The DOLE Regional Director cancelled the registration, holding that the preamble admitted all members were Hanjin employees and that those with a definite employer should have formed a union. The BLR reversed and held that the law grants all workers the right to self-organization, including forming a workers' association for mutual aid and protection, and that there was no misrepresentation. On reconsideration, it directed Samahan to drop "Hanjin Shipyard" from its name. The CA reinstated the cancellation of the registration. Samahan elevated the case to the SC.
+
+## Issues
+1. Can workers with a definite employer form a workers' association for mutual aid and protection, or must they form a union for collective bargaining?
+2. Did Samahan commit a misrepresentation warranting cancellation of its certificate of registration?
+3. Does the directive to remove "Hanjin Shipyard" from its name infringe on Samahan's right to self-organization?
+
+## Ruling
+1. **Yes.** The choice between a union and a workers' association belongs to the workers, whether or not they have a definite employer.
+2. **No.** There was no deliberate or malicious misrepresentation relating to the adoption of its by-laws or the election of officers.
+3. **No.** Samahan must drop "Hanjin Shipyard" from its name, which does not abridge its right to self-organization.
+
+**Legal basis (verbatim):**
+
+*On the scope of the right to self-organization:*
+
+> "More often than not, the right to self-organization connotes unionism. Workers, however, can also form and join a workers' association as well as labor-management councils (LMC). Expressed in the highest law of the land is the right of all workers to self-organization. Section 3, Article XIII of the 1987 Constitution states:
+>
+> Section 3. The State shall afford full protection to labor, local and overseas, organized and unorganized, and promote full employment and equality of employment opportunities for all. It shall guarantee the rights of all workers to self-organization, collective bargaining and negotiations, and peaceful concerted activities, including the right to strike in accordance with law. xxx
+>
+> And Section 8, Article III of the 1987 Constitution also states:
+>
+> Section 8. The right of the people, including those employed in the public and private sectors, to form unions, associations, or societies for purposes not contrary to law shall not be abridged."
+
+*On Art. 3 and the Labor Code (Art. 246, now 252):*
+
+> "As Article 246 (now 252) of the Labor Code provides, the right to self-organization includes the right to form, join or assist labor organizations for the purpose of collective bargaining through representatives of their own choosing and to engage in lawful concerted activities for the same purpose for their mutual aid and protection."
+
+*On the two notions of the right:*
+
+> "The right to form a union or association or to self-organization comprehends two notions, to wit: (a) the liberty or freedom, that is, the absence of restraint which guarantees that the employee may act for himself without being prevented by law; and (b) the power, by virtue of which an employee may, as he pleases, join or refrain from joining an association."
+
+*On labor organization, union, and workers' association:*
+
+> "A union refers to any labor organization in the private sector organized for collective bargaining and for other legitimate purpose, while a workers' association is an organization of workers formed for the mutual aid and protection of its members or for any legitimate purpose other than collective bargaining."
+
+> "Many associations or groups of employees, or even combinations of only several persons, may qualify as a labor organization yet fall short of constituting a labor union. While every labor union is a labor organization, not every labor organization is a labor union. The difference is one of organization, composition and operation."
+
+> "In contrast, the existence of employer-employee relationship is not mandatory in the formation of workers' association. What the law simply requires is that the members of the workers' association, at the very least, share the same interest. The very definition of a workers' association speaks of "mutual aid and protection.""
+
+*On the choice belonging to the workers:*
+
+> "In the case at bench, the Court cannot sanction the opinion of the CA that Samahan should have formed a union for purposes of collective bargaining instead of a workers' association because the choice belonged to it. The right to form or join a labor organization necessarily includes the right to refuse or refrain from exercising the said right. It is self-evident that just as no one should be denied the exercise of a right granted by law, so also, no one should be compelled to exercise such a conferred right. Also inherent in the right to self-organization is the right to choose whether to form a union for purposes of collective bargaining or a workers' association for purposes of providing mutual aid and protection."
+
+> "The right to self-organization, however, is subject to certain limitations as provided by law. For instance, the Labor Code specifically disallows managerial employees from joining, assisting or forming any labor union. Meanwhile, supervisory employees, while eligible for membership in labor organizations, are proscribed from joining the collective bargaining unit of the rank and file employees."
+
+> "Hanjin posits that the members of Samahan have definite employers, hence, they should have formed a union instead of a workers' association. The Court disagrees. There is no provision in the Labor Code that states that employees with definite employers may form, join or assist unions only."
+
+*On Art. 243 and D.O. 40-03:*
+
+> "Article 243. Coverage and employees' right to self-organization. All persons employed in commercial, industrial and agricultural enterprises and in religious, charitable, medical, or educational institutions, whether operating for profit or not, shall have the right to self-organization and to form, join, or assist labor organizations of their own choosing for purposes of collective bargaining. Ambulant, intermittent and itinerant workers, self-employed people, rural workers and those without any definite employers may form labor organizations for their mutual aid and protection."
+
+> "Clearly, there is nothing in the foregoing implementing rules which provides that workers, with definite employers, cannot form or join a workers' association for mutual aid and protection. Section 2 thereof even broadens the coverage of workers who can form or join a workers' association. Thus, the Court agrees with Samahan's argument that the right to form a workers' association is not exclusive to ambulant, intermittent and itinerant workers. The option to form or join a union or a workers' association lies with the workers themselves, and whether they have definite employers or not."
+
+*On misrepresentation as a ground for cancellation:*
+
+> "Misrepresentation, as a ground for the cancellation of registration of a labor organization, is committed "in connection with the adoption, or ratification of the constitution and by-laws or amendments thereto, the minutes of ratification, the list of members who took part in the ratification of the constitution and by-laws or amendments thereto, and those in connection with the election of officers, minutes of the election of officers, and the list of voters, xxx.""
+
+> "Based on the foregoing, the Court concludes that misrepresentation, to be a ground for the cancellation of the certificate of registration, must be done maliciously and deliberately. Further, the mistakes appearing in the application or attachments must be grave or refer to significant matters. The details as to how the alleged fraud was committed must also be indubitably shown."
+
+> "The records of this case reveal no deliberate or malicious intent to commit misrepresentation on the part of Samahan. The use of such words "KAMI, ang mga Manggagawa sa HANJIN Shipyard" in the preamble of the constitution and by-laws did not constitute misrepresentation so as to warrant the cancellation of Samahan's certificate of registration. Hanjin failed to indicate how this phrase constitutes a malicious and deliberate misrepresentation. Neither was there any showing that the alleged misrepresentation was serious in character. Misrepresentation is a devious charge that cannot simply be entertained by mere surmises and conjectures."
+
+*On the use of "Hanjin Shipyard" in the name:*
+
+> "As there is no provision under our labor laws which speak of the use of name by a workers' association, the Court refers to the Corporation Code, which governs the names of juridical persons. Section 18 thereof provides:
+>
+> No corporate name may be allowed by the Securities and Exchange Commission if the proposed name is identical or deceptively or confusingly similar to that of any existing corporation or to any other name already protected by law or is patently deceptive, confusing or contrary to existing laws. When a change in the corporate name is approved, the Commission shall issue an amended certificate of incorporation under the amended name."
+
+> "For the same reason, it would be misleading for the members of Samahan to use "Hanjin Shipyard" in its name as it could give the wrong impression that all of its members are employed by Hanjin."
+
+> "Further, Section 9, Rule IV of D.O. No. 40-03, Series of 2003 explicitly states:
+>
+> The change of name of a labor organization shall not affect its legal personality. All the rights and obligations of a labor organization under its old name shall continue to be exercised by the labor organization under its new name.
+>
+> Thus, in the directive of the BLR removing the words "Hanjin Shipyard," no abridgement of Samahan's right to self-organization was committed."
+
+**Law and doctrines relied upon:**
+- **Sec. 3, Art. XIII, 1987 Constitution** (rights of all workers to self-organization, collective bargaining, and peaceful concerted activities).
+- **Sec. 8, Art. III, 1987 Constitution** (right to form unions, associations, or societies for purposes not contrary to law).
+- **Art. 3 [declaration of basic policy], Labor Code.**
+- **Art. 243 [now Art. 249], Labor Code** (coverage and employees' right to self-organization; mutual aid and protection).
+- **Art. 246 [now Art. 252], Labor Code** (the right to self-organization).
+- **Art. 218(g) [now Art. 219(g)], Labor Code** (definition of labor organization).
+- **Art. 255 [now Art. 261], Labor Code** (workers' participation in policy and decision-making through labor-management councils).
+- **Rule II, Secs. 1 and 2, D.O. No. 40-03, Series of 2003** (coverage of the right to self-organization); **Rule XIV, Sec. 3** (misrepresentation); **Rule IV, Sec. 9** (change of name).
+- **Sec. 1(zz) and (ccc), Omnibus Rules Implementing the Labor Code** (definitions of union and workers' association).
+- **Sec. 18, Corporation Code** (corporate names).
+- ***Knitjoy Manufacturing, Inc. v. Ferrer-Calleja*, 214 SCRA 174 (1992)**; ***Reyes v. Trajano*, 209 Phil. 484 (1992)**; ***Arizala v. CA*, 267 Phil. 615 (1990)**.
+- ***Takata Corp. v. BLR*, G.R. No. 196276 (4 June 2014)**; ***S.S. Ventures International v. S.S. Ventures Labor Union*, 581 Phil. 405 (2008)**.
+- ***Lyceum of the Philippines v. CA*, 219 SCRA 610 (1993)** (policy behind the corporate name rule).
+
+## Ratio Decidendi
+**On who may form a workers' association.** The right to self-organization is guaranteed by the Constitution to all workers and is not limited to unionism or collective bargaining. A union is one kind of labor organization, and a workers' association, formed for mutual aid and protection, is another. A union requires an employer-employee relationship, because it exists to bargain collectively, but a workers' association requires only that its members share a common interest. Art. 243's second sentence says that ambulant, intermittent, itinerant, self-employed, and rural workers and those without a definite employer may form such organizations for mutual aid and protection, but it does not make that the exclusive class. The implementing rules, D.O. 40-03, extend the right further. Hence workers with a definite employer may choose to form a workers' association, and the choice is theirs, since the right to organize includes the right to refrain from forming a union.
+
+**On misrepresentation.** It is a ground for cancellation only if it is deliberate, malicious, grave, and connected to the adoption or ratification of the by-laws or the election of officers, and it must be shown in detail. The preamble's use of "Hanjin Shipyard" did not meet this standard. It most plausibly described the workplace, and even if all members were not Hanjin employees, that would not relate to the ratification of the by-laws or the election of officers.
+
+**On the name.** Labor law has no rule on the name of a workers' association, so the Corporation Code applies by analogy. Using "Hanjin Shipyard" could mislead the public into thinking that all members are Hanjin employees. Dropping it does not impair Samahan's right to organize, because a change of name does not affect the legal personality or the rights and obligations of a labor organization.
+
+## Right to Self-Organization: Controlling Principles
+These are drawn from the quoted passages above.
+1. **Constitutional and statutory basis.** Sec. 3, Art. XIII and Sec. 8, Art. III of the 1987 Constitution, Art. 3 of the Labor Code, and Art. 252 (formerly 246).
+2. **Two notions.** The liberty to act without legal restraint, and the power to join or refrain from joining an association.
+3. **Not limited to unionism.** Workers may also form workers' associations and labor-management councils.
+4. **Labor organization, union, and workers' association.**
+   - A labor organization is any union or association of employees that exists in whole or in part to bargain collectively or to deal with employers on terms and conditions of employment.
+   - A union is organized for collective bargaining and other legitimate purposes.
+   - A workers' association is for mutual aid and protection or other legitimate purposes other than collective bargaining.
+5. **Employer-employee relationship.** It is essential to a union and a labor-management council, but not to a workers' association, which requires only a shared interest.
+6. **Choice belongs to the workers.** Workers, including those with definite employers, may choose between a union and a workers' association. Art. 243's second sentence is not exclusive.
+7. **Limitations.** Managerial employees may not form, join, or assist any labor union. Supervisory employees may not join the rank-and-file bargaining unit. Government employees have the right to organize but not to bargain collectively.
+8. **Representation.** Only legitimate or registered unions may represent their members in collective bargaining. Workers' associations may represent their members for other purposes.
+9. **Cancellation of registration.** Misrepresentation, to be a ground, must be deliberate and malicious, grave in character, related to the adoption or ratification of the by-laws or the election of officers, and proven in detail.
+10. **Name.** The Corporation Code rule against deceptive or confusing names applies, and a name change does not infringe on the right to self-organization or affect legal personality.
+11. **Venue and compulsory arbitration.** Not discussed. The SC treated the BLR's resolution, as modified, as the controlling ruling.
+
+## Fallo
+> "WHEREFORE, the petition is PARTIALLY GRANTED. The July 4, 2013 Decision and the January 28, 2014 Resolution of the Court of Appeals are hereby REVERSED and SET ASIDE. The September 6, 2010 Resolution of the Bureau of Labor Relations, as modified by its November 28, 2011 Resolution, is REINSTATED.
+>
+> SO ORDERED."
+
+*Notes: the Labor Code articles cited in the decision have since been renumbered (Art. 243 is now Art. 249, Art. 246 is now Art. 252, and Art. 255 is now Art. 261). D.O. 40-03 has also been superseded by later DOLE issuances (such as D.O. 40-I-2015), and Sec. 18 of the Corporation Code is now Sec. 18 of the Revised Corporation Code (R.A. 11232). Check current rules before citing them. The quotations are from the SC E-Library text (771 Phil. 365), with footnote markers removed and some ellipses. Please verify them against the official reporter before citing.*
