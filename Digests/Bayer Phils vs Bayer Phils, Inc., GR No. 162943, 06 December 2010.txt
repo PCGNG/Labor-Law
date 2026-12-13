@@ -1,0 +1,124 @@
+**Employees Union of Bayer Philippines, FFW v. Bayer Philippines, Inc., et al.**
+G.R. No. 162943, 6 December 2010, Third Division, Villarama, Jr., J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Unfair Labor Practices)
+
+**Note:** Your caption read "Bayer Phils vs Bayer Phils, Inc." The case is *Employees Union of Bayer Philippines, FFW v. Bayer Philippines, Inc.*, and the decision at that G.R. number and date matches your description. I worked from the SC E-Library text.
+
+---
+
+## FACTS
+
+EUBP, an affiliate of the FFW, was the exclusive bargaining agent of Bayer's rank-and-file employees. A bargaining deadlock in 1997 led to a strike, and the DOLE Secretary assumed jurisdiction. He issued an arbitral award ordering EUBP and Bayer to execute a CBA effective until December 2001, and the CBA was registered with DOLE.
+
+About six months later, Remigio and her group (147 of 257 members) resolved to disaffiliate from FFW, rename the union REUBP, adopt a new constitution, and replace the officers. Both groups demanded recognition by Bayer and the remittance of union dues. Bayer decided not to deal with either group and placed the union dues in a trust account.
+
+EUBP filed a ULP complaint for non-remittance of dues. While that case was pending, Bayer turned over the collected union dues of P254,857.15 to REUBP's treasurer. It also ignored EUBP's repeated requests for a grievance conference. EUBP asked for renegotiation of the last two years of the existing CBA, but Bayer negotiated instead with REUBP. Bayer and REUBP signed a new CBA during the term of the EUBP CBA, and the bargaining unit later ratified it.
+
+EUBP filed a second ULP complaint against Bayer's officers and the Remigio group. It alleged organizing a company union, gross violation of the CBA, and violation of the duty to bargain. The BLR, in a separate case, ordered Bayer to respect EUBP's officers, but Bayer had already signed the new CBA.
+
+The LA and NLRC dismissed the ULP complaint as an intra-union dispute outside their jurisdiction. The CA affirmed, and EUBP went to the SC.
+
+---
+
+## ISSUES
+
+1. Does an employer commit ULP when it negotiates and signs a new CBA with a splinter group despite its valid, existing CBA with the duly certified exclusive bargaining agent?
+2. Is a ULP complaint against the employer for such acts an intra-union dispute outside the jurisdiction of the NLRC?
+3. Must a CBA violation be both "gross" and a violation of the economic provisions to constitute ULP?
+
+---
+
+## RULING
+
+The SC partly granted the petition. It held Bayer and its officers liable for ULP, and it dismissed the complaint against Remigio and Villareal for lack of jurisdiction.
+
+The Court cited:
+- **Art. 253** of the Labor Code (duty to bargain collectively when a CBA exists);
+- **Art. 248(d) and (i)** (ULP acts) and **Art. 261** (gross violations);
+- **Art. 226**; and
+- **DOLE Department Order No. 40-03, Rule XI** (intra-union disputes).
+
+---
+
+## RATIO DECIDENDI
+
+**1. The employer's dispute with the union is not an intra-union dispute.**
+
+> "It is clear from the foregoing that the issues raised by petitioners do not fall under any of the aforementioned circumstances constituting an intra-union dispute. More importantly, the petitioners do not seek a determination of whether it is the Facundo group (EUBP) or the Remigio group (REUBP) which is the true set of union officers. Instead, the issue raised pertained only to the validity of the acts of management in light of the fact that it still has an existing CBA with EUBP. Thus as to Bayer, Lonishen and Amistoso the question was whether they were liable for unfair labor practice, which issue was within the jurisdiction of the NLRC. The dismissal of the second ULP complaint was therefore erroneous."
+
+The claim against the splinter group was different:
+
+> "Petitioners' ULP complaint cannot prosper as against respondents Remigio and Villareal because the issue, as against them, essentially involves an intra-union dispute based on Section 1 (n) of DOLE Department Order No. 40-03. To rule on the validity or illegality of their acts, the Labor Arbiter and the NLRC will necessarily touch on the issues respecting the propriety of their disaffiliation and the legality of the establishment of REUBP - issues that are outside the scope of their jurisdiction."
+
+**2. An employer cannot unilaterally abandon its CBA and deal with another group.**
+
+> "It must be remembered that a CBA is entered into in order to foster stability and mutual cooperation between labor and capital. An employer should not be allowed to rescind unilaterally its CBA with the duly certified bargaining agent it had previously contracted with, and decide to bargain anew with a different group if there is no legitimate reason for doing so and without first following the proper procedure. If such behavior would be tolerated, bargaining and negotiations between the employer and the union will never be truthful and meaningful, and no CBA forged after arduous negotiations will ever be honored or be relied upon."
+
+The Court reproduced Art. 253:
+
+> "ART. 253. Duty to bargain collectively when there exists a collective bargaining agreement. - Where there is a collective bargaining agreement, the duty to bargain collectively shall also mean that neither party shall terminate or modify such agreement during its lifetime. However, either party can serve a written notice to terminate or modify the agreement at least sixty (60) days prior to its expiration date. It shall be the duty of both parties to keep the status quo and to continue in full force and effect the terms and conditions of the existing agreement during the 60-day period and/or until a new agreement is reached by the parties."
+
+**3. The CBA is the law between the parties, and its gross violation is ULP.**
+
+> "This is the reason why it is axiomatic in labor relations that a CBA entered into by a legitimate labor organization that has been duly certified as the exclusive bargaining representative and the employer becomes the law between them. […] Thus, when a valid and binding CBA had been entered into by the workers and the employer, the latter is behooved to observe the terms and conditions thereof bearing on union dues and representation. If the employer grossly violates its CBA with the duly recognized union, the former may be held administratively and criminally liable for unfair labor practice."
+
+The Court's footnotes reproduce the relevant ULP provisions:
+
+> "(d) To initiate, dominate, assist or otherwise interfere with the formation or administration of any labor organization, including the giving of financial or other support to it or its organizers or supporters;"
+
+> "(i) To violate a collective bargaining agreement."
+
+> "[…] violations of a Collective Bargaining Agreement, except those which are gross in character, shall no longer be treated as unfair labor practice and shall be resolved as grievances under the Collective Bargaining Agreement. For purposes of this article, gross violations of a Collective Bargaining Agreement shall mean flagrant and/or malicious refusal to comply with the economic provisions of such agreement."
+
+**4. Some violations are gross per se.**
+
+> "Indeed, in Silva v. National Labor Relations Commission, we explained the correlations of Article 248 (1) and Article 261 of the Labor Code to mean that for a ULP case to be cognizable by the Labor Arbiter, and for the NLRC to exercise appellate jurisdiction thereon, the allegations in the complaint must show prima facie the concurrence of two things, namely: (1) gross violation of the CBA; and (2) the violation pertains to the economic provisions of the CBA."
+
+> "This pronouncement in Silva, however, should not be construed to apply to violations of the CBA which can be considered as gross violations per se, such as utter disregard of the very existence of the CBA itself, similar to what happened in this case. When an employer proceeds to negotiate with a splinter union despite the existence of its valid CBA with the duly certified and exclusive bargaining agent, the former indubitably abandons its recognition of the latter and terminates the entire CBA."
+
+**5. No good faith; anti-union animus.**
+
+> "Respondents cannot claim good faith to justify their acts. They knew that Facundo's group represented the duly-elected officers of EUBP. Moreover, they were cognizant of the fact that even the DOLE Secretary himself had recognized the legitimacy of EUBP's mandate by rendering an arbitral award ordering the signing of the 1997-2001 CBA between Bayer and EUBP. Respondents were likewise well-aware of the pendency of the intra-union dispute case, yet they still proceeded to turn over the collected union dues to REUBP and to effusively deal with Remigio. The totality of respondents' conduct, therefore, reeks with anti-EUBP animus."
+
+**6. The case is not moot.**
+
+> "[A] legitimate labor organization cannot be construed to have abandoned its pending claim against the management/employer by returning to the negotiating table to fulfill its duty to represent the interest of its members, except when the pending claim has been expressly waived or compromised in its subsequent negotiations with the management."
+
+**7. Damages.**
+
+> "Nevertheless, we find it in order to award (1) nominal damages in the amount of P250,000.00 on the basis of our ruling in De La Salle University v. De La Salle University Employees Association (DLSUEA-NAFTEU) and Article 2221, and (2) attorney's fees equivalent to 10% of the monetary award. The remittance to petitioners of the collected union dues previously turned over to Remigio and Villareal is likewise in order."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition for review on certiorari is PARTLY GRANTED. The Decision dated December 15, 2003 and the Resolution dated March 23, 2004 of the Court of Appeals in CA-G.R. SP No. 73813 are MODIFIED as follows:
+> 1) Respondents Bayer Phils., Dieter J. Lonishen and Asuncion Amistoso are found LIABLE for Unfair Labor Practice, and are hereby ORDERED to remit to petitioners the amount of P254,857.15 representing the collected union dues previously turned over to Avelina Remigio and Anastacia Villareal. They are likewise ORDERED to pay petitioners nominal damages in the amount of P250,000.00 and attorney's fees equivalent to 10% of the monetary award; and
+> 2) The complaint, as against respondents Remigio and Villareal. is DISMISSED due to the lack of jurisdiction of the Labor Arbiter and the NLRC, the complaint being in the nature of an intra-union dispute.
+> No pronouncement as to costs."
+
+---
+
+## UNFAIR LABOR PRACTICES
+
+**A. What the case establishes**
+
+1. **Dealing with a splinter group.** An employer commits ULP when it negotiates and signs a new CBA with a splinter group despite a valid CBA with the exclusive bargaining agent. This is a gross violation per se, because it disregards the very existence of the CBA.
+2. **Provisions engaged.** The Court applied Art. 248(d), on interference with the formation or administration of a labor organization, and Art. 248(i), on violating a CBA. It also relied on Art. 253, the duty to bargain when a CBA exists.
+3. **The Art. 261 limit does not apply here.** A ULP complaint for a CBA violation normally requires a gross violation of the economic provisions (*Silva*). That rule does not cover violations that are gross per se, such as ignoring the CBA's existence.
+4. **Anti-union animus.** Bayer knew who the lawful officers were, knew about the DOLE Secretary's arbitral award, and knew the intra-union case was pending. Its conduct showed anti-union animus.
+5. **Jurisdiction.** A ULP claim against the employer belongs to the NLRC even if an intra-union conflict is the backdrop. The claim against the splinter group's members is an intra-union dispute for the BLR.
+6. **ULP survives later renegotiation.** A union's return to the bargaining table does not waive a pending ULP claim unless it is expressly waived or compromised.
+7. **Remedies.** The Court awarded nominal damages, attorney's fees and the remittance of the dues. It denied moral and exemplary damages because a labor organization, as an artificial person, cannot suffer mental anguish.
+
+**B. Supplementary points (not discussed beyond the decision; verify against current sources)**
+
+- Art. 248 was later renumbered Art. 259 (the 2015 renumbering).
+- The Court's reference to administrative and criminal liability follows the Labor Code's general ULP provisions. The decision did not discuss how criminal prosecution is carried out.
+
+---
+
+**Bottom line:** An employer that abandons its CBA with the certified exclusive bargaining agent and deals with a splinter union commits a gross, per se violation of the CBA and ULP. The claim against the employer belongs to the NLRC. The claim against the splinter group's members is an intra-union dispute.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
