@@ -1,0 +1,107 @@
+**SLORD Development Corporation v. Noya**
+G.R. No. 232687, 4 February 2019, Second Division, Perlas-Bernabe, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Union Security Clauses)
+
+---
+
+## FACTS
+
+Noya was a welder at Slord. The CBA between Slord and NLM-Katipunan, the sole and exclusive bargaining agent of the rank-and-file employees, took effect in 2009 and ran until 15 April 2014. Its union security clause was a closed shop provision. It required employees to join and remain members of NLM-Katipunan. Upon the union's written demand, Slord was to dismiss any member who was expelled or who failed to maintain membership. The listed grounds included "organizing or joining another labor UNION."
+
+In December 2013, Noya asked several employees to sign a blank sheet of yellow paper to form a new union. NLM-Katipunan filed expulsion proceedings against him for disloyalty. On 9 February 2014, he organized a new union, BMSDC, and later registered it with the DOLE. Noya did not appear at the union hearings. NLM-Katipunan expelled him for disloyalty and demanded his dismissal from Slord under the union security clause. The union attached documents to its demand, including written statements and BMSDC's application for registration.
+
+Slord notified Noya of the union's decision and showed him the documents attached to the union's demand, and it then dismissed him. Noya sued for illegal dismissal and ULP. He argued that he organized BMSDC during the freedom period and so violated no CBA provision.
+
+The NLRC held that Noya's act was disloyalty but that Slord did not give him ample opportunity to defend himself through notices and a hearing, so it awarded P10,000 in nominal damages. The CA found the dismissal illegal for lack of sufficient evidence to support the expulsion and for lack of procedural due process. Slord went to the SC.
+
+---
+
+## ISSUES
+
+1. Was Noya validly dismissed under the closed shop clause of the CBA for organizing a rival union?
+2. Does the freedom period excuse a union member who organized a rival union, and does soliciting signatures amount to disloyalty?
+3. Must the employer observe procedural due process when it dismisses an employee under a union security clause?
+
+---
+
+## RULING
+
+The SC granted the petition. It reversed the CA and reinstated the NLRC decision, increasing the nominal damages to P30,000.
+
+The Court relied on:
+- **Art. 259(e)** (formerly 248(e)) of the Labor Code, on the union security clause;
+- the doctrine that dismissal under a union security clause is a just cause, with "parallel treatment" to the Labor Code's just causes;
+- *BPI v. BPI Employees Union-Davao Chapter*, on the validity of closed shop agreements;
+- *Tanduay Distillery Labor Union v. NLRC*, on rival union formation outside the freedom period; and
+- *Distribution & Control Products, Inc. v. Santos*, on procedural due process.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The legal basis of union security clauses.**
+
+> "Pertinent is Article 259 (formerly 248), paragraph (e) of the Labor Code, which states that '[n]othing in this Code or in any other law shall stop the parties from requiring membership in a recognized collective bargaining agent as a condition for employment, except those employees who are already members of another union at the time of the signing of the collective bargaining agreement. x x x' The stipulation in a CBA based on this provision of the Labor Code is commonly known as the 'union security clause.'"
+
+**2. Definition and forms of union security.**
+
+> "'Union security is a generic term which is applied to and comprehends 'closed shop,' 'union shop,' 'maintenance of membership' or any other form of agreement which imposes upon employees the obligation to acquire or retain union membership as a condition affecting employment. There is union shop when all new regular employees are required to join the union within a certain period for their continued employment. There is maintenance of membership shop when employees, who are union members as of the effective date of the agreement, or who thereafter become members, must maintain union membership as a condition for continued employment until they are promoted or transferred out of the bargaining unit, or the agreement is terminated. A closed shop, on the other hand, may be defined as an enterprise in which, by agreement between the employer and his employees or their representatives, no person may be employed in any or certain agreed departments of the enterprise unless he or she is, becomes, and, for the duration of the agreement, remains a member in good standing of a union entirely comprised of or of which the employees in interest are a part.'"
+
+**3. Policy and validity.**
+
+> "This is consistent with the State policy to promote unionism to enable workers to negotiate with management on an even playing field and with more persuasiveness than if they were to individually and separately bargain with the employer. Thus, the law has allowed stipulations for 'union shop' and 'closed shop' as means of encouraging workers to join and support the union of their choice in the protection of their rights and interest vis-a-vis the employer."
+
+> "When certain employees are obliged to join a particular union as a requisite for continued employment, as in the case of Union Security Clauses, this condition is a valid restriction of the freedom or right not to join any labor organization because it is in favor of unionism. This Court, on occasion, has even held that a union security clause in a CBA is not a restriction of the right of freedom of association guaranteed by the Constitution."
+
+**4. Dismissal under the clause is a just cause, treated in parallel with the Labor Code's just causes.**
+
+> "While not explicitly mentioned in the Labor Code, case law recognizes that dismissal from employment due to the enforcement of the union security clause in the CBA is another just cause for termination of employment. Similar to the enumerated just causes in the Labor Code, the violation of a union security clause amounts to a commission of a wrongful act or omission out of one's own volition; hence, it can be said that the dismissal process was initiated not by the employer but by the employee's indiscretion. Further, a stipulation in the CBA authorizing the dismissal of employees is of equal import as the statutory provisions on dismissal under the Labor Code, since a CBA is the law between the company and the union and compliance therewith is mandated by the express policy to give protection to labor; thus, there is parallel treatment between just causes and violation of the union security clause."
+
+**5. The three requisites.**
+
+> "To validly terminate the employment of an employee through the enforcement of the union security clause, the following requisites must concur: (1) the union security clause is applicable; (2) the union is requesting for the enforcement of the union security provision in the CBA; and (3) there is sufficient evidence to support the decision of the union to expel the employee from the union."
+
+**6. Application: sufficient evidence of disloyalty.**
+
+> "Notably, in contrast to the factual milieu of PICOP Resources, Incorporated v. Tañeca, which was relied upon by the CA, respondent, in this case, did not only solicit support in the formation of a new union but actually formed and organized a rival union, BMSDC, outside the freedom period."
+
+> "Similarly, in Tanduay Distillery Labor Union v. NLRC, the Court ruled that the organization by union members of a rival union outside the freedom period, without first terminating their membership in the union and without the knowledge of the officers of the latter union, is considered an act of disloyalty, for which the union members may be sanctioned. As an act of loyalty, a union may require its members not to affiliate with any other labor union and to consider its infringement as a reasonable cause for separation, pursuant to the union security clause in its CBA. Having ratified the CBA and being members of the union, union members owe fealty and are required under the union security clause to maintain their membership in good standing during the term thereof. This requirement ceases to be binding only during the sixty (60)-day freedom period immediately preceding the expiration of the CBA, which enjoys the principle of sanctity or inviolability of contracts guaranteed by the Constitution."
+
+**7. The employer must still observe procedural due process.**
+
+> "In Distribution & Control Products, Inc. v. Santos, the Court has explained that procedural due process consists of the twin requirements of notice and hearing. The employer must furnish the employee with two (2) written notices before the termination of employment can be effected: (1) the first apprises the employee of the particular acts or omissions for which his dismissal is sought; and (2) the second informs the employee of the employer's decision to dismiss him. The requirement of a hearing is complied with as long as there was an opportunity to be heard, and not necessarily that an actual hearing was conducted."
+
+> "It is settled that in cases involving dismissals for just cause but without observance of the twin requirements of notice and hearing, the validity of the dismissal shall be upheld, but the employer shall be ordered to pay nominal damages in the amount of P30,000.00."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED. The Decision dated January 25, 2017 and the Resolution dated July 7, 2017 of the Court of Appeals in CA-G.R. SP No. 138705 are hereby REVERSED and SET ASIDE. The Decision dated September 30, 2014 and the Resolution dated November 14, 2014 of the National Labor Relations Commission in NLRC LAC No. 09-002333-14 are REINSTATED with the MODIFICATION increasing the award of nominal damages to P30,000.00.
+> SO ORDERED."
+
+---
+
+## UNION SECURITY CLAUSES
+
+**A. What the case establishes**
+
+1. **Source and validity.** The clause rests on Art. 259(e) (formerly 248(e)). The Court upheld closed shop agreements as consistent with the policy of promoting unionism.
+2. **Forms.** A union security clause may be a closed shop, union shop or maintenance of membership clause. This CBA's clause was a closed shop.
+3. **Not a violation of freedom of association.** The Court held that such a clause is "a valid restriction of the freedom or right not to join any labor organization because it is in favor of unionism."
+4. **Just cause.** Dismissal under a union security clause is a just cause, treated in parallel with the Labor Code's enumerated just causes.
+5. **Three requisites.** The clause must apply, the union must request its enforcement, and there must be sufficient evidence supporting the union's decision to expel the employee.
+6. **Forming a rival union is disloyalty.** Actually forming or organizing a rival union outside the freedom period, without first terminating membership, is an act of disloyalty. Merely signing a letter supporting another union's petition for certification election, as in *PICOP*, is different.
+7. **Freedom period.** The obligation to remain a member ends only during the 60-day freedom period immediately before the CBA expires.
+8. **Procedural due process still applies.** The employer must give two written notices and an opportunity to be heard. Failure to do so does not invalidate the dismissal but requires nominal damages of P30,000.
+
+**B. Supplementary points (not discussed beyond the decision; verify against current sources)**
+
+- The exception in Art. 259(e), covering employees already members of another union when the CBA was signed, was not at issue here.
+
+---
+
+**Bottom line:** An employer may dismiss an employee on the union's request under a valid union security clause, if the clause applies, the union requests enforcement, and the expulsion is supported by sufficient evidence. Organizing a rival union outside the 60-day freedom period is such a ground, but the employer must still give the employee notice and a chance to be heard, or pay nominal damages.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
