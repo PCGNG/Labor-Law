@@ -1,0 +1,108 @@
+**Ergonomic Systems Philippines, Inc., et al. v. Enaje, et al.**
+G.R. No. 195163, 13 December 2017, Third Division, Martires, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Union Security Clauses)
+
+**Notes:** I could not see an attached .txt file, so I worked from the SC E-Library text. The correct caption is "Ergonomic Systems Philippines, Inc.," not "Ergonomics." The decision also covers an illegal strike, which is outside this topic. I mention it only where it explains the fallo.
+
+---
+
+## FACTS
+
+Enaje and the other respondents (the officers and members) belonged to a local union affiliated with a Federation (Workers Alliance Trade Unions–TUCP). The local union had no independent registration of its own, since it was a chartered local. It signed a five-year CBA with ESPI. The CBA recognized the local union, not the Federation, as the sole and exclusive bargaining agent. It also contained a union shop clause: employees had to maintain membership in "the UNION" as a condition of continued employment. Under Sec. 3, ESPI would terminate any employee "when so requested by the UNION" for reasons including resigning from the union, violating its constitution, joining another union adverse to it, or committing "acts which are inimical" to its interests.
+
+Before the CBA expired, the union officers secured independent registration of the local union with the DOLE. This was before the freedom period. The Federation charged the officers with disloyalty for attending another union's seminars using union leaves without its consent, and for initiating the disaffiliation. The Federation expelled them and demanded that ESPI terminate their employment under the union security clause.
+
+ESPI gave the officers 48 hours to explain, and it then dismissed them. The local union held noise barrages and slowdowns, and some members refused to submit production reports or abandoned work. ESPI dismissed them as well. The officers and members sued for illegal dismissal and ULP.
+
+The LA and the NLRC held that the Federation was a mere agent, so the disaffiliation did not violate the union security clause and the officers' dismissal was unwarranted. The CA affirmed with modification, and ESPI went to the SC.
+
+---
+
+## ISSUES
+
+1. May a federation invoke the union security clause in the CBA between the employer and the local union to demand the dismissal of the local union's officers who initiated disaffiliation from it?
+2. Does a local union's disaffiliation from its federation, by itself, give the federation the right to demand dismissal under the union security clause?
+
+(The Court also resolved the legality of the strike and the validity of the dismissals on that ground. Those points are outside this topic.)
+
+---
+
+## RULING
+
+The SC partially granted the petition. It held that the Federation could not invoke the union security clause. It nevertheless held that the officers were validly dismissed, but on the ground of their participation in an illegal strike and not on the union security clause.
+
+The Court relied on:
+- the CBA's union shop clause itself, particularly Secs. 1 and 3;
+- **Art. 234-A (as renumbered)** of the Labor Code, on the legal personality of a chartered local union; and
+- the doctrines of *PICOP Resources v. Tañeca*, *Coastal Subic Bay Terminal v. DOLE*, and *Philippine Skylanders v. NLRC*.
+
+---
+
+## RATIO DECIDENDI
+
+**1. What union security is.**
+
+> "Union security is a generic term, which is applied to and comprehends 'closed shop,' 'union shop,' 'maintenance of membership,' or any other form of agreement which imposes upon employees the obligation to acquire or retain union membership as a condition affecting employment. There is union shop when all new regular employees are required to join the union within a certain period as a condition for their continued employment. There is maintenance of membership shop when employees, who are union members as of the effective date of the agreement, or who thereafter become members, must maintain union membership as a condition for continued employment until they are promoted or transferred out of the bargaining unit, or the agreement is terminated. A closed shop, on the other hand, may be defined as an enterprise in which, by agreement between the employer and his employees or their representatives, no person may be employed in any or certain agreed departments of the enterprise unless he or she is, becomes, and, for the duration of the agreement, remains a member in good standing of a union entirely comprised of or of which the employees in interest are a part."
+
+**2. The requisites for dismissal under a union security clause.**
+
+> "Before an employer terminates an employee pursuant to the union security clause, it needs to determine and prove that: (1) the union security clause is applicable; (2) the union is requesting the enforcement of the union security provision in the CBA; and (3) there is sufficient evidence to support the decision of the union to expel the employee from the union."
+
+> "In this case, the primordial requisite, i.e., the union is requesting the enforcement of the union security provision in the CBA, is clearly lacking."
+
+**3. A local union is a separate entity, and the federation is its agent.**
+
+> "Under the Labor Code, a chartered local union acquires legal personality through the charter certificate issued by a duly registered federation or national union and reported to the Regional Office. 'A local union does not owe its existence to the federation with which it is affiliated. It is a separate and distinct voluntary association owing its creation to the will of its members. Mere affiliation does not divest the local union of its own personality, neither does it give the mother federation the license to act independently of the local union. It only gives rise to a contract of agency, where the former acts in representation of the latter. Hence, local unions are considered principals while the federation is deemed to be merely their agent.'"
+
+**4. Only the local union may invoke the clause.**
+
+> "There is no doubt that the union referred to in the foregoing provisions is the Ergonomic Systems Employees Union or the local union as provided in Article I of the CBA. A perusal of the CBA shows that the local union, not the Federation, was recognized as the sole and exclusive collective bargaining agent for all its workers and employees in all matters concerning wages, hours of work, and other terms and conditions of employment. Consequently, only the union may invoke the union security clause in case any of its members commits a violation thereof."
+
+> "Even assuming that the union officers were disloyal to the Federation and committed acts inimical to its interest, such circumstance did not give the Federation the prerogative to demand the union officers' dismissal pursuant to the union security clause which, in the first place, only the union may rightfully invoke. Certainly, it does not give the Federation the privilege to act independently of the local union. At most, what the Federation could do is to refuse to recognize the local union as its affiliate and revoke the charter certificate it issued to the latter."
+
+**5. The right to disaffiliate.**
+
+> "In fact, even if the local union itself disaffiliated from the Federation, the latter still has no right to demand the dismissal from employment of the union officers and members because concomitant to the union's prerogative to affiliate with a federation is its right to disaffiliate therefrom"
+
+The Court quoted *Philippine Skylanders*:
+
+> "Yet the local unions remain the basic units of association, free to serve their own interests subject to the restraints imposed by the constitution and bylaws of the national federation, and free also to renounce the affiliation upon the terms laid down in the agreement which brought such affiliation into existence."
+
+**6. Conclusion on the union security clause.**
+
+> "In sum, the Federation could not demand the dismissal from employment of the union officers on the basis of the union security clause found in the CBA between ESPI and the local union."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is PARTIALLY GRANTED. The 21 September 2010 Decision and 14 January 2011 Resolution of the Court of Appeals in CA-G.R. SP No. 102802 are AFFIRMED with MODIFICATION in that petitioners are hereby ORDERED to pay each of the above-named individual respondents, except union officers who are hereby declared validly dismissed, separation pay equivalent to one (1) month salary for every year of service. Whatever sums already received from petitioners under any release, waiver or quitclaim shall be deducted from the total separation pay due to each of them.
+> SO ORDERED."
+
+(The officers' dismissal was upheld because they knowingly participated in an illegal strike. That finding is separate from the union security issue.)
+
+---
+
+## UNION SECURITY CLAUSES
+
+**A. What the case establishes**
+
+1. **Definition and forms.** Union security includes the closed shop, union shop and maintenance of membership. All of them require employees to acquire or keep union membership as a condition of employment.
+2. **Three requisites before dismissal.** The employer must determine and prove that the clause applies, that the union is requesting its enforcement, and that there is sufficient evidence supporting the union's decision to expel the employee.
+3. **The requesting union must be the CBA party.** Only the union that is the contracting and exclusive bargaining party may invoke the clause. A federation, as the local's agent, cannot do so on its own.
+4. **The CBA's text controls.** Here "the UNION" in Secs. 1 and 3 meant the local union, which the CBA recognized as the exclusive bargaining agent.
+5. **A local union's legal personality is its own.** Affiliation creates only an agency relationship. The local is the principal.
+6. **Disaffiliation does not make members dismissible.** Even if the local union itself disaffiliated, the federation could not demand dismissals under the clause. The federation's remedy is to refuse to recognize the local and revoke its charter.
+7. **A union security dismissal does not by itself validate the dismissal.** The dismissal of the officers was upheld here only on the separate ground of the illegal strike.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- The Labor Code's proviso to the employer ULP provision (original Art. 248(e)) allows parties to require membership in the recognized bargaining agent as a condition of employment, except for employees already members of another union when the CBA was signed.
+- The Court did not discuss this proviso, so the points above rest on the CBA text and the doctrines the Court cited.
+
+---
+
+**Bottom line:** A union security clause may be enforced only by the union that is party to the CBA, and only when the three requisites are met. A federation cannot enforce it on behalf of a local union, and a local union's disaffiliation from the federation does not by itself justify dismissal under the clause.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
