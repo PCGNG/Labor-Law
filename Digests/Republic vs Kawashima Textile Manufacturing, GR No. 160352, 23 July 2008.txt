@@ -1,0 +1,118 @@
+**Republic of the Philippines (DOLE) v. Kawashima Textile Mfg., Philippines, Inc.**
+G.R. No. 160352, 23 July 2008, Third Division, Austria-Martinez, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations
+
+---
+
+## FACTS
+
+Kawashima Textile employs 145 rank-and-file employees. KFWU, a local chapter of the federation PTGWO, filed a petition for certification election among them. It attached a Certificate of Creation of Local/Chapter issued by the DOLE Regional Office.
+
+Kawashima moved to dismiss. It argued that KFWU had no legal personality because its membership mixed rank-and-file and supervisory employees, in violation of Art. 245 of the Labor Code. It also argued that KFWU had not submitted its books of account.
+
+The Med-Arbiter found that two KFWU members were supervisory employees. Relying on *Toyota* and *Dunlop*, he held that KFWU was not a legitimate labor organization and dismissed the petition.
+
+The DOLE reversed and ordered a certification election between KFWU and "No Union." It held that Art. 245 does not state the effect of mixed membership on a union's legitimacy, and that mixed membership is not a ground for cancelling registration. It also held that KFWU was listed in the registry of legitimate labor organizations. The CA reversed the DOLE and reinstated the Med-Arbiter's dismissal.
+
+KFWU filed its petition in 2000. Republic Act (R.A.) No. 9481 took effect only in 2007.
+
+---
+
+## ISSUES
+
+1. Does the mixed membership of rank-and-file and supervisory employees in a union deprive it of legitimacy and of the right to file a petition for certification election?
+2. May an employer collaterally attack the legitimacy of a registered union by moving to dismiss the union's petition for certification election?
+
+(Threshold question: does R.A. No. 9481 apply to a petition filed before its effectivity?)
+
+---
+
+## RULING
+
+The SC ruled for KFWU on both issues. (Footnote numbers are omitted from the quotations below.)
+
+**Governing law: R.A. No. 9481 does not apply.**
+
+> "However, R.A. No. 9481 took effect only on June 14, 2007; hence, it applies only to labor representation cases filed on or after said date. As the petition for certification election subject matter of the present petition was filed by KFWU on January 24, 2000, R.A. No. 9481 cannot apply to it."
+
+> "Instead, the law and rules in force at the time of the filing by KFWU of the petition for certification election on January 24, 2000 are R.A. No. 6715, amending Book V of Presidential Decree (P.D.) No. 442 (Labor Code), as amended, and the Rules and Regulations Implementing R.A. No. 6715, as amended by Department Order No. 9, series of 1997."
+
+---
+
+## RATIO DECIDENDI
+
+**1. Only a legitimate labor organization may be certified as exclusive representative.**
+
+> "If there is one constant precept in our labor laws - be it Commonwealth Act No. 213 (1936), R.A. No. 875 (1953), P.D. No. 442 (1974), Executive Order (E.O.) No. 111 (1986) or R.A. No. 6715 (1989) - it is that only a legitimate labor organization may exercise the right to be certified as the exclusive representative of all the employees in an appropriate collective bargaining unit for purposes of collective bargaining."
+
+**2. The prohibition on mingling, and its silence on effects.** Art. 245 of the Labor Code, as amended by R.A. No. 6715, reads:
+
+> "Art. 245. Ineligibility of managerial employees to join any labor organization; right of supervisory employees. Managerial employees are not eligible to join, assist or form any labor organization. Supervisory employees shall not be eligible for membership in a labor organization of the rank-and-file employees but may join, assist or form separate labor organizations of their own"
+
+> "Unfortunately, just like R.A. No. 875, R.A. No. 6715 omitted specifying the exact effect any violation of the prohibition would bring about on the legitimacy of a labor organization."
+
+**3. The 1989 Rules were the basis of *Toyota* and *Dunlop*.** The 1989 Rules required the petition to show that the rank-and-file bargaining unit was not mingled with supervisors. Under that rule, the Court had held in *Toyota*:
+
+> "Clearly, based on this provision, a labor organization composed of both rank-and-file and supervisory employees is no labor organization at all. It cannot, for any guise or purpose, be a legitimate labor organization."
+
+**4. The 1997 Rules removed that requirement.**
+
+> "But then, on June 21, 1997, the 1989 Amended Omnibus Rules was further amended by Department Order No. 9, series of 1997 (1997 Amended Omnibus Rules). Specifically, the requirement under Sec. 2(c) of the 1989 Amended Omnibus Rules - that the petition for certification election indicate that the bargaining unit of rank-and-file employees has not been mingled with supervisory employees - was removed. Instead, what the 1997 Amended Omnibus Rules requires is a plain description of the bargaining unit"
+
+**5. *Tagaytay Highlands*, *San Miguel* and *Air Philippines* abandoned *Toyota* and *Dunlop*.**
+
+> "Then came Tagaytay Highlands Int'l. Golf Club, Inc. v. Tagaytay Highlands Employees Union-PGTWO in which the core issue was whether mingling affects the legitimacy of a labor organization and its right to file a petition for certification election. This time, given the altered legal milieu, the Court abandoned the view in Toyota and Dunlop and reverted to its pronouncement in Lopez that while there is a prohibition against the mingling of supervisory and rank-and-file employees in one labor organization, the Labor Code does not provide for the effects thereof. Thus, the Court held that after a labor organization has been registered, it may exercise all the rights and privileges of a legitimate labor organization. Any mingling between supervisory and rank-and-file employees in its membership cannot affect its legitimacy for that is not among the grounds for cancellation of its registration, unless such mingling was brought about by misrepresentation, false statement or fraud under Article 239 of the Labor Code."
+
+> "In San Miguel Corp. (Mandaue Packaging Products Plants) v. Mandaue Packing Products Plants-San Miguel Packaging Products-San Miguel Corp. Monthlies Rank-and-File Union-FFW, the Court explained that since the 1997 Amended Omnibus Rules does not require a local or chapter to provide a list of its members, it would be improper for the DOLE to deny recognition to said local or chapter on account of any question pertaining to its individual members."
+
+> "All said, while the latest issuance is R.A. No. 9481, the 1997 Amended Omnibus Rules, as interpreted by the Court in Tagaytay Highlands, San Miguel and Air Philippines, had already set the tone for it. Toyota and Dunlop no longer hold sway in the present altered state of the law and the rules."
+
+**6. The employer is a mere bystander.**
+
+> "Except when it is requested to bargain collectively, an employer is a mere bystander to any petition for certification election; such proceeding is non-adversarial and merely investigative, for the purpose thereof is to determine which organization will represent the employees in their collective bargaining with the employer. The choice of their representative is the exclusive concern of the employees; the employer cannot have any partisan interest therein; it cannot interfere with, much less oppose, the process by filing a motion to dismiss or an appeal from it; not even a mere allegation that some employees participating in a petition for certification election are actually managerial employees will lend an employer legal personality to block the certification election. The employer's only right in the proceeding is to be notified or informed thereof."
+
+(Art. 258 of the Labor Code, cited by the Court, is the exception. When requested to bargain collectively, an employer may itself petition for an election.)
+
+**Laws the Court cited but held inapplicable.** R.A. No. 9481, Sec. 8 (amending Art. 245), Sec. 9 (Art. 245-A: inclusion of employees outside the unit is not a ground for cancelling registration), Sec. 4 (Art. 238-A: a pending cancellation petition does not suspend a certification election) and Sec. 12 (Art. 258-A: "Employer as Bystander"). The Court said the 1997 Rules and *Tagaytay Highlands* had already "set the tone" for these provisions.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED. The December 13, 2002 Decision and October 7, 2003 Resolution of the Court of Appeals and the May 17, 2000 Order of Med-Arbiter Anastacio L. Bactin are REVERSED and SET ASIDE, while the August 18, 2000 Decision and September 28, 2000 Resolution of the Department of Labor and Employment are REINSTATED.
+> No costs.
+> SO ORDERED."
+
+---
+
+## DETERMINATION OF MAJORITY REPRESENTATION STATUS UNDER THE LABOR CODE
+
+This case does not decide majority representation. It resolves the threshold question of who may initiate the process that determines it. The decision never discusses the majority-vote rule itself, so the points below are separated into what the case says and what comes from outside it.
+
+**A. What the case establishes**
+
+1. **Eligibility comes first.** Only a legitimate labor organization may be certified as the exclusive representative of all employees in an appropriate bargaining unit (Ratio no. 1). The Court also cited Art. 242 (as amended by R.A. No. 6715), which gives a legitimate labor organization the right "to be certified as the exclusive representative of all the employees in an appropriate collective bargaining unit for purposes of collective bargaining."
+2. **Legitimacy comes from registration, not from scrutiny of the union's members.**
+   - Once registered, a union keeps its legitimacy unless its registration is cancelled.
+   - Mixed membership is not a ground for cancellation, unless it resulted from misrepresentation, false statement or fraud under Art. 239.
+   - The DOLE's view, which the Court reinstated, was that a petition may be dismissed for lack of legal personality only if (1) the union is not in the registry of legitimate labor organizations, or (2) its legal personality has been revoked or cancelled with finality.
+   - A local or chapter proves its status through its charter certificate and certificate of creation. It does not have to submit a list of members or books of account.
+3. **The employees decide who the majority representative is.**
+   - A certification election exists "to determine which organization will represent the employees."
+   - The choice of representative is "the exclusive concern of the employees." That is why the employer cannot oppose the petition.
+   - Here the DOLE ordered an election with two choices: KFWU or "No Union." The case therefore treats majority status as something proven at the polls. It is not determined by the Med-Arbiter's inquiry into the union's membership.
+4. **Petition requirements.** In footnote 52, the Court noted that under the Omnibus Rules as amended by D.O. No. 40 (2003), a petition in an organized establishment must carry the signatures of at least 25% of all employees in the appropriate bargaining unit. This was not applied to KFWU's petition.
+
+**B. Supplementary Labor Code rules (not discussed in the decision; verify against the current text)**
+
+- The union designated or selected by the majority of employees in the appropriate bargaining unit is the exclusive bargaining representative (formerly Art. 255, now renumbered Art. 267).
+- In unorganized establishments, the Med-Arbiter automatically orders a certification election upon a legitimate union's petition. In organized establishments, a petition questioning the incumbent's majority status must be filed within the 60-day freedom period before the CBA expires (formerly Arts. 256–257, now renumbered Arts. 268–269).
+- The union that receives the majority of the valid votes cast is certified as the exclusive bargaining agent.
+- If an election with three or more choices produces no majority, a run-off election is held between the two top choices.
+
+---
+
+**Bottom line:** A registered union keeps the right to file a petition for certification election despite mixed membership. The employer cannot block the petition. Whether the union actually holds majority status is settled by the employees' vote in the election.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
