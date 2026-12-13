@@ -1,0 +1,95 @@
+**Coca-Cola Bottlers Philippines, Inc. v. Ilocos Professional and Technical Employees Union (IPTEU)**
+G.R. No. 193798, 8 September 2015, Third Division, Peralta, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations
+
+---
+
+## FACTS
+
+Coca-Cola's Ilocos plant has an incumbent rank-and-file union, IMU. About 22 professional and technical ("exempt") employees were once IMU members. After Coca-Cola reclassified their positions, they were excluded from IMU's membership and from its CBAs. IMU never opposed the formation of a separate unit for them.
+
+IPTEU, a registered independent union, filed a petition for certification election to represent these 22 rank-and-file professional and technical employees. Coca-Cola opposed. It argued that two of the positions are supervisory and that the rest are confidential, so all are ineligible for union membership. It also sought cancellation of IPTEU's registration for failing the 20% membership requirement.
+
+The Med-Arbiter granted the petition. She defined the bargaining unit as "all the rank-and-file Exempt (Professional and Technical) Workers of CCBPI who are now excluded from the existing bargaining units" of the Ilocos plant. At the election, 16 of the 22 voted, and Coca-Cola challenged all 16 votes as cast by supervisory and confidential employees. The Med-Arbiter denied the challenge, and IPTEU won 14 of the 16 votes.
+
+Coca-Cola appealed on the ground that IMU was already the existing bargaining agent of the rank-and-file professional and technical employees. The SOLE and the CA affirmed. The SC took the case on a Rule 45 petition.
+
+---
+
+## ISSUES
+
+1. Does the existence of an incumbent union (IMU) bar the formation of a separate bargaining unit of reclassified rank-and-file professional and technical employees who are neither IMU members nor covered by its CBA?
+2. Are employees who handle vital financial and production information, but who lack access to labor relations information, "confidential employees" to be excluded from the rank-and-file bargaining unit?
+
+---
+
+## RULING
+
+The SC denied Coca-Cola's petition. The Court cited no specific provision of the Labor Code on the composition of the bargaining unit. Its holding rests on documentary proof, the doctrine of confidential employees (quoting *San Miguel Foods* and Art. 245 in a footnote), Rule 45, and the doctrine of primary jurisdiction.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The employees are outside IMU's unit, so no incumbent union blocks IPTEU.**
+
+> "As proven by the certification of the IMU President as well as the CBAs executed between IMU and CCBPI, the 22 employees sought to be represented by IPTEU are not IMU members and are not included in the CBAs due to reclassification of their positions. If these documents were false, the IMU should have manifested its vigorous opposition."
+
+The Court also reproduced the Med-Arbiter's observation:
+
+> "The most tenacious resistance to the granting of the Petition as well as the holding of the CE has been Management. On the other hand, the existing unions at CCBPI, especially the IMU of which most of the IPTEU members were once part (until they were considered outside the ambit of its existing bargaining unit) never once opposed the Petition and the Certification election, whether verbally or in written Opposition."
+
+**2. Confidential employees are excluded from the rank-and-file unit.** The Court's footnote, quoting *San Miguel Foods, Inc. v. San Miguel Corp. Supervisors and Exempt Union*, states the two-part test:
+
+> "Confidential employees are defined as those who (1) assist or act in a confidential capacity, in regard (2) to persons who formulate, determine, and effectuate management policies in the field of labor relations. The two criteria are cumulative, and both must be met if an employee is to be considered a confidential employee – that is, the confidential relationship must exist between the employee and his supervisor, and the supervisor must handle the prescribed responsibilities relating to labor relations. The exclusion from bargaining units of employees who, in the normal course of their duties, become aware of management policies relating to labor relations is a principal objective sought to be accomplished by the 'confidential employee rule.'"
+
+> "Corollarily, although Article 245 of the Labor Code limits the ineligibility to join, form and assist any labor organization to managerial employees, jurisprudence has extended this prohibition to confidential employees or those who by reason of their positions or nature of work are required to assist or act in a fiduciary manner to managerial employees and, hence, are likewise privy to sensitive and highly confidential records. Confidential employees are thus excluded from the rank-and-file bargaining unit."
+
+**3. Applying the test: access to labor relations information is the controlling consideration.**
+
+> "Despite these, the Mediator-Arbiter ruled that employees who encounter or handle trade secrets and financial information are not automatically classified as confidential employees. It was admitted that the subject employees encounter and handle financial as well as physical production data and other information which are considered vital and important from the business operations' standpoint. Nevertheless, it was opined that such information is not the kind of information that is relevant to collective bargaining negotiations and settlement of grievances as would classify them as confidential employees."
+
+> "We defer to the findings of fact of the Mediator-Arbiter, the SOLE, and the CA. Certainly, access to vital labor information is the imperative consideration. An employee must assist or act in a confidential capacity and obtain confidential information relating to labor relations policies. Exposure to internal business operations of the company is not *per se* a ground for the exclusion in the bargaining unit."
+
+**4. Whether the employees are confidential is a question of fact, which belongs to the DOLE.**
+
+> "As to whether the 16 voters sought to be excluded from the appropriate bargaining unit are confidential employees, such query is a question of fact, which is not a proper issue in a petition for review under Rule 45 of the Rules. This holds more true in the present case in view of the consistent findings of the Mediator-Arbiter, the SOLE, and the CA."
+
+> "The factual findings by quasi-judicial agencies, such as the Department of Labor and Employment, when supported by substantial evidence, are entitled to great respect in view of their expertise in their respective fields."
+
+> "The determination of factual issues is vested in the Mediator-Arbiter and the Department of Labor and Employment. Pursuant to the doctrine of primary jurisdiction, the Court should refrain from resolving such controversies unless the case falls under recognized and well-established exceptions."
+
+---
+
+## FALLO
+
+> "WHEREFORE, premises considered, the petition is DENIED. The March 17, 2010 Decision and September 16, 2010 Resolution of the Court of Appeals in CA-G.R. SP No. 104043, which affirmed the May 6, 2008 Resolution of the Secretary of Labor and Employment, dismissing petitioner's appeal that assailed the Decision (On the Challenged Voters) and Proclamation of the Winner, both dated October 22, 2007, of the Mediator-Arbiter, are hereby AFFIRMED.
+> SO ORDERED."
+
+---
+
+## DETERMINATION OF THE APPROPRIATE BARGAINING UNIT
+
+The Court does not lay out the general test for an appropriate bargaining unit. It decided the case on the composition of this particular unit. Section A is what the case itself shows. Section B comes from outside the decision.
+
+**A. What the case shows**
+
+1. **The Med-Arbiter defines the unit.** She fixed it as the rank-and-file exempt workers "who are now excluded from the existing bargaining units." Both the SOLE and the CA upheld that definition.
+2. **Existing CBA coverage and union membership are the evidence.** The Court relied on the IMU President's certification and on the CBAs, which excluded the 22 employees because of the reclassification. No incumbent union already represented them, so a separate unit could be formed.
+3. **The incumbent union's silence was telling.** IMU had "more to lose," because a new unit would reduce its own, yet it never opposed the petition. The Court treated this as supporting the unit's separateness.
+4. **Confidential employees are excluded from the rank-and-file unit.** The two-part test requires both a confidential relationship and a link to persons who handle labor relations policy.
+5. **Handling business information is not enough.** Access to financial or production data does not exclude an employee from the unit. Access to labor relations information is the controlling consideration.
+6. **The DOLE determines the unit and who belongs in it.** This is a factual question, and the SC defers to the Med-Arbiter, the SOLE and the CA.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- The Labor Code refers to the "appropriate collective bargaining unit" in the provision on the exclusive bargaining representative (formerly Art. 255, now renumbered Art. 267).
+- Jurisprudence determines the appropriate unit by factors such as community or mutuality of interest, bargaining history, employment status, and the employees' own desires. A frequently cited case is *Holy Child Catholic School v. Sto. Tomas* (G.R. No. 179146, 23 July 2013).
+- *Coca-Cola* did not apply or discuss these tests.
+
+---
+
+**Bottom line:** Employees outside an incumbent union's CBA coverage may form a separate bargaining unit, and an incumbent union does not bar them. Employees are excluded from the rank-and-file unit as confidential only if they have access to labor relations information. Whether they have such access is a factual question for the DOLE.
+
+I omitted the points on the unresolved appeal and motion to suspend, since they do not bear on the topic. I can also put this in a Word doc or a Claude Doc if you'd like.
