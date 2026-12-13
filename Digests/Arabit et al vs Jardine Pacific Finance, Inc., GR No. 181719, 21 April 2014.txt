@@ -1,0 +1,100 @@
+**Arabit, et al. v. Jardine Pacific Finance, Inc. (formerly MB Finance)**
+G.R. No. 181719, 21 April 2014, Third Division, Brion, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Unfair Labor Practice)
+
+**Note on this case:** The SC's reasoning is mostly about redundancy and illegal dismissal. It never analyzes the elements of unfair labor practice (ULP). The only ULP-related material is Art. 248, which the Court reproduced in a footnote, a remark that Jardine's acts were "suspect" because the dismissed employees were union officers, and the fact that the SC upheld the NLRC decision "in its entirety," including the finding that the ULP claim lacked evidence. The brief below stays within what the Court actually said.
+
+---
+
+## FACTS
+
+Seven regular employees of Jardine, with 3 to 20 years of service, were officers and members of the Union. The Union was the sole and exclusive bargaining agent of Jardine's employees. Some of the seven were panel members in the Union's scheduled CBA negotiations with Jardine.
+
+Jardine claimed serious losses and implemented a redundancy program. The seven were among those dismissed, just as the CBA negotiations were about to begin. Jardine then hired contractual employees to do the work they used to perform.
+
+The Union filed a notice of strike with the NCMB, alleging ULP and discrimination in the dismissal of its officers and members. In the settlement, the seven accepted their redundancy pay, without prejudice to their right to question the legality of their dismissal.
+
+The seven and the Union then sued Jardine for illegal dismissal and ULP. They argued that the dismissals and the hiring of contractual replacements restrained the Union's right to self-organization. They invoked Art. 248, since the dismissed employees were union officers.
+
+Jardine's defense was that it had no intent to bust the union. If it had, it would have dismissed other union officers and members as well, not just seven. It also pointed out that it continued to deal with the Union and to recognize it as the sole bargaining representative.
+
+The LA found the dismissals illegal but held that "not enough evidence was presented" to prove ULP. The NLRC affirmed the LA in its entirety. The CA reversed. The seven went to the SC on a Rule 45 petition.
+
+---
+
+## ISSUES
+
+1. Did Jardine commit ULP under Art. 248 of the Labor Code, as a restraint on the right to self-organization, when it dismissed seven union officers on the eve of CBA negotiations and replaced them with contractual employees?
+2. Did the fact that the dismissed employees were union officers and CBA panel members bear on the validity of the redundancy program?
+
+---
+
+## RULING
+
+The SC granted the petition. It reversed the CA and upheld the NLRC decision, which had affirmed the LA's decision in its entirety.
+
+The Court cited **Art. 248 of the Labor Code** (unfair labor practices of employers) only in a footnote reproducing the petitioners' argument. The Court's reasoning rests on Art. 283 (redundancy), the doctrines of *Golden Thread Knitting Industries v. NLRC* and *Asian Alcohol Corp. v. NLRC*, and the limits on management prerogative.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The ULP provisions invoked by the petitioners.** Footnote 9 of the decision reproduces Art. 248 as follows:
+
+> "Article 248. Unfair labor practices of employers. It shall be unlawful for an employer to commit any of the following unfair labor practice:
+> 1. To interfere with, restrain or coerce employees in the exercise of their right to self-organization;
+> […]
+> 3. To contract out services or functions being performed by union members when such will interfere with, restrain or coerce employees in the exercise of their rights to self-organization;
+> […]
+> 5. To discriminate in regard to wages, hours of work and other terms and conditions of employment in order to encourage or discourage membership in any labor organization."
+
+**2. The ULP finding below.** The Court narrated the finding that stood affirmed:
+
+> "On the petitioners' allegation of unfair labor practice, the LA held that not enough evidence was presented to prove the claim against Jardine."
+
+**3. Union status counted against Jardine on the dismissal issue.**
+
+> "Jardine never bothered to explain how and why the petitioners were the ones dismissed. Jardine's acts became more suspect given that the petitioners were all union officers and some of them were panel members in the scheduled CBA negotiations between Jardine and the Union."
+
+**4. Management prerogative is limited by law and by good faith.**
+
+> "The employer's exercise of its management prerogative, however, is not an unbridled right that cannot be subjected to this Court's scrutiny. The exercise of management prerogative is subject to the caveat that it should not performed in violation of any law and that it is not tainted by any arbitrary or malicious motive on the part of the employer."
+
+**5. Replacing the dismissed employees with contractual workers defeated the redundancy claim.**
+
+> "To dismiss the petitioners and hire new contractual employees as replacements necessarily give rise to the sound conclusion that the petitioners' services have not really become in excess of what Jardine's business requires. To replace the petitioners who were all regular employees with contractual ones would amount to a violation of their right to security of tenure."
+
+**6. The dismissals were arbitrary and in bad faith.**
+
+> "To sum up, based on the guidelines set by the Court in the cases of Golden Thread and Asian Alcohol, we find that at two levels, Jardine failed to set the required fair and reasonable criteria in the termination of the petitioners' employment, leading to the conclusion that the termination from the service was arbitrary and in bad faith."
+
+---
+
+## FALLO
+
+> "WHEREFORE, we hereby GRANT the petition. We REVERSE the decision dated March 23, 2007 and the resolution dated February 11, 2008 of the Court of Appeals in CA G.R. SP No. 91952, and uphold the decision dated December 1, 2004 and the resolution dated July 21, 2005 of the National Labor Relations Commission which affirmed in its entirety the September 29, 2000 decision of the Labor Arbiter."
+
+---
+
+## UNFAIR LABOR PRACTICE
+
+**A. What the case establishes**
+
+1. **The ULP claim was not sustained.** The LA found insufficient evidence of ULP. The NLRC affirmed that finding, and the SC upheld the NLRC ruling "in its entirety." The Court did not discuss ULP separately.
+2. **An illegal dismissal is not automatically a ULP.** The seven were illegally dismissed because the redundancy was arbitrary and in bad faith. That did not result in a ULP finding. Proof that the employer acted to restrain self-organization is a separate matter.
+3. **Union activity is relevant evidence of bad faith.** The Court said Jardine's acts "became more suspect" because the employees were union officers and CBA panel members, and because their dismissal came as CBA negotiations were about to begin. The Court used this to find bad faith in the selection of employees for redundancy.
+4. **The statutory basis invoked** was Art. 248 on interference with self-organization, contracting out of union members' functions, and discrimination to discourage union membership. The Court reproduced these provisions but did not apply them.
+5. **The employer's defense.** Jardine argued that it kept recognizing and dealing with the Union and that it dismissed only seven people. The Court did not rule on this argument.
+
+**B. Supplementary points (not from the decision; verify against current sources)**
+
+- Art. 248 was later renumbered Art. 259, and the right to self-organization provision (Art. 243) became Art. 253. These are renumbering references, not a change in the rule.
+- ULP is generally understood to require that the employer's act violate the right to self-organization. Under jurisprudence, the party alleging ULP carries the burden of proof by substantial evidence.
+- Neither point was discussed or applied in *Arabit*.
+
+---
+
+**Bottom line:** The SC held the dismissals illegal because the redundancy was in bad faith, and it treated the dismissed employees' union positions as making the employer's conduct "suspect." The ULP claim itself was not sustained, because the LA and NLRC found insufficient evidence, and the SC left that finding undisturbed.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
