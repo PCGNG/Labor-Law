@@ -1,0 +1,113 @@
+**San Fernando Coca-Cola Rank-and-File Union (SACORU) v. Coca-Cola Bottlers Philippines, Inc. (CCBPI)**
+G.R. No. 200499, 4 October 2017, Second Division, Caguioa, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Unfair Labor Practice)
+
+**Note on this case:** The decision's ULP discussion is short. The Court did not list or apply the Art. 248 acts. It resolved the ULP claim on the doctrine that ULP must be proved by substantial evidence, together with the rule that the NLRC's and CA's factual findings are final on a Rule 45 petition. The brief below stays within what the Court actually said.
+
+---
+
+## FACTS
+
+Coca-Cola phased out two selling and distribution systems, the Conventional Route System and the Mini Bodega System, and ceded them to Market Execution Partners (MEPs) under a "dealership system." It terminated 27 regular rank-and-file employees, all SACORU members, on the ground of redundancy. It gave them one month's notice, placed them on paid leave until the effectivity of termination, and offered separation packages.
+
+SACORU claimed that the program was union busting. It argued that:
+- union membership would drop from 250 to about 120;
+- the work was merely contracted out to a third party using company equipment, so there was no real redundancy;
+- the program violated the CBA provision against contracting out regular positions; and
+- contractual workers do not enjoy CBA benefits, so the union would be rendered "inutile."
+
+SACORU filed a notice of strike on the ground of ULP and held a strike vote. The DOLE Secretary then assumed jurisdiction and certified the dispute to the NLRC, enjoining acts that could exacerbate the situation.
+
+Coca-Cola's defense was that the new scheme was a management prerogative. It said the scheme was a cost-effective way to reach more consumers with fewer personnel and assets, and that the redundancy was made in good faith.
+
+The NLRC dismissed the ULP complaint and upheld the redundancy. The CA affirmed. SACORU petitioned the SC under Rule 45.
+
+---
+
+## ISSUES
+
+1. Did Coca-Cola commit ULP, as union busting and interference with the right to self-organization, when it terminated 27 union members through a redundancy program and used independent contractors to perform their functions?
+2. Does the reduction of union membership resulting from a redundancy program, without more, establish ULP?
+
+(Related issues the Court also decided: the validity of the redundancy program, and whether the termination should have been enjoined after the DOLE Secretary assumed jurisdiction. These are outside the ULP topic except as they affect the fallo.)
+
+---
+
+## RULING
+
+The SC partly granted the petition. It affirmed that Coca-Cola did not commit ULP, and it also upheld the redundancy program. It ordered backwages for a period on a separate issue, the maintenance of the status quo after the DOLE Secretary assumed jurisdiction under Art. 263(g) of the Labor Code.
+
+For the ULP issue, the Court relied on Rule 45 and the limits of review, the doctrine of *Zambrano v. Philippine Carpet Manufacturing Corp.*, and the management prerogative doctrine of *Asian Alcohol Corp. v. NLRC* as applied by the NLRC.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The Court's review is limited, and the NLRC and CA findings on ULP are final.**
+
+> "The same principle of according finality to the factual findings of the NLRC and CA applies to the determination of whether CCBPI committed an unfair labor practice. Again, the CA also correctly ruled that the NLRC, with its findings supported by law and jurisprudence, did not commit grave abuse of discretion."
+
+**2. The doctrine on ULP and the quantum of proof.** The Court quoted *Zambrano*:
+
+> "Unfair labor practice refers to acts that violate the workers' right to organize. There should be no dispute that all the prohibited acts constituting unfair labor practice in essence relate to the workers' right to self-organization. Thus, an employer may only be held liable for unfair labor practice if it can be shown that his acts affect in whatever manner the right of his employees to self-organize."
+
+> "To prove the existence of unfair labor practice, substantial evidence has to be presented."
+
+**3. SACORU failed to present substantial evidence.** The Court cited the NLRC's finding:
+
+> "The union's charge of ULP against respondent company cannot be upheld. The union's mere allegation of ULP is not evidence, it must be supported by substantial evidence."
+
+It also cited the CA's finding:
+
+> "Thus, the consequent dismissal of twenty seven (27) regular members of the complainant's union due to redundancy is not per se an act of unfair labor practice amounting to union busting. For while, the number of union membership was diminished due to the termination of herein union members, it cannot safely be said that respondent company acted in bad faith in terminating their services because the termination was not without a valid reason."
+
+> "SACORU failed to proffer any proof that CCBPI acted in a malicious or arbitrarily manner in implementing the redundancy program which resulted in the dismissal of the 27 employees, and that CCBPI engaged instead the services of independent contractors. As no credible, countervailing evidence had been put forth by SACORU with which to challenge the validity of the redundancy program implemented by CCBPI, the alleged unfair labor practice acts allegedly perpetrated against union members may not be simply swallowed. SACORU was unable to prove its charge of unfair labor practice and support its allegations that the termination of the union members was done with the end-in-view of weakening union leadership and representation. There was no showing that the redundancy program was motivated by ill will, bad faith or malice, or that it was conceived for the purpose of interfering with the employees' right to self-organize."
+
+> "The Court accordingly affirms these findings of the NLRC and the CA that SACORU failed to present any evidence to prove that the redundancy program interfered with their right to self-organize."
+
+**4. Management prerogative and the use of independent contractors.** The NLRC found, and the Court affirmed, that the program was a management prerogative:
+
+> "It appears that the termination was due to the scheme adopted and implemented by respondent company in distributing and selling its products, to reach consumers at greater length with greater profits, through MEPs or dealership system is basically an exercise of management prerogative. The adoption of the scheme is basically a management prerogative and even if it cause the termination of some twenty seven regular employees, it was not in violation of their right to self-organization much more in violation of their right to security of tenure because the essential freedom to manage business remains with management."
+
+> "[…] an employer's good faith in implementing a redundancy program is not necessarily destroyed by availment of services of an independent contractor to replace the services of the terminated employees. We have held previously that the reduction of the number of workers in a company made necessary by the introduction of the services of an independent contractor is justified when the latter is undertaken in order to effectuate more economic and efficient methods of production."
+
+> "As long as the company's exercise of the same is in good faith to advance its interest and not for the purpose of circumventing the rights of employees under the law or valid agreements, such exercise will be upheld."
+
+**5. The redundancy requisites, found present by the NLRC and CA:**
+
+> "(1) written notice served on both the employees and the Department of Labor and Employment at least one month prior to the intended date of retrenchment; (2) payment of separation pay equivalent to at least one month pay or at least one month pay for every year of service, whichever is higher; (3) good faith in abolishing the redundant positions; and (4) fair and reasonable criteria in ascertaining what positions are to be declared redundant and accordingly abolished."
+
+---
+
+## FALLO
+
+> "WHEREFORE, premises considered, the petition for review is hereby PARTLY GRANTED. The Decision of the Court of Appeals dated July 21, 2011 and Resolution dated February 2, 2012 are hereby AFFIRMED as to the finding that respondent did not commit unfair labor practice and that the redundancy program is valid. Respondent, however, is directed to pay the 27 employees backwages from July 1, 2009 until March 16, 2010, and to re-compute their separation pay taking into consideration that the termination of their employment is effective March 16, 2010.
+> SO ORDERED."
+
+(The award of backwages rests on the status quo rule after the DOLE Secretary's assumption of jurisdiction. It is not a ULP holding.)
+
+---
+
+## UNFAIR LABOR PRACTICE
+
+**A. What the case establishes**
+
+1. **ULP is tied to the right to self-organization.** An employer is liable for ULP only if its acts affect, "in whatever manner," its employees' right to self-organize.
+2. **ULP must be proved by substantial evidence.** A mere allegation is not evidence.
+3. **A drop in union membership is not enough.** Termination of union members through redundancy is "not *per se*" union busting, even if membership decreases.
+4. **The union must show anti-union motive.** It must show that the program was motivated by "ill will, bad faith or malice" or conceived to interfere with the employees' right to self-organize. SACORU did not.
+5. **Contracting out does not by itself prove ULP.** Using independent contractors does not defeat good faith where it is done to achieve more economic and efficient methods and not to circumvent employee rights or valid agreements.
+6. **Management prerogative is a defense only while exercised in good faith.** It will not be upheld if used to circumvent the rights of employees under the law or valid agreements.
+7. **Factual findings on ULP are final on a Rule 45 petition.** The SC will not re-weigh the evidence.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- The Labor Code enumerates ULP acts of employers in Art. 248, later renumbered Art. 259. These include interfering with the right to self-organization, contracting out services or functions performed by union members when it would interfere with self-organization, and discriminating to encourage or discourage union membership.
+- The decision does not quote or apply that provision, so the Court's holding rests on evidence and doctrine and not on a statutory element-by-element analysis.
+
+---
+
+**Bottom line:** A redundancy program that reduces union membership is not ULP unless the union proves, by substantial evidence, that the employer acted in bad faith to interfere with the employees' right to self-organize.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
