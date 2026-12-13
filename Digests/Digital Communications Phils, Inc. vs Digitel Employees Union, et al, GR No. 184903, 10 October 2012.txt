@@ -1,0 +1,119 @@
+**Digital Telecommunications Philippines, Inc. (Digitel) v. Digitel Employees Union (DEU), et al.**
+G.R. Nos. 184903-04, 10 October 2012, Second Division, Perez, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Collective Bargaining: Duty, Process, Issues and the CBA)
+
+**Note:** I could not see an attached .txt file, so I worked from the SC E-Library text of the decision. The correct caption is "Digital Telecommunications Philippines, Inc.," not "Digital Communications Phils."
+
+---
+
+## FACTS
+
+Through a certification election, DEU became the exclusive bargaining agent of Digitel's rank-and-file employees. The first round of negotiations ended in a deadlock. The DOLE Secretary assumed jurisdiction and directed the parties to execute a CBA, but no CBA was ever forged. Some members left Digitel, and DEU went dormant.
+
+Ten years later, Esplana, who identified himself as DEU's president, sent Digitel a list of officers, CBA proposals and ground rules. Digitel was reluctant to negotiate and demanded that DEU show compliance with its constitution and by-laws on membership and election of officers.
+
+DEU filed a case for preventive mediation with the NCMB for violation of the duty to bargain, and then a notice of strike. The DOLE Secretary assumed jurisdiction over the dispute.
+
+While the dispute was pending, Digitel's call-center arm, Digiserv, closed down. About 42 of the affected employees were DEU members. DEU filed a second notice of strike for union busting, illegal lockout and violation of the assumption order. The Secretary subsumed it under the assumption order. A related company, I-tech, had been incorporated while the dispute was pending, and it provided the same call-center services as Digiserv.
+
+Digitel then petitioned the BLR to cancel DEU's registration. Its grounds were failure to file required reports, misrepresentation of officers, mixed membership of rank-and-file, supervisory and managerial employees, and non-Digitel employees among the members. The Regional Director dismissed the petition, and the BLR affirmed. The DOLE Secretary ordered Digitel to commence CBA negotiations. Digitel argued that the pending cancellation case was a prejudicial question that had to be settled first. The ULP issue was certified to the NLRC. The CA upheld the order to bargain and the finding of illegal dismissal, and Digitel went to the SC.
+
+---
+
+## ISSUES
+
+1. Does the pendency of a petition for cancellation of a union's registration excuse the employer from its duty to bargain collectively, and bar the DOLE Secretary from ordering negotiations?
+2. Did Digitel commit ULP when it closed Digiserv, whose employees included union members, and contracted out the same services through I-tech while the CBA dispute was before the DOLE Secretary?
+
+(A third issue, whether Digiserv was a legitimate contractor, was decided against Digitel and is not discussed in detail here.)
+
+---
+
+## RULING
+
+The SC denied the petition. It affirmed the CA decision on the order to bargain and the illegality of the dismissals, and it modified the CA decision to add moral and exemplary damages.
+
+The Court cited:
+- **Art. 263(g)** of the Labor Code (assumption of jurisdiction);
+- **Art. 248(c)** (ULP by contracting out union members' functions);
+- **Art. 106** and the Implementing Rules on labor-only contracting; and
+- *Capitol Medical Center v. Trajano*, *Legend International Resorts v. Kilusang Manggagawa ng Legenda*, and *St. John Colleges v. St. John Academy Faculty and Employees Union*.
+
+---
+
+## RATIO DECIDENDI
+
+**1. A pending cancellation case does not suspend the duty to bargain.**
+
+> "The first issue raised by Digitel is not novel. It is well-settled that the pendency of a petition for cancellation of union registration does not preclude collective bargaining."
+
+The Court quoted *Trajano*:
+
+> "That there is a pending cancellation proceeding against the respondent Union is not a bar to set in motion the mechanics of collective bargaining. If a certification election may still be ordered despite the pendency of a petition to cancel the union's registration certificate (National Union of Bank Employees vs. Minister of Labor, 110 SCRA 274), more so should the collective bargaining process continue despite its pendency. We must emphasize that the majority status of the respondent Union is not affected by the pendency of the Petition for Cancellation pending against it. Unless its certificate of registration and its status as the certified bargaining agent are revoked, the Hospital is, by express provision of the law, duty bound to collectively bargain with the Union."
+
+It also cited *Legend International Resorts*:
+
+> "Legend International Resorts reiterated the rationale for allowing the continuation of either a CBA process or a certification election even during the pendency of proceedings for the cancellation of the union's certificate of registration. […] it was pointed out at the time of the filing of the petition for certification election – or a CBA process as in the instant case – the union still had the personality to file a petition for certification - or to ask for a CBA negotiation – as in the present case."
+
+**2. The assumption order and the status quo.** The Court reproduced Art. 263(g) and held:
+
+> "The effects of the assumption order issued by the Secretary of Labor are two-fold. It enjoins an impending strike on the part of the employees and orders the employer to maintain the status quo."
+
+> "There is no doubt that Digitel defied the assumption order by abruptly closing down Digiserv. The closure of a department is not illegal per se. What makes it unlawful is when the closure is undertaken in bad faith."
+
+**3. Bad faith is shown by the timing of the closure and the creation of a new entity.** The Court quoted *St. John Colleges*:
+
+> "By admitting that the closure was due to irreconcilable differences between the Union and school management, specifically, the financial aspect of the ongoing CBA negotiations, SJCI in effect admitted that it wanted to end the bargaining deadlock and eliminate the problem of dealing with the demands of the Union. This is precisely what the Labor Code abhors and punishes as unfair labor practice since the net effect is to defeat the Union's right to collective bargaining."
+
+It then applied the principle:
+
+> "Thus, the closure of Digiserv pending the existence of an assumption order coupled with the creation of a new corporation performing similar functions as Digiserv leaves no iota of doubt that the target of the closure are the union member-employees. These factual circumstances prove that Digitel terminated the services of the affected employees to defeat their security of tenure. The termination of service was not a valid retrenchment; it was an illegal dismissal of employees."
+
+**4. ULP under Art. 248(c).**
+
+> "It needs to be mentioned too that the dismissal constitutes an unfair labor practice under Article 248(c) of the Labor Code which refers to contracting out services or functions being performed by union members when such will interfere with, restrain or coerce employees in the exercise of their rights to self-organization. At the height of the labor dispute, occasioned by Digitel's reluctance to negotiate with the Union, I-tech was formed to provide, as it did provide, the same services performed by Digiserv, the Union members' nominal employer."
+
+> "The finding of unfair labor practice hinges on Digitel's contracting-out certain services performed by union member-employees to interfere with, restrain or coerce them in the exercise of their right to self-organization."
+
+**5. The consequences of ULP.**
+
+> "Unfair labor practices violate the constitutional rights of workers and employees to self-organization, are inimical to the legitimate interests of both labor and management, including their right to bargain collectively and otherwise deal with each other in an atmosphere of freedom and mutual respect; and disrupt industrial peace and hinder the promotion of healthy and stable labor-management relations. As the conscience of the government, it is the Court's sworn duty to ensure that none trifles with labor rights."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition is DENIED. The Decision of the Court of Appeals in CA-G.R. SP No. 91719 is AFFIRMED, while the Decision in CA-G.R. SP No. 94825 declaring the dismissal of affected union member-employees as illegal is MODIFIED to include the payment of moral and exemplary damages in amount of P10,000.00 and P5,000.00, respectively, to each of the thirteen (13) illegally dismissed union-member employees.
+> Petitioner Digital Telecommunications Philippines, Inc. is ORDERED to pay the affected employees backwages and separation pay equivalent to one (1) month salary, or one-half (1/2) month pay for every year of service, whichever is higher.
+> Let this case be REMANDED to the Labor Arbiter for the computation of monetary claims due to the affected employees.
+> SO ORDERED."
+
+---
+
+## COLLECTIVE BARGAINING: DUTY, PROCESS, ISSUES AND THE CBA
+
+**A. What the case establishes**
+
+1. **The duty to bargain continues until the union's status is revoked.** The employer is "duty bound to collectively bargain" with a certified bargaining agent unless the union's registration and bargaining-agent status are revoked.
+2. **A pending cancellation case is not a prejudicial question.** It does not allow the employer to refuse to negotiate. The union's majority status is unaffected while the petition is pending.
+3. **The employer cannot condition bargaining on its own demands.** Digitel's reluctance and its demand that the union first prove compliance with its constitution and by-laws did not excuse it. The Court did not separately discuss this demand.
+4. **The process in this case.**
+   - The union filed a preventive mediation case with the NCMB for violation of the duty to bargain.
+   - It filed a notice of strike.
+   - The DOLE Secretary assumed jurisdiction and ordered the employer to commence negotiations.
+   - The ULP issues were certified for compulsory arbitration at the NLRC.
+5. **During an assumption order, the status quo must be maintained.** Acts that defeat the collective bargaining process, such as a bad-faith closure timed to the dispute, are unlawful and may be ULP.
+6. **Defeating the right to collective bargaining is ULP.** The Court adopted *St. John* on this and applied Art. 248(c) to the contracting-out of union members' functions.
+7. **The decision does not discuss** the substance of the CBA, its term, or the earlier unfulfilled CBA directive. The Court's discussion is limited to the duty to bargain and the procedural steps.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- In the Labor Code's original numbering, Art. 250 sets the procedure for collective bargaining, and Art. 252 defines the duty to bargain as the mutual obligation to meet and convene promptly and in good faith, without compelling either side to agree to a proposal or make a concession.
+- Art. 253-A provides a five-year term for the representation aspect and a three-year term for the other CBA provisions. The Court did not apply these provisions here.
+
+---
+
+**Bottom line:** An employer cannot refuse to bargain with a certified union just because a petition to cancel the union's registration is pending. If it closes a unit and contracts out union members' work to defeat the union during a labor dispute, it commits ULP and an illegal dismissal.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
