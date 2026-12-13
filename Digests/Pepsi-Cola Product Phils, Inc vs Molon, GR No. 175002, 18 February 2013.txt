@@ -1,0 +1,111 @@
+**Pepsi-Cola Products Philippines, Inc. v. Molon, et al.**
+G.R. No. 175002, 18 February 2013, Second Division, Perlas-Bernabe, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Unfair Labor Practice)
+
+---
+
+## FACTS
+
+Pepsi operates a plant in Tanauan, Leyte. Molon and the other employees (the employees) were members of LEPCEU-ALU, a legitimate union of the plant's rank-and-file. LEPCEU-UOEF#49, a rival, was the incumbent bargaining union. Its CBA with Pepsi contained a union shop clause requiring membership in LEPCEU-UOEF#49 as a condition of continued employment.
+
+Pepsi adopted a company-wide retrenchment program, the Corporate Rightsizing Program. It sent notices to the DOLE and to the affected employees. The first batch at Tanauan consisted of 47 workers, including 6 elected officers and 29 active members of LEPCEU-ALU. The rest of the batch were members of the company union, LEPCEU-UOEF#49.
+
+LEPCEU-ALU filed a notice of strike for union busting/ULP and went on strike. It claimed that the retrenchment was designed to bust it, so that during the freedom period LEPCEU-UOEF#49 would win the majority vote and keep its exclusive bargaining status. Pepsi denied any anti-union design. It pointed out that the program had been implemented in its other plants and that company-union members were retrenched too.
+
+The NLRC absolved Pepsi of ULP. The CA reversed. It ruled that the employees were chosen because of their union membership, that Pepsi's hiring of replacements contradicted its claim of necessity, and that the retrenchment served only to defeat LEPCEU-ALU's right to self-organization. Pepsi went to the SC.
+
+---
+
+## ISSUES
+
+1. Did Pepsi commit ULP in the form of union busting when it retrenched LEPCEU-ALU officers and members?
+2. Does a good-faith, company-wide retrenchment, which also affected members of the rival union, negate the claim that it was meant to violate the right to self-organization?
+
+(Related issues the Court also decided but which are outside this topic: the validity of the retrenchment under Art. 297, the effect of the quitclaims, and the dismissal of Remandaban.)
+
+---
+
+## RULING
+
+The SC granted Pepsi's petition. It reversed the CA and reinstated the NLRC decision, which dismissed the employees' complaints for illegal dismissal and absolved Pepsi of ULP.
+
+The Court relied on the following provisions and doctrines:
+- **Art. 276(c)** of the Labor Code (as cited in a footnote), on union busting.
+- **Art. 256**, on the concept of ULP, and **Art. 257**, which enumerates employer ULP acts (renumbered per R.A. 10151).
+- **Art. 297**, on retrenchment as an authorized cause.
+- The doctrine of *Philcom Employees Union v. Philippine Global Communications* on the self-organization element of ULP.
+
+---
+
+## RATIO DECIDENDI
+
+**1. Union busting.** The Court's footnote quoted Art. 276(c):
+
+> "Under Article 276(c) of the Labor Code, there is union busting when the existence of the union is threatened by the employer's act of dismissing the former's officers who have been duly-elected in accordance with its constitution and by-laws."
+
+The footnote reproduces the provision, which refers to:
+
+> "dismissal from employment of union officers duly elected in accordance with the union constitution and by-laws, which may constitute union busting where the existence of the union is threatened"
+
+**2. ULP is tied to the right to self-organization.**
+
+> "On the other hand, the term unfair labor practice refers to that gamut of offenses defined in the Labor Code which, at their core, violates the constitutional right of workers and employees to self-organization, with the sole exception of Article 257(f) (previously Article 248[f])."
+
+The Court quoted *Philcom*:
+
+> "Unfair labor practice refers to acts that violate the workers' right to organize. The prohibited acts are related to the workers' right to self-organization and to the observance of a CBA. Without that element, the acts, no matter how unfair, are not unfair labor practices. The only exception is Article 248(f) [now Article 257(f)]."
+
+The Court's footnote 71 reproduces Art. 256:
+
+> "Unfair labor practices violate the constitutional right of workers and employees to self-organization, are inimical to the legitimate interests of both labor and management, including their right to bargain collectively and otherwise deal with each other in an atmosphere of freedom and mutual respect, disrupt industrial peace and hinder the promotion of healthy and stable labor-management relations."
+
+**3. The facts negate any anti-union design.**
+
+> "Contrary to the CA's observation that Pepsi had singled out members of the LEPCEU-ALU in implementing its retrenchment program, records reveal that the members of the company union (i.e., LEPCEU-UOEF#49) were likewise among those retrenched."
+
+> "Also, as aptly pointed out by the NLRC, Pepsi's Corporate Rightsizing Program was a company-wide program which had already been implemented in its other plants in Bacolod, Iloilo, Davao, General Santos and Zamboanga. Consequently, given the general applicability of its retrenchment program, Pepsi could not have intended to decimate LEPCEU-ALU's membership, much less impinge upon its right to self-organize, when it employed the same."
+
+> "In fact, it is apropos to mention that Pepsi and its employees entered into a collective bargaining agreement on October 17, 1995 which contained a union shop clause requiring membership in LEPCEU-UOEF#49, the incumbent bargaining union, as a condition for continued employment. […] In other words, Pepsi need not implement a retrenchment program just to get rid of LEPCEU-ALU members considering that the union shop clause already gave it ample justification to terminate them. It is then hardly believable that union affiliations were even considered by Pepsi in the selection of the employees to be retrenched."
+
+> "Lastly, the allegation that the retrenchment program was a mere subterfuge to dismiss the respondents considering Pepsi's subsequent hiring of replacement workers cannot be given credence for lack of sufficient evidence to support the same."
+
+> "Verily, the foregoing incidents clearly negate the claim that the retrenchment was undertaken by Pepsi in bad faith."
+
+**4. Conclusion on union busting and ULP.**
+
+> "Mindful of their nature, the Court finds it difficult to attribute any act of union busting or ULP on the part of Pepsi considering that it retrenched its employees in good faith. As earlier discussed, Pepsi tried to sit-down with its employees to arrive at mutually beneficial criteria which would have been adopted for their intended retrenchment. In the same vein, Pepsi's cooperation during the NCMB-supervised conciliation conferences can also be gleaned from the records. Furthermore, the fact that Pepsi's rightsizing program was implemented on a company-wide basis dilutes respondents' claim that Pepsi's retrenchment scheme was calculated to stymie its union activities, much less diminish its constituency. Therefore, absent any perceived threat to LEPCEU-ALU's existence or a violation of respondents' right to self-organization – as demonstrated by the foregoing actuations – Pepsi cannot be said to have committed union busting or ULP in this case."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED. The assailed March 31, 2006 Decision and September 18, 2006 Resolution of the Court of Appeals in CA-G.R. S.P. No. 82354 are hereby REVERSED and SET ASIDE. Accordingly, the September 11, 2002 Decision of the National Labor Relations Commission is hereby REINSTATED insofar as (1) it dismissed subsumed cases NLRC-RAB VIII Case Nos. 9-0432-99 to 9-0458-99 and; (2) ordered the reinstatement of respondent Saunder Santiago Remandaban III without loss of seniority rights but without backwages in NLRC-RAB VIII Case No. 9-0459-99."
+
+---
+
+## UNFAIR LABOR PRACTICE
+
+**A. What the case establishes**
+
+1. **Definition of ULP.** ULP covers the offenses in the Labor Code that, at their core, violate the constitutional right to self-organization. The one exception is Art. 257(f) (formerly Art. 248[f]), which punishes dismissing or discriminating against an employee for testifying under the Code.
+2. **The self-organization element is essential.** Without a link to self-organization or to CBA observance, an act is not ULP "no matter how unfair."
+3. **Union busting.** It exists when the dismissal of duly elected union officers threatens the union's existence (Art. 276[c]). The dismissal of officers does not by itself establish it. The Court looked for an actual threat to the union's existence.
+4. **Good faith defeats the claim.** The Court found no ULP because the retrenchment was in good faith.
+5. **Factors the Court weighed in finding good faith.**
+   - The program was company-wide, and rival-union members were also retrenched.
+   - The CBA's union shop clause gave Pepsi no need for a scheme to remove LEPCEU-ALU members.
+   - Pepsi tried to sit down with the employees on selection criteria and cooperated in NCMB conciliation.
+   - The allegation that the program was a subterfuge to dismiss the employees, based on later hiring of replacements, had no sufficient evidence.
+6. **Discriminatory selection was not shown.** The CA inferred that LEPCEU-ALU members were singled out, but the SC found that the records showed otherwise.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- The Court cited the ULP provisions in the RA 10151 numbering (Arts. 256–258). The Labor Code was renumbered again in 2015, when Art. 257 became Art. 259, the employer ULP provision.
+- The Court did not discuss which specific employer ULP act applied, because it found no violation of self-organization at all.
+
+---
+
+**Bottom line:** A good-faith retrenchment that is company-wide and not aimed at any union is not ULP or union busting. Dismissing union officers and members is not enough without proof that the act threatened the union's existence or interfered with the right to self-organize.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
