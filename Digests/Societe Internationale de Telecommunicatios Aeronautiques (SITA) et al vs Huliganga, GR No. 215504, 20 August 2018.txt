@@ -1,0 +1,99 @@
+**Societe Internationale de Telecommunications Aeronautiques (SITA), et al. v. Huliganga**
+G.R. No. 215504, 20 August 2018, First Division, Peralta, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Collective Bargaining: Duty, Process, Issues and the CBA)
+
+**Note on this case:** The decision does not discuss the duty to bargain, the bargaining process, or the issues that may be bargained. It decides a narrower question about who is covered by a CBA. The brief covers what the Court actually held on that, then lists the general collective bargaining rules separately as supplementary points.
+
+---
+
+## FACTS
+
+Huliganga worked for SITA for almost 30 years. He rose to Country Operating Officer, the highest accountable officer of SITA in the Philippines. He retired from that position and received retirement benefits computed at 1.5 months of basic pay for each year of service.
+
+SITA had a CBA with its rank-and-file union. Under the applicable CBA, employees with 25 or more years of service received a retirement factor of 2 months for every year of service. SITA's position was that the CBA expressly excluded managerial employees from its coverage.
+
+Huliganga sued for the deficiency. He claimed that SITA had a company practice of adopting the CBA's economic benefits for its managerial employees by amending its Employee Regulations Manual. To prove the practice, he submitted the affidavit of a former administrative assistant. She had retired many years earlier, and she did not name any other employee who had received CBA retirement benefits.
+
+The LA and the NLRC dismissed his complaint. The CA reversed and awarded him the deficiency of P2,645,175.87, holding that the CBA benefits had ripened into a company practice. SITA went to the SC.
+
+---
+
+## ISSUES
+
+1. Is a managerial employee, who is ineligible to join a labor organization, entitled to the retirement benefits granted under the CBA of the rank-and-file employees?
+2. Can the extension of CBA benefits to a managerial employee be established as a company practice, and what must be shown?
+
+---
+
+## RULING
+
+The SC granted SITA's petition. It reversed the CA and reinstated the NLRC decision.
+
+The Court relied on:
+- **Art. 245 of the Labor Code** (as amended by R.A. 6715), on the ineligibility of managerial employees to join any labor organization;
+- the doctrine of *PAL v. PALEA* on who is entitled to CBA benefits;
+- the doctrine on company practice (*National Sugar Refineries Corp. v. NLRC* and *Philippine Appliance Corp. v. CA*); and
+- Rule 45 and the finality of the labor tribunals' factual findings.
+
+---
+
+## RATIO DECIDENDI
+
+**1. Managerial employees cannot join a labor organization, and CBA benefits go to the bargaining unit.**
+
+> "It is an indisputable fact that Huliganga was a managerial employee of SITA and, as such, he is not entitled to retirement benefits exclusively granted to the rank-and-file employees under the CBA. It must be remembered that under Article 245 of the Labor Code, managerial employees are not eligible to join, assist or form any labor organization. [T]o be entitled to the benefits under the CBA, the employees must be members of the bargaining unit, but not necessarily of the labor organization designated as the bargaining agent."
+
+The Court's footnote reproduces Art. 245:
+
+> "Art. 245. Ineligibility of Managerial Employees to Join any Labor Organization; Right of Supervisory Employees – Managerial employees are not eligible to join, assist or form any labor organization. Supervisory employees shall not be eligible for membership in the collective bargaining unit of the rank and file employees but may join, assist or form separate collective bargaining units and/or legitimate labor organizations of their own. (As amended by Section 18, R.A. 6715, March 21, 1989)"
+
+**2. The exception is an established company practice, which Huliganga had to prove.** The Court endorsed the LA's ruling:
+
+> "Now, Article 245 of the Labor Code expressly states that 'managerial employees are not eligible to join, assist or form any labor organization.' An exception to this prohibition is when the employer extends the CBA benefits to the managerial employee as a matter of policy or established practice. Complainant failed to present evidence to justify his claim. He failed to sufficiently establish that there is an established company practice of extending the CBA concessions to managerial employees. To be considered as a company practice, the act of extending the benefits of the CBA to managerial employees must have been practiced for a long period of time and must be shown to be consistent and deliberate."
+
+**3. The test for a company practice.**
+
+> "To be considered a company practice, the giving of the benefits should have been done over a long period of time, and must be shown to have been consistent and deliberate. The test or rationale of this rule on long practice requires an indubitable showing that the employer agreed to continue giving the benefits knowing fully well that said employees are not covered by the law requiring payment thereof."
+
+**4. The evidence was insufficient.** The Court agreed with the NLRC that the affidavit deserved scant consideration:
+
+> "Huliganga, therefore, failed to substantially establish that there is an established company practice of extending CBA concessions to managerial employees. Again, to be considered a company practice or policy, the act of extending benefits of the CBA to managerial employees must have been practiced for a long period of time and must be shown to be consistent and deliberate."
+
+**5. The labor tribunals' findings stand.**
+
+> "It must also be remembered that factual findings of labor officials who are deemed to have acquired expertise in matters within their respective jurisdictions are generally accorded not only respect, but even finality, and are binding on the courts. Only upon clear showing of grave abuse of discretion, or that such factual findings were arrived at arbitrarily or in disregard of the evidence on record will this Court step in and proceed to make its own independent evaluation of the facts. In this case, the CA erred in disregarding the factual findings of the Labor Arbiter and the NLRC."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition for Review on Certiorari under Rule 45 of the Rules of Court, dated November 28, 2014 of petitioners Societe Internatinale De Telecommunications Aeronautiques, SITA Information Networking Computing B.V. and Lee Chee Wee is GRANTED. Consequently, the Decision dated March 21, 2014 and the Resolution dated October 7, 2014, both of the Court of Appeals, are REVERSED and SET ASIDE and the Decision dated July 21, 2010 of the National Labor Relations Commission is REINSTATED.
+> SO ORDERED."
+
+---
+
+## COLLECTIVE BARGAINING: DUTY, PROCESS, ISSUES AND THE CBA
+
+**A. What the case establishes**
+
+1. **CBA coverage follows bargaining unit membership.** The test is membership in the bargaining unit, not in the union that is the bargaining agent.
+2. **Managerial employees are outside the unit.** Art. 245 bars them from joining, assisting or forming a labor organization. Their exclusion means that CBA benefits meant for rank-and-file employees are not theirs by right.
+3. **CBA benefits can reach excluded employees only through employer policy or practice.** The Court recognized this exception. It does not arise from the CBA itself.
+4. **The employee bears the burden of proving the practice.** It must have been done over a long period, and it must have been consistent and deliberate. The employer must have knowingly continued giving the benefit even though the employees were not covered.
+5. **Giving the benefit once or to one person is not enough.** The Court treated a retiree's receipt of a CBA-rate benefit as possibly "mere generosity," which does not convert the concession into a practice.
+6. **The decision's CBA discussion is limited to coverage.** The Court did not discuss the duty to bargain, the bargaining process, the bargaining issues, or the CBA's term.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+The following is from the Labor Code's general provisions on collective bargaining, in their original numbering (the Code was renumbered in 2015):
+- **Duty to bargain (Arts. 251–253).** Art. 252 defines the duty to bargain collectively as the mutual obligation to meet and convene promptly and expeditiously, in good faith, to negotiate an agreement. It does not compel either party to agree to a proposal or make a concession.
+- **Process (Art. 250).** The Code provides a procedure beginning with a written notice and proposals, followed by a reply and conferences within prescribed periods, with the NCMB available for conciliation.
+- **Term (Art. 253-A).** The representation aspect of a CBA runs five years, while the other provisions are renegotiated at the half-way point, three years from the effectivity of the agreement.
+- *SITA* did not apply or discuss any of these provisions.
+
+---
+
+**Bottom line:** CBA benefits belong to employees in the bargaining unit. A managerial employee is excluded, and he can claim CBA-based benefits only by proving a long-standing, consistent and deliberate company practice of extending them.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
