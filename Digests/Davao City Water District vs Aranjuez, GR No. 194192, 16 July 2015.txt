@@ -1,0 +1,112 @@
+**Davao City Water District (DCWD) v. Aranjuez, et al.**
+G.R. No. 194192, 16 June 2015, En Banc, Perez, J. (Resolution)
+
+**Topic:** Right to Self-Organization and Labor Organizations
+
+---
+
+## FACTS
+
+DCWD is a government-owned and controlled corporation. Aranjuez and the other respondents (the union officers and members) belonged to NAMADACWAD, the employees' union. Months before the events, they had held lunch-break pickets in front of the DCWD office. They aired grievances about unpaid Collective Negotiation Agreement (CNA) incentives and opposed DCWD's privatization and a proposed P100 million loan.
+
+For DCWD's anniversary, its General Manager issued a memorandum requiring everyone to attend the opening activities, including a fun run, and allowing participants "to wear any sports attire." The union held an emergency general assembly and agreed to wear union t-shirts inscribed "CNA Incentive Ihatag Na, Dir. Braganza Pahawa Na!" The officers and members wore the t-shirts at the fun run and inside the DCWD office during office hours. Cagula, a union director, with other members posted similar grievances on a post in the motor pool area. This was outside the places designated for posting by DCWD's office memorandum, which followed CSC Memorandum Circular No. 33.
+
+DCWD charged the union officers and members with serious violations of civil service rules. It argued that the activity was a prohibited concerted mass action under CSC Resolution No. 021316 because it was done during office hours, and that the posting violated MC No. 33. It dismissed three officers, Aranjuez, Cagula and Bondoc, as second-time offenders, and it penalized the others.
+
+The CSC held that wearing the t-shirts was not a prohibited mass action because there was no intent to cause work stoppage, but it was a violation of reasonable office rules. It also held that Cagula's posting violated MC No. 33, and that the other officers were liable with him. It imposed reprimands. The CA affirmed, and DCWD went to the SC.
+
+---
+
+## ISSUES
+
+1. Is the collective wearing of grievance t-shirts during office hours a prohibited concerted mass action, or a valid exercise of government employees' right to peaceful concerted activity and free expression?
+2. May government employees who air grievances collectively be sanctioned under reasonable office rules, and what is the penalty for violating a rule on the place of posting?
+
+---
+
+## RULING
+
+The SC denied DCWD's petition and modified the CSC decision, which the CA had affirmed. It reversed the findings against the members and the casual employees. It affirmed the reprimand and warning against the officers for the posting violation.
+
+The Court relied on:
+- **Art. III, Sec. 4** (freedom of expression and the right to peaceably assemble and petition the government for redress of grievances) and **Art. XIII, Sec. 3** of the Constitution;
+- **CSC Resolution No. 021316, Secs. 5 and 6** (prohibited and permissible concerted mass action) and **CSC MC No. 33**;
+- **Sec. 52(C)(3), Rule IV of CSC Resolution No. 991936** (violation of reasonable office rules); and
+- *GSIS v. Villaviza*.
+
+---
+
+## RATIO DECIDENDI
+
+**1. Constitutional basis: rights of all workers.** The Court's footnote reproduces Art. XIII, Sec. 3:
+
+> "The State shall afford full protection to labor, local and overseas, organized and unorganized, and promote full employment and equality of employment opportunities for all. It shall guarantee the rights of all workers to self organization, collective bargaining and negotiations, and peaceful concerted activities, including the right to strike in accordance with law. They shall be entitled to security of tenure, humane conditions of work, and a living wage. They shall also participate in policy and decision-making process affecting their rights and benefits as may be provided by law."
+
+**2. What a prohibited concerted mass action is.**
+
+> "Section 5. Definition of Prohibited Concerted Mass Action. - As used in this Omnibus Rules, the phrase 'prohibited concerted activity or mass action' shall be understood to refer to any collective activity undertaken by government employees, by themselves or through their employees organizations, with the intent of effecting work stoppage or service disruption in order to realize their demands of force concession, economic or otherwise, from their respective agencies or the government. It shall include mass leaves, walkouts, pickets and acts of similar nature."
+
+> "The operative phrases are 'any collective activity' and 'work stoppage or service disruption.' Without the intent at work stoppage or service disruption, the concerted activity is not prohibited. The time and place of the activity are not determinative of the prohibition. Whether done within government hours, a concerted activity is allowed if it is without any intent at work stoppage."
+
+**3. Office hours alone do not make an activity prohibited.**
+
+> "We cannot isolate the provision of Section 6 of the Resolution from definition of prohibited activity in Section 5 thereof. It is erroneous to interpret the provisions in such a way that an act not within the circumstances as defined under Section 5 can still be regarded as prohibited if done within government hours. To subscribe to the argument of DCWD would in effect expand the definition provided by Resolution No. 021316 on what constitutes a prohibited mass action."
+
+**4. Applied to the fun run.**
+
+> "It is clear that the collective activity of joining the fun run in t-shirts with inscriptions on CNA incentives was not to effect work stoppage or disrupt the service. As pointed out by the respondents, they followed the advice of GM Gamboa 'to be there' at the fun run. Respondents joined, and did not disrupt the fun run. They were in sports attire that they were allowed, nay required, to wear. Else, government employees would be deprived of their constitutional right to freedom of expression."
+
+**5. Not all collective activity of government employees is prohibited.** The Court quoted *GSIS v. Villaviza*:
+
+> "Precisely, the limitations or qualifications found in Section 5 of CSC Resolution No. 02-1316 are there to temper and focus the application of such prohibition. Not all collective activity or mass undertaking of government employees is prohibited. Otherwise, we would be totally depriving our brothers and sisters in the government service of their constitutional right to freedom of expression."
+
+**6. Government workers keep their basic liberties, subject to reasonable regulation.**
+
+> "It is correct to conclude that those who enter government service are subjected to a different degree of limitation on their freedom to speak their mind; however, it is not tantamount to the relinquishment of their constitutional right of expression otherwise enjoyed by citizens just by reason of their employment. Unarguably, a citizen who accepts public employment 'must accept certain limitations on his or her freedom.' But there are some rights and freedoms so fundamental to liberty that they cannot be bargained away in a contract for public employment. It is the Court's responsibility to ensure that citizens are not deprived of these fundamental rights by virtue of working for the government."
+
+> "Government workers, whatever their ranks, have as much right as any person in the land to voice out their protests against what they believe to be a violation of their rights and interests. Civil Service does not deprive them of their freedom of expression. It would be unfair to hold that by joining the government service, the members thereof have renounced or waived this basic liberty. This freedom can be reasonably regulated only but can never be taken away."
+
+**7. Reasonable posting rules are valid regulations.**
+
+> "CSC issued MC No. 33 in recognition of the rights of the government employees to air their grievances balanced by the delivery of services to the public which should not be prejudiced."
+
+> "Clearly, the DCWD Office Memorandum hews close and faithfully to MC No. 33. It is a reasonable rule issued by the heads of the agencies in order to regulate posting of grievances of the employees."
+
+**8. The penalty.**
+
+> "Thus, in line with the civil service rules and jurisprudence, we conclude that a violation of an office memorandum, which was issued as an internal rule to regulate the area for posting of grievances inside the office premise, is only a light offense punishable by reprimand."
+
+---
+
+## FALLO
+
+> "WHEREFORE, We DENY the petition for review on certiorari. Nonetheless, the decision of the CSC which was affirmed in toto by the CA is MODIFIED. The finding of administrative liability of and the penalty of reprimand against the NAMADACWAD members namely Danilo L. Buhay, Pedro E. Alcala, [...] and Fulgencio I. Dyguazo are hereby REVERSED and SET ASIDE.
+> The finding of liability against the casual employees namely Edwin A. dela Peña, Jimmy A. Trocio, [...] and Pedro C. Gunting is REVERSED and SET ASIDE.
+> As to officers Gualberto S. Pagatpat, Joseph B. Artajo, [...] Rodrigo L. Aranjuez, Gregorio S. Cagula and Celestino A. Bondoc, the penalty of reprimand and strong warning that a repetition of the same shall be dealt with severely is hereby AFFIRMED.
+> SO ORDERED."
+
+(The names are abbreviated here. The full list appears in the decision.)
+
+---
+
+## THE RIGHT TO SELF-ORGANIZATION
+
+**A. What the case establishes**
+
+1. **The constitutional guarantee covers all workers.** Art. XIII, Sec. 3 protects the rights of "all workers to self organization, collective bargaining and negotiations, and peaceful concerted activities." The Court applied it to government employees of a GOCC.
+2. **Peaceful concerted activity is part of the right.** Government employees' collective grievance activity is protected unless it is a prohibited mass action.
+3. **The test for a prohibited action.** It must be a collective activity with the intent to effect work stoppage or service disruption to force concessions. Time and place are not determinative.
+4. **Office hours do not decide the matter.** A concerted activity within office hours is not automatically prohibited under Sec. 6 of Resolution No. 021316.
+5. **Rights are regulated, not removed.** Civil service rules can regulate the exercise of the right, as MC No. 33 does for posting. Violations of valid regulations are light offenses.
+6. **Union officers.** The officers' liability was limited to reprimand for the posting violation, which the CSC had attributed to Cagula and the other officers. The members were exonerated.
+
+**B. Supplementary points (from the concurring opinions and general law, not the ponencia; verify against current sources)**
+
+- Justice Leonen's concurrence cites Art. IX-B, Sec. 2(5) of the Constitution ("the right to self-organization shall not be denied to government employees") and E.O. 180 on the right to organize of government employees. He would limit the ruling to its context, noting that other agencies, such as the military and police, may be subject to stricter limits.
+- Justice Jardeleza concurred in the denial of the petition but dissented in part. He would have exonerated Cagula and the other officers of the posting charge for lack of evidence and because liability for acts in a mass action is individual. The majority did not adopt this view.
+
+---
+
+**Bottom line:** Government employees keep the constitutional right to peaceful concerted activity, including airing grievances collectively. Only collective activity intended to cause work stoppage or service disruption is prohibited. Reasonable office rules, such as designated posting areas, may regulate how the right is exercised, and violating them is a light offense.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
