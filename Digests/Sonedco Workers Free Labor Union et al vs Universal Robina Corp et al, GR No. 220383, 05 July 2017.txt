@@ -1,0 +1,165 @@
+**SONEDCO Workers Free Labor Union (SWOFLU), et al. v. Universal Robina Corporation, Sugar Division-Southern Negros Development Corporation (URC-SONEDCO)**
+G.R. No. 220383, 5 July 2017 (Resolution on Partial Reconsideration), Special Second Division, Leonen, J. The main Decision is dated 5 October 2016.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Collective Bargaining: Duty, Process, Issues and the CBA)
+
+**Note:** The 5 July 2017 Resolution is short. It modifies the dispositive portion of the main Decision and addresses only the 2009 wage increase. The legal discussion of the duty to bargain is in the 5 October 2016 Decision. This brief covers both, and the fallo of the 2017 Resolution controls.
+
+---
+
+## FACTS
+
+URC-SONEDCO signed a 2002 CBA with PACIWU-TUCP, then the exclusive bargaining agent of its rank-and-file employees. It signed this CBA days before a certification election, which SWOFLU won. The DOLE certified SWOFLU as exclusive bargaining agent, and the ruling became final in 2003. The SC later upheld the election in 2007.
+
+SWOFLU repeatedly asked URC-SONEDCO to negotiate a new CBA, including a P50/day wage proposal. URC-SONEDCO refused, citing the 2002 CBA and the pending representation issue. It did not attend a conference and did not reply to SWOFLU's written demands. The 2002 CBA expired in 2006, and no new CBA was signed.
+
+In 2007, with no CBA in force, URC-SONEDCO offered all employees a P16/day wage increase and other benefits. To receive them, employees had to sign a waiver that any later CBA would take effect only in 2008. It repeated the arrangement in 2008, with the next CBA effective in 2009. Some SWOFLU members refused to sign and received none of the benefits. The 2009 CBA, which ran until 2013, included its own wage increases for 2009–2013.
+
+SWOFLU and the non-signing members filed a ULP complaint. They argued that the waivers interfered with their right to self-organization and collective bargaining. They asked for the P16/day increases for 2007 and 2008 and a continuing P32/day increase from 2009.
+
+The LA and NLRC found no ULP but awarded the 2007 and 2008 increases to the non-signers. The CA affirmed. The 2009 claim was denied because it was not in the 2009 CBA. SWOFLU went to the SC.
+
+---
+
+## ISSUE
+
+1. Did URC-SONEDCO commit ULP under Art. 259(g) when it refused to bargain with the certified exclusive bargaining agent, invoking an earlier CBA with the displaced union and a pending representation issue, and when it conditioned company-granted benefits on waivers of CBA effectivity?
+2. Are the union members entitled to a wage increase that is not in the CBA, where the employer withheld it as part of its ULP?
+
+---
+
+## RULING
+
+The SC granted the petition and later the motion for partial reconsideration. It held URC-SONEDCO guilty of ULP for failing to bargain in good faith, and it ordered the wage increases and damages.
+
+The Court relied on:
+- **Art. 259(g) and (i)** (formerly Art. 248);
+- **Art. 263** (formerly Art. 252, meaning of the duty to bargain);
+- **Art. 261(a)** (formerly Art. 250, procedure in collective bargaining);
+- **Art. 268** (formerly Art. 256, representation in organized establishments); and
+- *Associated Labor Unions v. Trajano*, *Samahang Manggagawa sa Top Form v. NLRC*, and *Culili v. Eastern Telecommunications*.
+
+---
+
+## RATIO DECIDENDI
+
+**1. ULP includes violating the duty to bargain.**
+
+> "Both the National Labor Relations Commission and the Court of Appeals ruled that respondent did not commit unfair labor practice since the requirement of a waiver for 2007 and 2008 did not interfere with the employees exercise of their right to self-organization. However, the Court of Appeals failed to take into account that unfair labor practice not only involves acts that violate the right to self-organization but also covers several acts enumerated in Article 259 of the Labor Code"
+
+The Court reproduced the following provisions of Art. 259:
+
+> "(g) To violate the duty to bargain collectively as prescribed by this Code;"
+
+> "(i) To violate a collective bargaining agreement."
+
+> "Under this provision, an employer is guilty of unfair labor practice when it fails in its duty to bargain in good faith."
+
+**2. The duty to bargain, and the totality-of-conduct test.**
+
+> "ARTICLE 263. [252] Meaning of Duty to Bargain Collectively. — The duty to bargain collectively means the performance of a mutual obligation to meet and convene promptly and expeditiously in good faith for the purpose of negotiating an agreement with respect to wages, hours of work and all other terms and conditions of employment including proposals for adjusting any grievances or questions arising under such agreement and executing a contract incorporating such agreements if requested by either party but such duty does not compel any party to agree to a proposal or to make any concession."
+
+> "In ruling that respondent did not commit unfair labor practice, the National Labor Relations Commission and the Court of Appeals failed to consider the totality of respondent's acts, which showed that it violated its duty to bargain collectively. This constitutes unfair labor practice under Article 259(g) of the Labor Code."
+
+**3. An earlier CBA signed while a certification petition was pending is only temporary.**
+
+> "Respondent's argument has no merit. Respondent's reliance on the 2002 Collective Bargaining Agreement as basis for not negotiating with petitioners is unjustified. The Collective Bargaining Agreement that respondent invoked had been entered into when a Petition for Certification Election was already filed."
+
+The Court quoted *Trajano*:
+
+> "The said CBA cannot be deemed permanent, precluding the commencement of negotiations by another union with the management. In the meantime however, so as not to deprive the workers of the benefits of the said agreement, it shall be recognized and given effect on a temporary basis, subject to the results of the certification election. The agreement may be continued in force if ATU is certified as the exclusive bargaining representative of the workers or may be rejected and replaced in the event that TUP AS emerges as the winner."
+
+**4. The incumbent agent keeps its status.**
+
+> "Respondent's duty to bargain with SONEDCO Workers Free Labor Union as the incumbent bargaining agent is clear. The last paragraph of Article 268 of the Labor Code states: […] At the expiration of the freedom period, the employer shall continue to recognize the majority status of the incumbent bargaining agent where no petition for certification election is filed."
+
+**5. The process: written notice and a reply within ten days.**
+
+> "ARTICLE 261. [250] Procedure in Collective Bargaining. — The following procedures shall be observed in collective bargaining: (a) When a party desires to negotiate an agreement, it shall serve a written notice upon the other party with a statement of its proposals. The other party shall make a reply thereto not later than ten (10) calendar days from receipt of such notice[.]"
+
+> "Instead of explaining its non-attendance to the conference or making a counter-offer, respondent replied on August 15, 2003 acknowledging the receipt and contents of the July 2003 letter but invoking the 2002 Collective Bargaining Agreement as an excuse not to answer petitioners' demands to negotiate. This is contrary to Article 261 of the Labor Code, which requires the other party to reply within 10 days from receipt of the written demand"
+
+**6. The winning union may adopt the interim CBA or renegotiate.**
+
+> "If, as a result of the certification election, respondent union or a union other than petitioner union which executed the interim agreement is certified as the exclusive bargaining representative of the rank and file employees of respondent company, then, such union may adopt the interim collective bargaining agreement or negotiate with management for a new collective bargaining agreement"
+
+> "As petitioners asked for a P50.00 wage increase, as opposed to the P12.00 wage increase they had been receiving under the 2002 Collective Bargaining Agreement, petitioners were justified in demanding a renegotiation. Respondent was remiss in its duty when it repeatedly refused negotiations with petitioners."
+
+**7. The waivers restricted the union's bargaining power.**
+
+> "The wording of the waivers shows a clear attempt to limit petitioners' bargaining power by making them waive the negotiations for 2007 and 2008. In stipulating that the collective bargaining agreement that would be entered into would only be effective the year following the 2008 waiver, respondent limited when the collective bargaining agreement could be deemed effective. In other words, respondent asked petitioners to forego any benefits they might have received under a collective bargaining agreement in exchange for the company-granted benefits."
+
+> "In effect, respondent hindered petitioners' bargaining power when it made them waive the bargaining efforts for 2007 and 2008."
+
+**8. The CBA is the law between the parties, but only its provisions are enforceable.** The Court quoted *Samahang Manggagawa sa Top Form*:
+
+> "The CBA is the law between the contracting parties — the collective bargaining representative and the employer-company. […] Where a proposal raised by a contracting party does not find print in the CBA, it is not a part thereof and the proponent has no claim whatsoever to its implementation."
+
+**9. The exception on reconsideration (2017).**
+
+> "Generally, a wage increase not included in the Collective Bargaining Agreement is not demandable. However, if it was withheld by the employer as part of its unfair labor practice against the union members, this benefit should be granted."
+
+> "The wage increase was integrated in the salary of those who signed the waivers. When the affiants waived their rights, respondent rewarded them with a P32.00/day wage increase that continues to this day. The respondent company granted this benefit to its employees to induce them to waive their collective bargaining rights. This Court has declared this an unfair labor practice. Accordingly, it is illegal to continue denying the petitioners the wage increase that was granted to employees who signed the waivers. To rule otherwise will perpetuate the discrimination against petitioners. All the consequences of the unfair labor practice must be addressed."
+
+> "The grant of the P32.00/day wage increase is not an additional benefit outside the Collective Bargaining Agreement of 2009. By granting this increase to petitioners, this Court is eliminating the discrimination against them, which was a result of respondent's unfair labor practice."
+
+**10. Damages.** The Court quoted *Nueva Ecija Electric Cooperative v. NLRC*:
+
+> "Unfair labor practices violate the constitutional rights of workers and employees to self-organization, are inimical to the legitimate interests of both labor and management, including their right to bargain collectively and otherwise deal with each other in an atmosphere of freedom and mutual respect; and disrupt industrial peace and hinder the promotion of healthy and stable labor-management relations. As the conscience of the government, it is the Courts sworn duty to ensure that none trifles with labor rights."
+
+---
+
+## FALLO
+
+**5 July 2017 Resolution** (the controlling dispositive portion; the lists of individual petitioners are omitted here and appear in the decision):
+
+> "WHEREFORE, the Motion for Partial Reconsideration is GRANTED. The dispositive portion of the October 5, 2016 Decision in G.R. No. 220383 is MODIFIED as follows:
+> Respondent Universal Robina Corporation, Sugar Division - Southern Negros Development Corporation is ORDERED to:
+> 1. pay the wage increase of P16.00/day in the year 2007 and another wage increase of P16.00/day in the year 2008 to the following petitioners: […];
+> 2. pay the wage increase of P16.00/day in the year 2008 to the following petitioners: […];
+> 3. incorporate the wage increase of P32.00/day to the wage of all the individual petitioners from January 1, 2009 to present;
+> 4. pay SONEDCO Workers Free Labor Union moral damages in the amount of P100,000.00;
+> 5. pay SONEDCO Workers Free Labor Union exemplary damages in the amount of P200,000.00; and
+> 6. pay SONEDCO Workers Free Labor Union ten percent (10%) of the total award as attorney's fees.
+> SO ORDERED."
+
+---
+
+## COLLECTIVE BARGAINING: DUTY, PROCESS, ISSUES AND THE CBA
+
+**A. The duty to bargain**
+
+1. **Definition.** It is a mutual obligation to meet and convene promptly and expeditiously, in good faith, to negotiate an agreement on wages, hours and other terms and conditions of employment, including proposals for adjusting grievances. It does not compel either party to agree to a proposal or make a concession (Art. 263).
+2. **Violation is ULP.** An employer commits ULP under Art. 259(g) when it violates the duty to bargain. This does not require proof of interference with self-organization.
+3. **Totality of conduct.** Good faith is judged by all of the employer's acts at the time of negotiations, not by any single act.
+4. **Typical acts of bad faith found here.**
+   - Refusing to meet or to attend conferences.
+   - Failing to reply to written proposals within 10 days.
+   - Relying on a hastily concluded CBA with the displaced union, signed days before a certification election.
+   - Dealing directly with employees on the benefits and terms the union should negotiate.
+   - Offering benefits conditioned on waiving future CBA effectivity.
+
+**B. The process**
+
+1. **Notice and reply.** The party who wants to negotiate serves a written notice with proposals. The other party must reply within ten calendar days (Art. 261[a]).
+2. **Incumbent status.** The incumbent exclusive bargaining agent keeps its majority status after the freedom period if no certification petition is filed (Art. 268).
+3. **Interim CBAs.** A CBA signed while a certification election petition is pending is temporary. The winning union may adopt it or negotiate a new CBA.
+4. **Pending representation issues do not excuse the employer.** The employer's duty to bargain continued, since no restraining order stopped it and the certification had become final.
+
+**C. The issues bargained**
+
+1. The union's wage proposal of P50/day, against P12/day under the old CBA, was a proper subject of bargaining and justified renegotiation.
+2. The waivers made the CBA's effectivity date itself an issue, and the employer could not dictate it individually to employees.
+
+**D. The CBA**
+
+1. **The CBA is the law between the parties.** It is not an ordinary contract but one impressed with public interest, and its provisions are construed liberally.
+2. **Only provisions in the CBA are enforceable.** A benefit that is not printed in the CBA is not demandable. If the union wants a benefit carried over, it must bargain for it in the next CBA.
+3. **The exception.** A benefit withheld as part of an employer's ULP may be awarded even if it is not in the CBA. The Court treated it as removing the discrimination caused by the ULP, not as a benefit added outside the CBA.
+4. **Violating a CBA is ULP** under Art. 259(i), though the Court's finding here rested on Art. 259(g).
+
+---
+
+**Bottom line:** An employer that refuses to meet and reply to the certified exclusive bargaining agent, relies on an interim CBA with the displaced union, and offers individual employees benefits conditioned on waiving CBA effectivity commits ULP for failure to bargain in good faith. Good faith is judged by the totality of its acts. A benefit not in the CBA is generally not demandable, but it must be granted when the employer withheld it as part of its ULP.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
