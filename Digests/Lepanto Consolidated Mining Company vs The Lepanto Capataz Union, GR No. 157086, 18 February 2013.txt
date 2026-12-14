@@ -1,0 +1,109 @@
+**Lepanto Consolidated Mining Company v. The Lepanto Capataz Union**
+G.R. No. 157086, 18 February 2013, First Division, Bersamin, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Determination of the Appropriate Bargaining Unit)
+
+**Note on this case:** The SC did not set out a general test for an appropriate bargaining unit and cited no Labor Code provision on the subject. It decided that capatazes may form a separate bargaining unit from the rank-and-file, relying on the DOLE's factual findings and on a doctrine about capatazes (*Golden Farms*). The brief stays within what the Court said. I worked from the SC E-Library text.
+
+---
+
+## FACTS
+
+Lepanto operates large-scale mining claims. The Lepanto Employees Union (LEU) is the exclusive bargaining agent of all rank-and-file employees of its Mine Division. Lepanto's CBA with LEU also covered the capatazes, who had long been LEU members.
+
+The Lepanto Capataz Union (the Union), a registered labor organization, filed a petition for consent election to represent 139 capatazes. The capatazes had not participated in LEU's renegotiation and ratification of the new CBA. Lepanto opposed. It argued that the Union was really seeking a certification election, that it would compete with LEU, and that the capatazes were already LEU members and should be considered rank-and-file.
+
+The DOLE found that capatazes perform functions totally different from the rank-and-file. They supervise and instruct the miners, mackers and other rank-and-file workers, assess and evaluate their performance, make regular reports, and recommend new systems of work and guidelines for discipline. Since no other union represented the capatazes, the DOLE ordered a certification election in an unorganized bargaining unit. The Union won 109 of 111 valid votes.
+
+Lepanto's protest on the day of the election was denied for lack of evidence, because it submitted no job descriptions to show that the voters were not capatazes. The DOLE Secretary certified the Union as the sole and exclusive bargaining agent of all capatazes. Lepanto went to the CA without a motion for reconsideration, and the CA dismissed its petition. Lepanto then went to the SC.
+
+---
+
+## ISSUE
+
+1. Are capatazes rank-and-file employees who must remain in LEU's bargaining unit, or may they form their own union and constitute a separate bargaining unit?
+2. Does the capatazes' past membership in LEU, and coverage by LEU's CBA, bar them from a separate bargaining unit?
+
+(Threshold issue: whether a motion for reconsideration was a prerequisite to certiorari against the DOLE Secretary's decision. The Court held that it was. This is outside the topic.)
+
+---
+
+## RULING
+
+The SC denied the petition. It held that capatazes are not rank-and-file employees and may form their own union.
+
+The Court relied on the DOLE's findings of fact, which it considered binding, and on *Telefunken Semiconductors Employees Union-FFW v. CA* (finality of the DOLE's factual findings) and *Golden Farms, Inc. v. Ferrer-Calleja* (capatazes or foremen are not rank-and-file). The DOLE decisions it recited cited Art. 257 of the Labor Code and Sec. 11, Rule XI of D.O. No. 9 on certification elections in unorganized establishments. The Court did not apply these in its own reasoning.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The ruling, in the Court's own words.**
+
+> "Capatazes are not rank-and-file employees because they perform supervisory functions for the management; hence, they may form their own union that is separate and distinct from the labor organization of rank-and-file employees."
+
+**2. The facts that set the capatazes apart from the rank-and-file.**
+
+> "Anent the second issue, we note that Med-Arbiter Lontoc found in her Decision issued on May 2, 2000 that the capatazes were performing functions totally different from those performed by the rank-and-file employees, and that the capatazes were 'supervising and instructing the miners, mackers and other rank-and-file workers under them, assess[ing] and evaluat[ing] their performance, mak[ing] regular reports and recommend[ing] new systems and procedure of work, as well as guidelines for the discipline of employees.' Hence, Med-Arbiter Lontoc concluded, the capatazes 'differ[ed] from the rank-and-file and [could] by themselves constitute a separate bargaining unit.'"
+
+**3. The DOLE's findings on the bargaining unit are final.**
+
+> "We cannot undo the affirmance by the DOLE Secretary of the correct findings of her subordinates in the DOLE, an office that was undeniably possessed of the requisite expertise on the matter in issue. In dealing with the matter, her subordinates in the DOLE fairly and objectively resolved whether the Union could lawfully seek to be the exclusive representative of the bargaining unit of capatazes in the company. Their factual findings, being supported by substantial evidence, are hereby accorded great respect and finality."
+
+The Court quoted *Telefunken*:
+
+> "The factual findings by quasi-judicial agencies, such as the Department of Labor and Employment, when supported by substantial evidence, are entitled to great respect in view of their expertise in their respective field. Judicial review of labor cases does not go far as to evaluate the sufficiency of evidence on which the labor official's findings rest."
+
+**4. Capatazes are an extension of management.**
+
+> "In any event, we affirm that capatazes or foremen are not rank-and-file employees because they are an extension of the management, and as such they may influence the rank-and-file workers under them to engage in slowdowns or similar activities detrimental to the policies, interests or business objectives of the employers."
+
+**5. The DOLE rulings the Court recited, on the unit and the mode of election.**
+
+> "The bargaining unit sought to be represented by the appellee are the capataz employees of the appellant. There is no other labor organization of capatazes within the employer unit except herein appellant. Thus, appellant is an unorganized establishment in so far as the bargaining unit of capatazes is concerned."
+
+> "The employer is directed to submit to this office within ten (10) days from receipt hereof a copy of the certified list of its capataz employees and the payroll covering the said bargaining unit for the last three (3) months prior to the issuance hereof."
+
+**6. The Med-Arbiter's findings on past affiliation and the contract bar, as recited by the Court.**
+
+> "While it is claimed by the employer that historically, the capatazes have been considered among the rank-and-file and that it is only now that they seek a separate bargaining unit such history of affiliation with the rank-and-file association of LEU cannot totally prevent the capatazes from disaffiliating and organizing themselves separately. The constitutional right of every worker to self-organization essentially gives him the freedom to join or not to join an organization of his own choosing."
+
+> "The fact that petitioner seeks to represent a separate bargaining unit from the rank-and-file employees represented by the LEU renders the contract bar rule inapplicable."
+
+**7. An employer's challenge to voters must be supported with evidence.** The DOLE Secretary's reasoning, as recited, was:
+
+> "No job description of the challenged voters was submitted by appellant from which we can verify whether the said voters are indeed disqualified from the alleged five-point characterization made in the 02 May 2000 decision, either before the Med-Arbiter or on appeal."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Court DENIES the petition for review for lack of merit, and AFFIRMS the resolutions the Court of Appeals promulgated on December 18, 2002 and January 31, 2003.
+> Petitioner to pay the costs of suit.
+> SO ORDERED."
+
+---
+
+## DETERMINATION OF THE APPROPRIATE BARGAINING UNIT
+
+**A. What the case establishes**
+
+1. **Job functions are the basis for separate units.** The DOLE examined what the capatazes actually do: supervising and instructing rank-and-file workers, assessing and evaluating them, making reports, and recommending procedures and discipline. These functions differ from the rank-and-file's.
+2. **Capatazes are not rank-and-file.** They are "an extension of the management," and they may form their own union and be certified as a separate bargaining unit.
+3. **Prior CBA coverage and past membership do not bind.** The Med-Arbiter's finding, recited by the Court, was that history of affiliation with LEU does not "totally prevent" the capatazes from organizing separately. The worker's constitutional right to self-organize includes the freedom to join or not to join an organization of one's choice.
+4. **A separate unit makes the contract bar rule inapplicable.** The LEU CBA did not bar the Union's petition, because the Union sought to represent a different unit. This is the Med-Arbiter's holding as recited by the Court.
+5. **If no union represents the unit, it is "unorganized."** The DOLE treated the capatazes' unit as an unorganized establishment, so a certification election followed on a legitimate union's petition.
+6. **The DOLE decides the composition of the unit, and the SC defers.** Whether capatazes fall within the rank-and-file is a factual question. The DOLE's findings, supported by substantial evidence, are binding on a Rule 45 petition.
+7. **The employer must prove its voter challenge.** A challenge on the ground that voters are outside the unit fails without evidence such as job descriptions.
+8. **Characterization.** The Med-Arbiter observed that the capatazes were "neither rank-and-file nor supervisory." The SC's own statement is that they "perform supervisory functions for the management."
+
+**B. Supplementary points (not discussed by the Court; verify against current sources)**
+
+- Under the Labor Code (Art. 245 as then numbered), supervisory employees may not join a rank-and-file union but may form separate unions of their own.
+- Jurisprudence generally looks at community of interest, bargaining history and employee desires in defining the appropriate unit. *Lepanto* did not apply or discuss these tests.
+
+---
+
+**Bottom line:** Capatazes perform supervisory functions for management and are not rank-and-file. They may form their own union, and they constitute a separate bargaining unit from the rank-and-file union, even though they were once LEU members and its CBA covered them. The DOLE's factual findings on the composition of the unit are final.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
