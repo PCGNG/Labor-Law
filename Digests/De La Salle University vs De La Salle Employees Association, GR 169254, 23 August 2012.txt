@@ -1,0 +1,106 @@
+**De La Salle University v. De La Salle University Employees Association (DLSUEA-NAFTEU)**
+G.R. No. 169254, 23 August 2012, First Division, Leonardo-De Castro, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Unfair Labor Practice)
+
+**Note on this case:** The SC decided this petition largely on the law of the case and the binding nature of the DOLE's and CA's factual findings. Its own discussion of unfair labor practice (ULP) is brief. Much of the reasoning appears in the DOLE Secretary's rulings, which the Court recited at length and found "amply supported by evidence." The brief below stays within what the Court said.
+
+---
+
+## FACTS
+
+DLSU had a five-year CBA with DLSUEA, the union of its rank-and-file employees. The union was split between two factions: the Bañez faction, the long-time officers who had held over without elections, and the Aliazas faction, which petitioned the BLR for an election of officers. The BLR Regional Director ordered an election and said the officers' hold-over authority was extinguished.
+
+DLSU decided to stay neutral. At the Aliazas faction's request, it placed the union dues in escrow and discontinued normal relations with any group in the union, including the incumbent officers. A later BLR memorandum clarified that there was no void in the union's leadership, because the incumbent officers continued in office in a hold-over capacity until their successors were elected and qualified.
+
+The union, through the Bañez faction, asked DLSU to renegotiate the economic provisions of the fourth and fifth years of the CBA. DLSU refused. It said there was an "absolute void" in the union's leadership and that normal relations and renegotiation could not occur until the void was filled. The union filed a notice of strike, and the DOLE Secretary assumed jurisdiction. The Secretary found DLSU guilty of refusal to bargain amounting to ULP and ordered negotiations to start immediately.
+
+DLSU again declined, saying it would file a motion for reconsideration and would defer the negotiations until the case was resolved with finality. A DOLE-supervised election later declared the Bañez faction the winner. The union then filed a third notice of strike. The Secretary again assumed jurisdiction and again found DLSU guilty of ULP. The CA affirmed. DLSU had by then released the escrowed dues of P441,924.99 to the union.
+
+---
+
+## ISSUE
+
+1. Did DLSU commit ULP under Art. 248(g), in relation to Art. 252, when it refused to renegotiate the CBA's economic provisions because of an intra-union dispute?
+2. Does the employer's good-faith neutrality in an intra-union dispute justify suspending its duty to bargain?
+3. Does the employer's later release of the escrowed dues and resumption of relations erase ULP liability?
+
+---
+
+## RULING
+
+The SC denied DLSU's petition.
+
+The Court relied on:
+- **Art. 248(g)** of the Labor Code, on violating the duty to bargain collectively, and **Art. 252**, on the meaning of the duty to bargain (both reproduced in the Court's footnote);
+- the **law of the case** doctrine, because its resolutions in the companion case G.R. No. 168477 had already become final; and
+- the rule that the DOLE's and the CA's findings of fact are binding on the SC.
+
+---
+
+## RATIO DECIDENDI
+
+**1. The ULP provisions applied.** The Court's footnote reproduces the provisions:
+
+> "Article 248. Unfair labor practices of employers. – It shall be unlawful for an employer to commit any of the following unfair labor practice:
+> […]
+> (g) To violate the duty to bargain collectively as prescribed by this Code."
+
+> "Article 252. Meaning of Duty to Bargain Collectively. The duty to bargain collectively means the performance of a mutual obligation to meet and convene promptly and expeditiously in good faith for the purpose of negotiating an agreement with respect to wages, hours of work and all other terms and conditions of employment including proposals for adjusting any grievances or questions arising under such agreement and executing a contract under such agreements of requested by either party but such duty does not compel any party to agree to a proposal or to make any concessions."
+
+**2. Law of the case.**
+
+> "For this reason, we are constrained to apply the law of the case doctrine in light of the finality of our July 20, 2005 and September 21, 2005 resolutions in G.R. No. 168477. In other words, our previous affirmance of the Court of Appeals' finding – that petitioner erred in suspending collective bargaining negotiations with the union and in placing the union funds in escrow considering that the intra-union dispute between the Aliazas and Bañez factions was not a justification therefor — is binding herein."
+
+**3. The intra-union dispute was not a valid ground to suspend bargaining.** The Court recited the DOLE Secretary's ruling:
+
+> "There was nothing in the [March 19, 2001 and July 6, 2001 orders] of Director Maraan and Cacdac which restrained or enjoined compliance by the parties with their obligations under the CBA and under the law. The issue of union leadership is distinct and separate from the duty to bargain."
+
+> "Anent the so called void in the Union leadership, We declared that the same does not constitute a valid ground to refuse to negotiate because [petitioner's] duty to bargain under the law is due and demandable under the law by [respondent] as a whole and not by any faction within the union."
+
+**4. The refusal was in bad faith.** The Secretary's finding, as recited, was:
+
+> "The refusal of [petitioner] to bargain is tainted with bad faith amounting to unfair labor practice. There is no other way to resolve the issue given the facts of the case and the law on the matter."
+
+**5. The Court's own findings.**
+
+> "The present controversy involves petitioner's actions subsequent to (1) the clarification of said March 19, 2001 Maraan Decision by BLR Director Cacdac who opined in a May 16, 2003 memorandum that the then incumbent union officers (i.e., the Bañez faction) continued to hold office until their successors have been elected and qualified, and (2) the July 28, 2003 Decision of the Secretary of Labor in OS-AJ-0015-2003 ruling that the very same intra-union dispute (subject of several notices of strike) is insufficient ground for the petitioner to suspend CBA negotiations with respondent union."
+
+**6. Later compliance does not erase the violation.**
+
+> "Neither can petitioner seek refuge in its defense that as early as November 2003 it had already released the escrowed union dues to respondent and normalized relations with the latter. The fact remains that from its receipt of the July 28, 2003 Decision of the Secretary of Labor in OS-AJ-0015-2003 until its receipt of the November 17, 2003 Decision of the Secretary of Labor in OS-AJ-0033-2003, petitioner failed in its duty to collectively bargain with respondent union without valid reason. At most, such subsequent acts of compliance with the issuances in OS-AJ-0015-2003 and OS-AJ-0033-2003 merely rendered moot and academic the Secretary of Labor's directives for petitioner to commence collective bargaining negotiations within the period provided."
+
+**7. The factual findings are binding.**
+
+> "To conclude, we hold that the findings of fact of the Secretary of Labor and the Court of Appeals, as well as the conclusions derived therefrom, were amply supported by evidence on record. Thus, in line with jurisprudence that such findings are binding on this Court, we see no reason to disturb the same."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is DENIED."
+
+---
+
+## UNFAIR LABOR PRACTICE
+
+**A. What the case establishes**
+
+1. **Refusal to bargain is a ULP.** An employer commits ULP under Art. 248(g) when it violates the duty to bargain collectively as defined in Art. 252.
+2. **An intra-union dispute is not a defense.** The question of who leads the union is "distinct and separate" from the employer's duty to bargain. The duty is owed to the union as a whole, not to any faction.
+3. **Neutrality is not an excuse.** DLSU acted to stay neutral, but the Secretary found its refusal to bargain was tainted with bad faith.
+4. **The violation runs from the refusal.** Liability covered the period during which DLSU failed to bargain without valid reason, specifically after the BLR's clarification and the Secretary's first decision.
+5. **Later compliance moots the directive, not the violation.** Releasing the dues and resuming relations only made the order to start negotiations moot and academic.
+6. **The earlier ULP complaint.** The first complaint, under Art. 248(a) and (d) on escrow and discontinuing relations, was dismissed by the LA. The SC noted that the dismissal was later set aside, and that DLSU was found liable for ULP in G.R. No. 177283. That case is not analyzed here.
+7. **Procedural effect.** Because G.R. No. 168477 had become final, the law of the case governed, and the findings of fact were binding.
+
+**B. Supplementary points (not discussed beyond what the Court cited; verify against current sources)**
+
+- Art. 248(g) was later renumbered in the 2015 renumbering of the Labor Code.
+- The Court's footnote also quotes Art. 253-A (five-year term for the representation aspect, and renegotiation of economic provisions at the three-year mark). This explains why the union asked to renegotiate the fourth and fifth years of the CBA.
+
+---
+
+**Bottom line:** An employer that refuses to bargain with the union's incumbent officers, citing a leadership dispute within the union, commits ULP under Art. 248(g) in relation to Art. 252. The leadership dispute is separate from the duty to bargain, and resuming relations later does not erase the liability.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
