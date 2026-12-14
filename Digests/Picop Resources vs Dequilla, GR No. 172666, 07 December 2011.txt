@@ -1,0 +1,111 @@
+**PICOP Resources, Inc. v. Dequilla, et al.**
+G.R. No. 172666, 7 December 2011, Third Division, Mendoza, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations
+
+**Important caveat:** This case does not decide the composition of a bargaining unit. It is a union security clause case about the freedom period and certification elections. "Appropriate bargaining unit" appears only in the text of Art. 256 quoted by the Court and in one passage about the "bargaining unit concerned." The brief therefore takes the issues the Court actually decided. A section at the end tells you what the case does and does not say about the bargaining unit. If you meant a different case, tell me and I'll redo it.
+
+---
+
+## FACTS
+
+Dequilla and the other respondents were regular rank-and-file employees of PICOP and members of NAMAPRI-SPFL, the incumbent bargaining agent of the rank-and-file. PICOP and NAMAPRI-SPFL had a CBA that would expire on 22 May 2000. Under it, the 60-day freedom period began on 22 March 2000. The CBA had a union security clause requiring workers to join and maintain membership in the union as a condition of employment.
+
+NAMAPRI-SPFL's national president asked PICOP to terminate about 800 employees for "acts of disloyalty." They allegedly campaigned for, supported and signed a petition for certification election of a rival union, the FFW, before the freedom period and while the CBA was in effect. PICOP required the employees to explain, and the union then asked for the termination of 46 of them. PICOP dismissed 31, including the respondents, citing the union security clause and Art. 253's status quo rule.
+
+The employees sued for ULP and illegal dismissal. They had signed authorizations for the FFW petition for certification election on 19 and 20 March 2000, before the freedom period. The petition itself was filed during the freedom period. They had not resigned from NAMAPRI-SPFL, had not joined FFW, and had continued to pay union dues.
+
+The LA found the dismissals illegal. The NLRC reversed on reconsideration, and the CA reinstated the LA decision. PICOP went to the SC.
+
+---
+
+## ISSUES
+
+1. Does signing an authorization for a rival union's petition for certification election, before the freedom period and while the CBA is in force, constitute disloyalty that justifies dismissal under the union security clause?
+2. Does Art. 253's status quo rule keep the union security clause in force after the CBA expires, when a petition for certification election has been filed?
+
+---
+
+## RULING
+
+The SC denied PICOP's petition. It held that the dismissals were illegal, and it awarded reinstatement or separation pay, backwages and attorney's fees.
+
+The Court relied on **Art. 253** (status quo during the 60-day period) and **Art. 256** (representation issue in organized establishments) of the Labor Code, and on its earlier decision in *PICOP Resources, Inc. v. Tañeca* (G.R. No. 160828), which had settled the same questions on the same facts.
+
+---
+
+## RATIO DECIDENDI
+
+**1. Union security: the definition.**
+
+> "'Union security' is a generic term, which is applied to and comprehends 'closed shop,' 'union shop,' 'maintenance of membership,' or any other form of agreement which imposes upon employees the obligation to acquire or retain union membership as a condition affecting employment."
+
+**2. The employer's burden and the three requisites.**
+
+> "It is basic in labor jurisprudence that the burden of proof rests upon management to show that the dismissal of its worker was based on a just cause. When an employer exercises its power to terminate an employee by enforcing the union security clause, it needs to determine and prove the following: (1) the union security clause is applicable; (2) the union is requesting for the enforcement of the union security provision in the CBA; and (3) there is sufficient evidence to support the decision of the union to expel the employee from the union."
+
+**3. Signing an authorization before the freedom period is not disloyalty per se.**
+
+> "Their mere act of signing an authorization for a petition for certification election before the freedom period does not necessarily demonstrate union disloyalty. It is far from being within the definition of 'acts of disloyalty' as PICOP would want the Court to believe. The act of 'signing an authorization for a petition for certification election' is not disloyalty to the union per se considering that the petition for certification election itself was filed during the freedom period which started on March 22, 2000."
+
+> "Moreover, as correctly ruled by the CA, the records are bereft of proof of any contemporaneous acts of resignation or withdrawal of union membership or non-payment of union dues. Neither is there proof that private respondents joined FFW. The fact is, private respondents remained in good standing with their union, NAMAPRI-SPFL."
+
+The Court adopted *Tañeca*:
+
+> "Strictly speaking, what is prohibited is the filing of a petition for certification election outside the 60-day freedom period. This is not the situation in this case. If at all, the signing of the authorization to file a certification election was merely preparatory to the filing of the petition for certification election, or an exercise of respondents' right to self-organization."
+
+**4. Art. 256, not Art. 253, governs once a petition for certification election is filed.** The Court quoted Art. 256 as reproduced in *Tañeca*:
+
+> "Article 256. Representation issue in organized establishments. - In organized establishments, when a verified petition questioning the majority status of the incumbent bargaining agent is filed before the Department of Labor and Employment within the sixty-day period before the expiration of a collective bargaining agreement, the Med-Arbiter shall automatically order an election by secret ballot when the verified petition is supported by the written consent of at least twenty-five percent (25%) of all the employees in the bargaining unit to ascertain the will of the employees in the appropriate bargaining unit. To have a valid election, at least a majority of all eligible voters in the unit must have cast their votes. The labor union receiving the majority of the valid votes cast shall be certified as the exclusive bargaining agent of all the workers in the unit. […]"
+
+> "At the expiration of the freedom period, the employer shall continue to recognize the majority status of the incumbent bargaining agent where no petition for certification election is filed."
+
+**5. The status quo rule covers only the economic provisions.**
+
+> "Moreover, the last sentence of Article 253 which provides for automatic renewal pertains only to the economic provisions of the CBA, and does not include representational aspect of the CBA. An existing CBA cannot constitute a bar to a filing of a petition for certification election. When there is a representational issue, the status quo provision in so far as the need to await the creation of a new agreement will not apply. Otherwise, it will create an absurd situation where the union members will be forced to maintain membership by virtue of the union security clause existing under the CBA and, thereafter, support another union when filing a petition for certification election. If we apply it, there will always be an issue of disloyalty whenever the employees exercise their right to self-organization. The holding of a certification election is a statutory policy that should not be circumvented, or compromised."
+
+**6. All employees in the unit must have the chance to choose.**
+
+> "The fact that there already exists a bargaining representative in the unit concerned is of no moment as long as the petition for certification election was filed within the freedom period. What is imperative is that by such a petition for certification election the employees are given the opportunity to make known of who shall have the right to represent them thereafter. Not only some, but all of them should have the right to do so. What is equally important is that everyone be given a democratic space in the bargaining unit concerned."
+
+**7. Limits on the power to dismiss.**
+
+> "We will emphasize anew that the power to dismiss is a normal prerogative of the employer. This, however, is not without limitations. The employer is bound to exercise caution in terminating the services of his employees especially so when it is made upon the request of a labor union pursuant to the Collective Bargaining Agreement. Dismissals must not be arbitrary and capricious."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is DENIED.
+> SO ORDERED."
+
+(The Court also stated that the employees, being illegally dismissed, are entitled to full backwages and reinstatement or, if reinstatement is no longer viable, separation pay of one month's salary per year of service, plus attorney's fees of 10% of the total monetary award.)
+
+---
+
+## DETERMINATION OF THE APPROPRIATE BARGAINING UNIT
+
+**A. What the case does not do**
+
+1. It does not define, test or apply the criteria for an appropriate bargaining unit.
+2. It does not decide whether any category of employee belongs inside or outside the rank-and-file unit.
+3. The unit was undisputed: the employees were "regular rank-and-file employees" represented by NAMAPRI-SPFL.
+
+**B. What it says that touches the topic**
+
+1. **The unit is the electorate.** Under Art. 256, the Med-Arbiter orders an election "to ascertain the will of the employees in the appropriate bargaining unit." A valid election requires votes from at least a majority of all eligible voters in the unit.
+2. **The petition threshold.** The Court quoted the requirement that the verified petition be supported by the written consent of at least 25% of all employees in the bargaining unit.
+3. **Exclusive representation extends to all workers in the unit.** The winning union is certified as the exclusive bargaining agent "of all the workers in the unit."
+4. **The incumbent's status does not freeze the unit.** An existing bargaining representative is "of no moment" if the petition is filed within the freedom period.
+5. **The status quo rule is limited.** The representational aspect of the CBA is not protected after the freedom period if a petition for certification election has been filed.
+6. **Every employee in the unit has the right to participate.** The Court stressed that "not only some, but all" employees in the unit should have a "democratic space."
+
+**C. Supplementary points (not from this decision; verify against current sources)**
+
+- *Lepanto Consolidated Mining Co. v. Lepanto Capataz Union* (G.R. No. 157086) is a case that decided a bargaining unit's composition (capatazes as a separate unit).
+
+---
+
+**Bottom line:** The case holds that signing an authorization for a rival union's petition for certification election before the freedom period is not disloyalty, so dismissal under a union security clause is illegal without proof that the employee actually abandoned the incumbent union. On the bargaining unit, it says only that the unit is the group that votes in the election and is exclusively represented by the winner.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
