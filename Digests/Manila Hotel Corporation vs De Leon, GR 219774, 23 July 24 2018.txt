@@ -1,0 +1,119 @@
+**Manila Hotel Corporation v. De Leon**
+G.R. No. 219774, 23 July 2018, First Division, Tijam, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Collective Bargaining)
+
+**Notes:**
+- Your caption read "23 July 24 2018." The decision is dated 23 July 2018.
+- The SC did not discuss the duty to bargain or the bargaining process. The case concerns the coverage of a CBA, specifically whether a CBA between a hotel and its rank-and-file employees binds a managerial employee. The brief covers only that.
+
+---
+
+## FACTS
+
+De Leon worked for Manila Hotel for almost 35 years and rose to Assistant Credit and Collection Manager, also performing the functions of the General Cashier. She was 57 years old.
+
+Manila Hotel had a CBA with its rank-and-file employees. Under it, retirement is compulsory at age 60 or after 20 years of service, whichever comes first. Manila Hotel served De Leon a "Notice of Compulsory Retirement," stating that management was exercising its prerogative to compulsorily retire her, effective at the close of office hours three days later. It said she would be paid her retirement pay. Manila Hotel was implementing a cost-cutting program.
+
+De Leon protested to the Vice President for HR and the President, and she later sued for illegal dismissal. Manila Hotel argued that she had voluntarily accepted a retirement offer under the CBA, since she asked about her retirement pay and processed her Personnel Clearance. It also argued that she was a rank-and-file employee, because her work of counting and keeping the hotel's money was routine, and that she was receiving CBA benefits.
+
+De Leon replied that the CBA did not cover her because she was a managerial or supervisory employee. She pointed to her job title, her supervisory appraisal sheets, her "Model Supervisor" award, her payroll classification as "Confidential-Manager," and privileges reserved for officers and managers.
+
+The LA found her to be a managerial employee and held the retirement an illegal dismissal. The NLRC reversed, treating her acceptance of the offer as a bilateral retirement agreement. The CA reversed the NLRC and reinstated the LA's finding of illegal dismissal. Manila Hotel went to the SC.
+
+---
+
+## ISSUE
+
+1. Does a CBA between an employer and its rank-and-file employees cover a managerial employee, so that the CBA's compulsory retirement clause may be applied to her?
+2. Can the employee's acceptance of retirement benefits and her processing of clearance be treated as agreement to be covered by the CBA's retirement clause?
+
+---
+
+## RULING
+
+The SC denied the petition. It affirmed the CA with modifications on backwages and separation pay.
+
+The Court relied on:
+- **Art. 245** of the Labor Code (ineligibility of managerial employees to join, assist or form a labor organization), through *United Pepsi-Cola Supervisory Union v. Laguesma*;
+- **Art. 287** of the Labor Code, as amended by R.A. 7641 (retirement); and
+- the doctrines that retirement is a bilateral act and that an early retirement age option needs the employee's explicit, voluntary and uncompelled acceptance.
+
+---
+
+## RATIO DECIDENDI
+
+**1. Managerial status was undisputed, so the rank-and-file CBA does not apply to her.**
+
+> "The CA held that respondent is a managerial employee, as found by the LA and the NLRC - a finding 'which (petitioner) never bothered to contest.' There is, thus, no issue as to the managerial position held by respondent in petitioner's hotel."
+
+> "Because respondent is a managerial employee, petitioner's CBA with its rank-and-file employees does not apply to her. Furthermore, as the CA held, there is nothing in petitioner's submissions showing that respondent had assented to be covered by the CBA's retirement provisions."
+
+**2. Managerial employees cannot form or join a union, and they do not share in its negotiated concessions.** The Court quoted *United Pepsi-Cola*:
+
+> "Nor is the guarantee of organizational right in Art. III, §8 infringed by a ban against managerial employees forming a union. The right guaranteed in Art. III, §8 is subject to the condition that its exercise should be for purposes 'not contrary to law.' In the case of Art. 245, there is a rational basis for prohibiting managerial employees from forming or joining labor organizations."
+
+> "The rationale for this inhibition has been stated to be, because if these managerial employees would belong to or be affiliated with a Union, the latter might not be assured of their loyalty to the Union in view of evident conflict of interests. The Union can also become company-dominated with the presence of managerial employees in Union membership."
+
+> "Thus, in the absence of an agreement to the contrary, managerial employees cannot be allowed to share in the concessions obtained by the labor union through collective negotiation. Otherwise, they would be exposed to the temptation of colluding with the union during the negotiations to the detriment of the employer."
+
+(The Court's footnote attributes the last passage to *Martinez v. NLRC*.)
+
+**3. The CBA's retirement clause cannot be applied to her without her agreement.**
+
+> "Accordingly, the fact that respondent had rendered more than 20 years of service to petitioner will not justify the latter's act of compulsorily retiring her at age 57, absent proof that she agreed to be covered by the CBA's retirement clause."
+
+**4. The retirement age is set by agreement, and the default is the Labor Code.** The Court reproduced Art. 287:
+
+> "Art. 287. Retirement. - Any employee may be retired upon reaching the retirement age established in the collective bargaining agreement or other applicable employment contract."
+
+> "Absent such an agreement, the retirement age shall be that fixed by law, and the above-cited law mandates that the compulsory retirement age is 65 years, while the minimum age for optional retirement is set at 60 years."
+
+**5. The Notice was a unilateral management decision, not an offer.**
+
+> "Thus, contrary to petitioner's claim, the Notice was not a proposal, but a management decision, to retire respondent who then had not yet reached the age of compulsory retirement under Article 287 of the Labor Code."
+
+> "The Court cannot subscribe to petitioner's argument that respondent's act of signing and processing her Personnel Clearance amounts to indubitable proof that she accepted its retirement offer."
+
+**6. Early retirement requires explicit consent.**
+
+> "All told, an employee in the private sector who did not expressly agree to an early retirement cannot be retired from the service before he reaches the age of 65 years. 'Acceptance by the employee of an early retirement age option must be explicit, voluntary, free and uncompelled.'"
+
+> "Thus, We held that '[r]etirement is the result of a bilateral act of the parties, a voluntary agreement between the employer and the employee whereby the latter, after reaching a certain age, agrees to sever his or her employment with the former.'"
+
+**7. Management prerogative does not override the requirement of consent.**
+
+> "Contrary to petitioner's assertion, the exercise of management prerogative cannot justify its compulsory retirement of respondent's services. There can be no debate that the exercise of management prerogatives cannot trounce the requirements of the law which, in this case, demand the employee's unequivocal agreement to an early retirement."
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition is DENIED. The Decision dated March 19, 2015 and Resolution dated July 31, 2015 of the Court of Appeals in CAG.R. SP No. 132576 are AFFIRMED with MODIFICATIONS in that petitioner Manila Hotel Corporation is ordered to pay respondent Rosita De Leon:
+> (a) backwages and all other benefits due from June 10, 2011 until the finality of this Decision, plus interest at twelve percent (12%) per annum from June 10, 2011 to June 30, 2013, and at six percent (6%) per annum from July l, 2013 until their full satisfaction; and
+> (b) separation pay, in lieu of reinstatement, from September 1, 1976 until the finality of this Decision, equivalent to one (1) month pay for every year of service, plus interest at six percent (6%) per annum from the finality of this Decision until full payment.
+> SO ORDERED."
+
+---
+
+## COLLECTIVE BARGAINING
+
+**A. What the case establishes**
+
+1. **A CBA binds only the bargaining unit.** A CBA between an employer and its rank-and-file employees does not cover a managerial employee.
+2. **Managerial employees are outside bargaining.** Art. 245 bars them from forming or joining a union, and the Court gave the reasons: conflict of interest, and the risk of company domination of the union.
+3. **They cannot share in negotiated concessions.** This is "in the absence of an agreement to the contrary." An employer may agree to extend CBA benefits to a managerial employee, but it must prove that agreement.
+4. **A CBA is a source of the retirement age.** Under Art. 287, the retirement age may be established by the CBA or another applicable employment contract. Absent either, the law sets the age at 65 for compulsory retirement and 60 for optional retirement.
+5. **Consent is needed for a CBA retirement clause to apply to someone outside the unit.** Acceptance must be explicit, voluntary, free and uncompelled. Processing clearance papers to obtain one's final pay is not consent.
+6. **The decision does not discuss** the duty to bargain, the bargaining process, the CBA's terms, or negotiable issues.
+
+**B. Supplementary points (not discussed in the decision; verify against current sources)**
+
+- The general Labor Code provisions on collective bargaining (original Arts. 250–253) set out the duty to bargain and the CBA's term. The Court did not apply them.
+- Art. 245 has been renumbered, and Art. 287 on retirement now appears as Art. 302 under the 2015 renumbering.
+
+---
+
+**Bottom line:** A rank-and-file CBA does not cover a managerial employee, and its compulsory retirement clause cannot be imposed on her without her explicit, voluntary agreement. Retiring her unilaterally before the legal retirement age is an illegal dismissal.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
