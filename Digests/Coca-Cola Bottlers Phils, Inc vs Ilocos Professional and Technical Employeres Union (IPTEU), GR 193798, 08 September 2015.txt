@@ -1,0 +1,104 @@
+**Coca-Cola Bottlers Philippines, Inc. v. Ilocos Professional and Technical Employees Union (IPTEU)**
+G.R. No. 193798, September 2015, Third Division, Peralta, J.
+
+**Topic:** Right to Self-Organization and Labor Organizations (Determination of Majority Representation Status)
+
+**Notes:**
+- I briefed this same case earlier for a different requirement (appropriate bargaining unit). This version re-frames it for majority representation.
+- The E-Library text shows the decision dated 9 September 2015, and Lawphil shows 8 September. Your 8 September matches the Lawphil date.
+- The decision does not discuss the majority-vote rule. It decided who could vote and be counted. The brief below says what the Court did say and separates out what it did not.
+
+---
+
+## FACTS
+
+Coca-Cola's Ilocos plant has an incumbent rank-and-file union, IMU. About 22 professional and technical ("exempt") employees were reclassified and excluded from IMU's membership and CBAs. IPTEU, a registered independent union, petitioned for a certification election to represent them.
+
+Coca-Cola opposed. It claimed two positions were supervisory and that the rest were confidential employees, so they were ineligible to join a union. It also asked to cancel IPTEU's registration for failing the 20% membership requirement, computed on all employees of the unit sought to be represented. The Med-Arbiter defined the unit as the rank-and-file exempt workers excluded from the existing units and ordered an election between IPTEU and "No Union."
+
+On election day, only 16 of the 22 listed employees voted. Coca-Cola protested and challenged all 16 votes on the ground that the voters were supervisory and confidential employees. The votes were not canvassed at first. The Med-Arbiter denied the challenge, finding that the voters were rank-and-file, non-confidential employees who had been excluded from IMU's CBAs. The ballots were then opened and canvassed. IPTEU got 14 of the 16 votes cast and was proclaimed the sole and exclusive bargaining agent of the rank-and-file exempt workers.
+
+Coca-Cola also argued that IMU was already the bargaining agent of these employees. It appealed on those grounds, and the SOLE and the CA affirmed. Coca-Cola went to the SC.
+
+---
+
+## ISSUE
+
+1. May IPTEU be proclaimed the sole and exclusive bargaining agent on the basis of votes cast by employees allegedly supervisory or confidential, and must their votes be excluded?
+2. Does the existence of an incumbent union (IMU) preclude IPTEU's certification as the bargaining agent of the reclassified employees?
+
+---
+
+## RULING
+
+The SC denied Coca-Cola's petition and affirmed the CA decision, which had upheld the SOLE's affirmance of the Med-Arbiter's order on the challenged voters and proclamation of the winner.
+
+The Court cited no specific provision on the majority requirement. It relied on:
+- the doctrine of confidential employees (quoting *San Miguel Foods* and Art. 245 in a footnote);
+- Rule 45 and the finality of the DOLE's factual findings;
+- *Tunay na Pagkakaisa ng Manggagawa sa Asia Brewery*; and
+- the doctrine of primary jurisdiction (*Negros Oriental Electric Cooperative 1 v. DOLE Secretary*).
+
+The SOLE, in a ruling the Court recited, relied on Sec. 17, Rule VIII of D.O. No. 40, Series of 2003, which says an order granting a certification election in an unorganized establishment is not appealable and that issues may be raised by protest on the conduct and results of the election.
+
+---
+
+## RATIO DECIDENDI
+
+**1. IMU is not the bargaining agent of the voters.**
+
+> "As proven by the certification of the IMU President as well as the CBAs executed between IMU and CCBPI, the 22 employees sought to be represented by IPTEU are not IMU members and are not included in the CBAs due to reclassification of their positions. If these documents were false, the IMU should have manifested its vigorous opposition."
+
+**2. Whether the voters are confidential employees is a question of fact.**
+
+> "As to whether the 16 voters sought to be excluded from the appropriate bargaining unit are confidential employees, such query is a question of fact, which is not a proper issue in a petition for review under Rule 45 of the Rules. This holds more true in the present case in view of the consistent findings of the Mediator-Arbiter, the SOLE, and the CA."
+
+> "The determination of factual issues is vested in the Mediator-Arbiter and the Department of Labor and Employment. Pursuant to the doctrine of primary jurisdiction, the Court should refrain from resolving such controversies unless the case falls under recognized and well-established exceptions."
+
+**3. The test for confidential employees.** The Court's footnote, quoting *San Miguel Foods*:
+
+> "Confidential employees are defined as those who (1) assist or act in a confidential capacity, in regard (2) to persons who formulate, determine, and effectuate management policies in the field of labor relations. The two criteria are cumulative, and both must be met if an employee is to be considered a confidential employee – that is, the confidential relationship must exist between the employee and his supervisor, and the supervisor must handle the prescribed responsibilities relating to labor relations."
+
+> "Confidential employees are thus excluded from the rank-and-file bargaining unit."
+
+**4. Applying the test: the challenged voters were eligible.**
+
+> "Despite these, the Mediator-Arbiter ruled that employees who encounter or handle trade secrets and financial information are not automatically classified as confidential employees. It was admitted that the subject employees encounter and handle financial as well as physical production data and other information which are considered vital and important from the business operations' standpoint. Nevertheless, it was opined that such information is not the kind of information that is relevant to collective bargaining negotiations and settlement of grievances as would classify them as confidential employees. The SOLE, which the CA affirmed, likewise held that the questioned voters do not have access to confidential labor relations information."
+
+> "We defer to the findings of fact of the Mediator-Arbiter, the SOLE, and the CA. Certainly, access to vital labor information is the imperative consideration. An employee must assist or act in a confidential capacity and obtain confidential information relating to labor relations policies. Exposure to internal business operations of the company is not per se a ground for the exclusion in the bargaining unit."
+
+**5. The pending appeal and motion did not invalidate the election.**
+
+> "The Court sees no need to belabor the effects of the unresolved notice of appeal and motion to suspend proceedings filed by CCBPI in September 2007. Suffice it to say that the substantial merits of the issues raised in said pleadings are the same as what were already brought to and passed upon by the Mediator-Arbiter, the SOLE, and the CA."
+
+---
+
+## FALLO
+
+> "WHEREFORE, premises considered, the petition is DENIED. The March 17, 2010 Decision and September 16, 2010 Resolution of the Court of Appeals in CA-G.R. SP No. 104043, which affirmed the May 6, 2008 Resolution of the Secretary of Labor and Employment, dismissing petitioner's appeal that assailed the Decision (On the Challenged Voters) and Proclamation of the Winner, both dated October 22, 2007, of the Mediator-Arbiter, are hereby AFFIRMED.
+> SO ORDERED."
+
+---
+
+## DETERMINATION OF MAJORITY REPRESENTATION STATUS
+
+**A. What the case shows**
+
+1. **Majority status was proven at the polls.** IPTEU was proclaimed sole and exclusive bargaining agent after it "garnered 14 out of the 16 votes cast." The choices were IPTEU or "No Union."
+2. **Eligibility of voters comes first.** The majority could be counted only after the challenged votes were resolved. The ballots were opened and canvassed only after the Med-Arbiter denied the challenge.
+3. **The challenge to votes is decided on the evidence.** Coca-Cola's evidence of organizational charts, job descriptions and training programs did not show that the voters were confidential employees. Access to confidential labor relations information is the test, not exposure to business data.
+4. **Exclusion from the unit does not require membership in the incumbent union.** The voters were outside IMU's membership and CBAs, so IMU's incumbency did not defeat IPTEU's claim.
+5. **Protest, not appeal.** Under the rule the SOLE cited, issues about an order for a certification election in an unorganized establishment are raised by protest on the conduct and results of the election.
+6. **Employer participation.** The Court did not discuss the employer's limited role in certification elections, though the Med-Arbiter noted that management resisted the election most strongly.
+
+**B. What the case does not discuss (verify against current sources)**
+
+- The Court did not apply the rule that the union getting a majority of the valid votes cast is certified. The facts show 14 of 16 valid votes, which is 87.5% of the votes cast, and 16 of 22 eligible voters, about 73% turnout. These figures are my arithmetic and are not stated in the decision.
+- Under the Labor Code provisions on representation (formerly Arts. 256 and 257), a certification election is automatically ordered on a legitimate union's petition in an unorganized establishment. The union receiving the majority of valid votes cast is certified, and a valid election requires that a majority of the eligible voters in the unit cast their votes. The decision did not cite these provisions.
+- The 20% registration requirement raised by Coca-Cola was not separately decided by the Court.
+
+---
+
+**Bottom line:** IPTEU became the exclusive bargaining agent because it won 14 of the 16 votes cast, after the challenged voters were found eligible. The Court did not itself state the majority rule. It affirmed that the voters were not confidential employees and that the DOLE's findings on the unit and the challenge are final.
+
+I can also put this in a Word doc or a Claude Doc if you'd like.
